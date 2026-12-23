@@ -122,8 +122,8 @@ b_days=lambda b:pick(b,'g4',1); b_slots=lambda b:pick(b,'g3'); b_plans=lambda b:
 def b_form(b):return H3(b)+''.join(f'<div><label class="lb" for="f{n}">{esc(x["t"])}</label><span class="fld"><input id="f{n}" placeholder="{esc(x["s"])}"></span></div>' for n,x in enumerate(b['data']))
 def b_table(b):return f'<div class="card" style="padding:16px 18px">{H3(b)}'+''.join(f'<div class="sb" style="padding:11px 0;{"border-top:1.5px solid var(--track)" if n or b.get("h") else ""};font-size:17px"><span>{esc(x["t"])} <span class="mu">{esc(x["s"])}</span></span><b style="white-space:nowrap">{esc(x["p"])}</b></div>' for n,x in enumerate(b['data']))+'</div>'
 def b_gallery(b):return H3(b)+'<div class="g4" style="gap:10px">'+''.join(f'<a class="tile" href="detail.html" style="gap:7px"><span class="well" style="width:100%;height:82px">{O(x["obj"],62)}</span><b style="font-size:{13 if len(x["t"].split()[0])>10 else 15}px">{esc(x["t"].split()[0])}</b></a>' for x in b['data'])+'</div>'
-def b_player(b):return f'<div class="card" style="padding:14px 16px"><div class="row"><span class="well" style="width:64px;height:64px;flex:none">{O(b["obj"],50)}</span><span class="g"><b class="t">{esc(b["t"])}</b><small>{esc(b["s"])}</small></span><button class="pl" style="width:56px;height:56px;font-size:32px" aria-label="Chalao">{I("play_arrow")}</button></div></div>'
-def b_keypad(b):return '<div class="g3" style="gap:12px">'+''.join(f'<button class="chip key" aria-label="{k}">{I("backspace") if k=="mitao" else k}</button>' for k in[*'123456789','.','0','mitao'])+'</div>'
+def b_player(b):return f'<div class="card" style="padding:14px 16px"><div class="row"><span class="well" style="width:64px;height:64px;flex:none">{O(b["obj"],50)}</span><span class="g"><b class="t">{esc(b["t"])}</b><small>{esc(b["s"])}</small></span><button class="pl" style="width:56px;height:56px;font-size:32px" aria-label="Play">{I("play_arrow")}</button></div></div>'
+def b_keypad(b):return '<div class="g3" style="gap:12px">'+''.join(f'<button class="chip key" aria-label="{k}">{I("backspace") if k=="delete" else k}</button>' for k in[*'123456789','.','0','delete'])+'</div>'
 def b_summary(b):
     d=b['data'];return '<div class="card" style="padding:16px 18px;font-size:18px;display:grid;gap:9px">'+''.join(f'<div class="sb" style="{"font-size:23px;font-weight:800" if n==len(d)-1 else ""}"><span>{esc(x["t"])}</span><b>{esc(x["p"])}</b></div>' for n,x in enumerate(d))+'</div>'
 def b_cta(b):return btn(b['text'],b.get('icon',''),b.get('cls',''))
@@ -168,15 +168,15 @@ def build(d):
     for s in sp['screens']:
         home=s['file']=='home.html';nav='<nav class="nav" data-name="%s">'%esc(sp['name'])+''.join(f'<a href="home.html" class="{"on" if n==s.get("tab",0) else ""}"{" aria-current=page" if n==s.get("tab",0) else ""}><span>{I(x["i"])}</span>{esc(x["t"])}</a>' for n,x in enumerate(sp['tabs']))+'</nav>'
         links=''.join(f'<a href="home.html">{esc(x["t"])}</a>' for x in sp['tabs'][1:])
-        left=rnd('menu','Menu') if home else rnd('arrow_back','Peeche','home.html')
+        left=rnd('menu','Menu') if home else rnd('arrow_back','Back','home.html')
         pg=f'''<!doctype html>
-<html lang="{sp.get("lang","hi-Latn")}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{esc(s["title"])}: {esc(s["sub"])}</title><link rel="stylesheet" href="ui/style.css"></head>
-<body class="{mode}{" nonav" if s.get("nonav") else ""}"{att}><div class="scene"></div><div class="sc"><header class="top">{left}<div class="g"><h2>{esc(s["title"])}</h2><small>{esc(s["sub"])}</small></div><div class="links">{links}</div>{rnd(s.get("right","notifications"),s.get("rightLabel","Suchna"))}</header>
+<html lang="{sp.get("lang","en")}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{esc(s["title"])}: {esc(s["sub"])}</title><link rel="stylesheet" href="ui/style.css"></head>
+<body class="{mode}{" nonav" if s.get("nonav") else ""}"{att}><div class="scene"></div><div class="sc"><header class="top">{left}<div class="g"><h2>{esc(s["title"])}</h2><small>{esc(s["sub"])}</small></div><div class="links">{links}</div>{rnd(s.get("right","notifications"),s.get("rightLabel","Alerts"))}</header>
 <main class="flow">
 {chr(10).join(render(b,mode) for b in pair(s["blocks"],mode))}
 </main><footer class="foot"><span>{esc(sp["name"])}</span><span>{esc(sp["what"])}</span></footer></div>{nav}<script src="ui/ui.js"></script></body></html>'''
         open(os.path.join(d,s['file']),'w',encoding='utf-8').write(pg)
-    z=sp['kit'];kit=f'<div class="kit"><div class="kr">{"".join(tl(x["i"],x["t"],x["c"],112) for x in z["icons"][:5])}</div><div class="kb"><div>{btn(z["cta"]["text"],z["cta"]["icon"])}<p>Button</p></div><div>{btn(z["cta"]["text"],z["cta"]["icon"],"dn")}<p>Dabane par</p></div></div></div>'
+    z=sp['kit'];kit=f'<div class="kit"><div class="kr">{"".join(tl(x["i"],x["t"],x["c"],112) for x in z["icons"][:5])}</div><div class="kb"><div>{btn(z["cta"]["text"],z["cta"]["icon"])}<p>Button</p></div><div>{btn(z["cta"]["text"],z["cta"]["icon"],"dn")}<p>When pressed</p></div></div></div>'
     st='body{width:1080px;padding:52px 54px 56px;position:relative}.scene{position:absolute}.hh{display:flex;justify-content:space-between;align-items:end;margin-bottom:36px;text-shadow:var(--ts)}.hh h1{font-size:70px}.hh p{font-size:29px;margin-top:9px}.ph{width:470px;border-radius:62px;background:#0c0d12;padding:13px;box-shadow:0 30px 50px rgb(5 8 25/.36),inset 0 0 0 2px #40434d}.ph img{width:444px;border-radius:50px}.dv{display:flex;justify-content:space-between;align-items:end}.wb{border-radius:22px;overflow:hidden;box-shadow:0 0 0 9px #0c0d12,0 30px 50px rgb(5 8 25/.36);margin:0 9px 40px}.wb img{width:954px}.kit{margin-top:42px;display:grid;gap:26px;border-radius:40px;padding:30px 32px;background:var(--bg);position:relative;box-shadow:0 0 0 1.5px var(--track),0 16px 34px rgb(5 8 25/.16)}.kr{display:flex;justify-content:space-between}.kr .tile{font-size:21px;gap:16px}.kb{display:grid;grid-template-columns:1fr 1fr;gap:34px;text-align:center;font-size:21px}.kb .bt{min-height:88px;font-size:26px;margin-bottom:16px;border-radius:calc(var(--br)*1.33)}.kb .bk{width:62px;height:62px;font-size:35px}'
     web=mode!='app';sh=[f'<div class="ph"><img src="shots/{s["file"][:-5]}-phone.png" alt=""></div>' for s in sp['screens']]
     open(os.path.join(d,'board.html'),'w',encoding='utf-8').write(f'<!doctype html><meta charset="utf-8"><link rel="stylesheet" href="ui/style.css"><style>{st}{f'body{{width:{54*2+len(sh)*510-40}px}}.dv{{gap:40px}}' if len(sh)>2 else ''}</style><body{att}><div class="scene"></div><div class="hh"><div><h1>{esc(sp["name"])}</h1><p>{esc(sp["what"])}</p></div></div>{"<div class=wb><img src=shots/home-desktop.png></div>" if web else ""}<div class="dv">{"".join(sh)}</div>{kit}</body>')
@@ -193,22 +193,22 @@ def data(k,ty,r):
     elif b['type'] in('items','list'):b.update(h=k['h'],data=k['items'][:n])
     elif b['type']=='rows':b['data']=k['rows'][:n]
     elif ty=='stats':b['data']=[dict(x,c=c) for x,c in zip(k['stats'],('bl','o','gr','vi'))]
-    elif ty=='steps':b.update(h='Aise hota hai',data=k['steps'])
+    elif ty=='steps':b.update(h='How it works',data=k['steps'])
     elif ty=='gallery':b.update(h=k['h'],data=k['items'][:4])
     elif ty=='search':b['q']=k['q']
     elif ty=='offer':b.update(k['items'][r.randrange(4)])
     elif ty=='player':b.update({x:y for x,y in k['items'][0].items() if x!='p'})
-    elif ty=='place':b.update(t='Civil Lines, Jaipur',s='800 m door, abhi khula hai')
-    elif ty=='days':b.update(h='Kaunsa din?',data=[dict(s=a,t=c) for a,c in(('Mangal','22'),('Budh','23'),('Guru','24'),('Shukra','25'))])
-    elif ty=='slots':b.update(h='Kitne baje?',on=2,data=[dict(t=x) for x in('10:30','12:00','2:30','4:00','5:15','7:00')])
-    elif ty=='plans':b.update(h='Kya chahiye?',data=[dict(t=t.rstrip(','),s=p) for t,p in list({x['t'].split()[0]:x['p'] for x in k['items']}.items())[:3]])
-    elif ty=='bars':b.update(h='Is hafte',big=k['stats'][0]['v'],data=[dict(t=t,v=v) for t,v in zip(('So','Ma','Bu','Gu','Sh','Sa','Ra'),(42,58,35,71,64,88,52))])
-    elif ty=='meters':b.update(h='Is mahine ka lakshya',data=[dict(t=x['t'],c=x['c'],v=v) for x,v in zip(k['cats'],(82,64,37))])
+    elif ty=='place':b.update(t='Civil Lines, Jaipur',s='800 m away, open now')
+    elif ty=='days':b.update(h='Which day?',data=[dict(s=a,t=c) for a,c in(('Tue','22'),('Wed','23'),('Thu','24'),('Fri','25'))])
+    elif ty=='slots':b.update(h='What time?',on=2,data=[dict(t=x) for x in('10:30','12:00','2:30','4:00','5:15','7:00')])
+    elif ty=='plans':b.update(h='What do you need?',data=[dict(t=t.rstrip(','),s=p) for t,p in list({x['t'].split()[0]:x['p'] for x in k['items']}.items())[:3]])
+    elif ty=='bars':b.update(h='This week',big=k['stats'][0]['v'],data=[dict(t=t,v=v) for t,v in zip(('Mo','Tu','We','Th','Fr','Sa','Su'),(42,58,35,71,64,88,52))])
+    elif ty=='meters':b.update(h='Goals this month',data=[dict(t=x['t'],c=x['c'],v=v) for x,v in zip(k['cats'],(82,64,37))])
     elif ty in('switches',):b['data']=[dict(x,r='on' if n<2 else 'off') for n,x in enumerate(k['rows'])]
     elif ty=='table':b.update(h=k['h'],data=k['items'])
     elif ty=='cta':b.update(k['cta'])
-    elif ty=='form':b['data']=[dict(t='Naam',s='Aapka naam'),dict(t='Phone number',s='10 number')]
-    elif ty=='summary':b['data']=[dict(t=k['items'][0]['t'],p=k['items'][0]['p']),dict(t='Delivery',p='Muft'),dict(t='Kul',p=k['items'][0]['p'])]
+    elif ty=='form':b['data']=[dict(t='Name',s='Your name'),dict(t='Phone number',s='10 digits')]
+    elif ty=='summary':b['data']=[dict(t=k['items'][0]['t'],p=k['items'][0]['p']),dict(t='Delivery',p='Free'),dict(t='Total',p=k['items'][0]['p'])]
     return b
 HFIT=dict(mausam='dial stat',ghar='dial stat',bank='stat banner',gym='dial stat',scooter='dial banner split',dashboard='stat',ai='ask',music='split banner object',school='banner ask',kisan='stat banner',shaadi='split banner',news='split banner')
 BFIT=dict(mausam='stats list2 rows1 rows2 quick',ghar='switches rows1 rows2 stats cats4 list2 cats8',bank='cats4 rows2 rows1 cats8 bars quick',gym='stats rows1 rows2 bars cats4 items2 list2',salon='six cats4 rows1 rows2 items2 list2 days',doctor='cats8 cats4 rows1 rows2 items2 list2 stats',music='cats4 items2 list2 rows2 gallery player',ticket='list2 rows1 rows2 cats4 cats8 stats',ai='cats8 list2 rows2 items2 cats4',news='list2 rows1 rows2 cats4 cats8',kisan='cats4 cats8 list2 rows1 stats items2',vakeel='cats8 cats4 rows1 rows2 steps list2')
@@ -244,8 +244,8 @@ def compose(k,mode,r,wild,room=0):
     return [data(k,x,r) for x in[best[1],*best[2]]]
 def detail(k,r):
     it=k['items'][0];kind=k['kind'];ob=dict(type='object',title=it['t'],sub=it['s'],big=it['p'],obj=it['obj'],tall=292)
-    if kind in DETAIL['pay']:return dict(title=k['cta']['text'],sub='Riya Sharma ko',blocks=[dict(type='rows',data=[dict(i='person',c='vi',t='Riya Sharma',s='State Bank, khaata 7730')]),dict(type='slots',h='Kitna bhejna hai?',on=2,data=[dict(t=x) for x in('₹100','₹500','₹750')]),dict(type='keypad'),dict(type='cta',text='₹750 bhejo',icon='send')])
-    if kind in DETAIL['book'].split():return dict(title='Time chuno',sub=it['t'],blocks=[dict(type='rows',data=[dict(obj=it['obj'],t=it['t'],s=it['s'],r=it['p'])]),data(k,'days',r),data(k,'slots',r),dict(type='rows',data=k['rows'][:2]),data(k,'cta',r)])
+    if kind in DETAIL['pay']:return dict(title=k['cta']['text'],sub='To Riya Sharma',blocks=[dict(type='rows',data=[dict(i='person',c='vi',t='Riya Sharma',s='State Bank, account 7730')]),dict(type='slots',h='How much to send?',on=2,data=[dict(t=x) for x in('₹100','₹500','₹750')]),dict(type='keypad'),dict(type='cta',text='Send ₹750',icon='send')])
+    if kind in DETAIL['book'].split():return dict(title='Pick a time',sub=it['t'],blocks=[dict(type='rows',data=[dict(obj=it['obj'],t=it['t'],s=it['s'],r=it['p'])]),data(k,'days',r),data(k,'slots',r),dict(type='rows',data=k['rows'][:2]),data(k,'cta',r)])
     if k['mode']=='dash' or kind in('ghar','mausam','gym'):return dict(title=k['hero']['title'],sub=k['hero']['sub'],blocks=[dict(data(k,'dial',r),title=k['stats'][0]['t'],big=k['stats'][0]['v']),data(k,'steps',r),data(k,'rows2',r),data(k,'cta',r)])
     return dict(title=it['t'],sub=k['name'],blocks=[ob,data(k,'plans',r),data(k,'rows1',r),data(k,'cta',r)])
 def make_spec(brief,a,n=0,avoid=(),room=0):
@@ -264,7 +264,7 @@ def make_spec(brief,a,n=0,avoid=(),room=0):
     first=n==0 and not a.wild
     acc=a.accent or('own' if first or r.random()<.45 else r.choice(list(ACC)));fnt=a.font or('own' if first or t['head']!=t['font'] or r.random()<.6 else r.choice(CALM if t['pro'] else SOFT+CALM[:5]))
     k=dict(k,name=a.name or k['name'],mode=mode)
-    dt=detail(k,r);S=[dict(file='home.html',title=k['name'],sub=k['what'],blocks=compose(k,mode,r,a.wild,room)),dict(file='detail.html',nonav=True,right='share',rightLabel='Bhejo',**dt)]
+    dt=detail(k,r);S=[dict(file='home.html',title=k['name'],sub=k['what'],blocks=compose(k,mode,r,a.wild,room)),dict(file='detail.html',nonav=True,right='share',rightLabel='Share',**dt)]
     return dict(brief=brief,matched=k['kind'] if score else None,name=k['name'],what=k['what'],theme=t['no'],themeName=t['name'],accent=acc,font=fnt,shape='own' if first or r.random()<.7 else r.choice(SHAPES),corner='own' if first or r.random()<.75 else r.choice(CORNERS),density='own',nav='float' if first else r.choice(['float','float','float','dock','flat']),**{'as':mode},tabs=k['tabs'],kit=dict(icons=k['cats'],cta=k['cta']),screens=S)
 def shoot(d):
     r=subprocess.run(['node',os.path.join(HERE,'shoot.js'),d]);return r.returncode==0

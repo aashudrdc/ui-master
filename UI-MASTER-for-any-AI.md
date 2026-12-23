@@ -85,7 +85,7 @@ Colours, main tone: red `#e8392f`, orange `#f58020`, yellow `#f2ad0c`, green `#2
 | 12 | Neela Naksha | An engineer's drawing: white lines, yellow button | chakra-petch | #fff08a #ffdb2e #a87c00 #0b2d63 | construction, architect, interior, plot |
 | 13 | Purana Radio | A real radio: push buttons and turning knobs | red-hat-display | #ff9a6b #ec6230 #9a2f07 #260b00 | music, podcast, speaker, news |
 | 14 | Denim | Denim cloth, leather patches and thread stitching | karla / alfa-slab-one | #f07c50 #c44622 #6d1d06 #ffffff | clothes, tailor, streetwear, thrift |
-| 15 | Slate aur Chalk | Blackboard, chalk lines and a wooden frame | patrick-hand / cabin-sketch | #fff3b8 #ffe27a #a98718 #1b2f28 | tuition, coaching, cafe, workshop |
+| 15 | Slate and Chalk | Blackboard, chalk lines and a wooden frame | patrick-hand / cabin-sketch | #fff3b8 #ffe27a #a98718 #1b2f28 | tuition, coaching, cafe, workshop |
 | 16 | Comic | Thick black outlines, loud colours, speech bubbles | comic-neue / bangers | #ff5a6c #d81a31 #111111 #ffffff | sale, event, youth, snacks |
 | 17 | Origami | Folded paper, sharp edges, a fold at every corner | jost | #ff9a7e #f56f4d #a3351a #2b0c03 | insurance, consulting, startup, travel |
 | 18 | Shaahi Shaadi | Deep green and shining gold | marcellus / rozha-one | #ffeeb8 #dcab48 #7d5510 #352102 | wedding, jewellery, hotel, sweets |

@@ -42,7 +42,7 @@ npm i -g playwright && npx playwright install chromium
 - `agents/motion-builder`: builds one page or one big scene
 - `agents/motion-critic`: watches the film and reports what is weak
 
-The sample shops, demo pages and theme names are Indian, and their sample text is in Hinglish. The agents are told to write your design in your own language.
+The sample shops and theme names have an Indian flavour. The agents write your design in your own language.
 
 ## License
 

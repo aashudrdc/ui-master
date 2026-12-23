@@ -5,7 +5,7 @@
 | Key | Meaning |
 |---|---|
 | `name`, `what` | Name, and what it is in under 30 letters |
-| `lang` | `hi-Latn`, `hi`, `en` and so on. Hindi script has its own font built in |
+| `lang` | `en` (the default), `hi`, `hi-Latn` and so on. Hindi script has its own font built in |
 | `theme` | Number or id |
 | `accent` | `own`, a name from `ui.py accents`, or a hex colour |
 | `font` | `own` or a family from `assets/fonts/fonts.json` |

@@ -1,4 +1,4 @@
-/* Motion Master sliders. <section data-slider="cube" data-autoplay="5" aria-label="Hamara kaam"> one child per slide </section>
+/* Motion Master sliders. <section data-slider="cube" data-autoplay="5" aria-label="Our work"> one child per slide </section>
    A slide is any element: its first <img>, <video> or [data-layers] box becomes the picture, the rest becomes the text.
    Needs gsap. Swiper (vendor/) is fetched only when a slider that uses it comes near the screen.
    Options: data-autoplay="5" seconds, data-speed="1.4", data-ui="none|dots|arrows", data-loop="off", data-start="2".
@@ -6,7 +6,7 @@
 (() => {
 const g = window.gsap, D = document, base = (D.currentScript?.src || '').replace(/[^/]*$/, ''), live = new Map(), calm = matchMedia('(prefers-reduced-motion: reduce)'), fine = matchMedia('(hover:hover) and (pointer:fine)');
 const $ = (s, e = D) => [...e.querySelectorAll(s)], make = (t, c, h = '') => { const e = D.createElement(t); e.className = c; e.innerHTML = h; return e }, clamp = (a, b, v) => Math.min(b, Math.max(a, v)), mod = (a, n) => ((a % n) + n) % n;
-const W = {next: 'Agla', prev: 'Pichhla', play: 'Chalao', pause: 'Roko', go: 'Slide', of: 'me se', drag: 'Kheencho', tap: 'Dabao', compare: 'Pehle aur baad ka fark', ...window.SLIDER_WORDS};
+const W = {next: 'Next', prev: 'Previous', play: 'Play', pause: 'Pause', go: 'Slide', of: 'of', drag: 'Drag', tap: 'Tap', compare: 'Difference before and after', ...window.SLIDER_WORDS};
 let swiperJob; const swiper = () => window.Swiper ? Promise.resolve() : swiperJob ??= Promise.all([['link', {rel: 'stylesheet', href: base + 'vendor/swiper-bundle.min.css'}], ['script', {src: base + 'vendor/swiper-bundle.min.js'}]].map(([t, a]) => new Promise((ok, no) => { const e = Object.assign(D.createElement(t), a, {onload: ok, onerror: () => no(Error('Slider: ' + (a.src || a.href) + ' is missing'))}); t === 'link' ? D.head.prepend(e) : D.head.append(e) })));
 
 /* ---- Swiper kinds. draw(slide, p, box): p is 0 for the slide in front, +1 when it has left, -1 while it waits. It follows the finger. ---- */

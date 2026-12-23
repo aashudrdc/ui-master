@@ -72,7 +72,7 @@ An existing site: also read `references/improve.md`. Something the engine lacks:
 
 ```html
 <link rel="stylesheet" href="motion/motion.css">
-<h1 data-mo="lines">Aapka kaam, ek hi team se</h1>
+<h1 data-mo="lines">Your work, from one team</h1>
 <a class="card" data-mo="tilt"><img data-lift src="..." alt=""> ...</a>
 <b data-mo="count">1,250</b>
 <div data-3d="town" data-3d-colors="#1f4fff,#ffb51f,#ff5b7f,#1fb573,#8a5bff" style="position:relative;height:420px"></div>
