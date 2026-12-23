@@ -1,3 +1,3 @@
-/* 06 Khula Rang: Naye Android jaisa: mote akshar, bharpoor rang */
+/* 06 Khula Rang: New Android style: bold letters, full colour */
 :root{--ink:#23180a;--mu:#5e4a2c;--hw:900;--bg:#fff3dc;--cr:32px;--a1:#ff7a55;--a2:#d8371f;--a3:#8c1a08;--on:#fff;--card:#ffe7b3;--csh:0 5px 0 #efc878,0 13px 18px rgb(150 95 20/.2);--well:#ffd98a;--wsh:inset 0 4px 8px rgb(160 95 10/.28);--bt:linear-gradient(var(--a2),var(--a2));--bsh:0 7px 0 var(--a3),0 16px 20px color-mix(in srgb,var(--a2) 34%,transparent),inset 0 3px 0 rgb(255 255 255/.3);--bsh2:0 1px 0 var(--a3),inset 0 6px 10px color-mix(in srgb,var(--a3) 80%,transparent);--dy:6px;--nb:#4c1d1b;--nc:#ffe6d5;--nsh:0 12px 20px rgb(76 29 27/.38);--pop:#ffcf3f;--popc:#3b2600;--popsh:0 4px 0 #b57d00;--fld:#fff;--fsh:inset 0 0 0 2.5px #efc878}
 .ic{background:var(--m);box-shadow:0 6px 0 var(--d),0 13px 15px color-mix(in srgb,var(--d) 32%,transparent),inset 0 3px 0 rgb(255 255 255/.42)}

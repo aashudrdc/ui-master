@@ -19,7 +19,7 @@ The person should not have to think about UI. You decide the design, show it fin
    It picks the kind of business, theme, blocks, phone and desktop layouts, writes real HTML and CSS, checks it and makes `ui-design/design.png`. Add `--pro` for office, bank, legal, medical, government or B2B work. Add `--accent "#0a7d5a"` if there is a brand colour. Add `--as web` or `app` or `dash` if the words did not make it clear.
 3. **Put in the real content.** The engine fills in sample words, prices and people. Edit `ui-design/spec.json` so every word belongs to this project, then run `ui.py build ui-design`. If the output said `NOT RECOGNISED`, rewrite all of it. See `references/spec.md`, also for using their own product pictures and for adding more screens (cart, login, orders).
 4. **Look at `design.png` yourself.** Judge it as a stranger: is it clear in two seconds what this is and what to press? Fix what is weak and build again. The checks must end with `All checks passed`.
-5. **Show the picture and ask one thing**: "Ye design theek hai? Haan bologe to isi se bana deta hu." Say in one line what it is. This is the only question. Skip it if they said to build directly.
+5. **Show the picture and ask one thing**: "Is this design okay? Say yes and I will build it exactly like this." (in the person's language) Say in one line what it is. This is the only question. Skip it if they said to build directly.
 6. **Build from the approved files.** `ui-design/ui/style.css`, the fonts and the pictures are production files: use them as they are. For React, Tailwind, Flutter, React Native or Compose read `references/build.md`. Then shoot the running app and compare it with the approved picture:
    ```bash
    node S/scripts/shoot.js http://localhost:3000 ui-shots
@@ -44,7 +44,7 @@ Keep `ui-design/spec.json` in the project. It is the memory: same theme, accent,
 These come from what the owner approved and rejected.
 
 - **Raised, not flat.** Every button and icon has a light top edge, a darker lower edge and a soft shadow below in its own colour, and sinks when pressed. Fields and picture trays are pressed in. That contrast shows what can be touched.
-- **Clear at a glance.** Every icon has a word under it. The main button is one per screen, with an icon and a verb: "Order karo", "Time book karo". The header says the name and, in a few words, what it is.
+- **Clear at a glance.** Every icon has a word under it. The main button is one per screen, with an icon and a verb: "Order now", "Book a time". The header says the name and, in a few words, what it is.
 - **Real things, large.** One 3D object or picture carries the screen. Icons in different solid colours, one meaning each.
 - **Human words.** Short, spoken, in the person's language. No slogans, no made-up reviews, awards or customer numbers, no small capital labels above headings, no 01/02/03 decoration.
 - **Full but calm.** The first screen is a finished product, not a slogan and empty space. One accent colour for actions.

@@ -13,12 +13,12 @@ The person chooses the *feel*, in plain words, once. You choose everything techn
 
 Look at the site first (two minutes: what it sells, which pages, which framework), so the questions fit it. Then ask all four **in one go** with the question tool (`AskUserQuestion`), or as a short numbered list if there is none. Use the person's language and words from their site.
 
-1. **Kitna animation?** Simple (halka, tez, saaf) / Premium (har hissa zinda, ek khaas scene) / Master (3D, scroll kahani, sab kuch, badi file chalegi) / Aap hi chuno
-2. **Kaisa andaaz?** Professional / Mazedaar / Royal / Tech or Desi, whichever suits the business better
-3. **Kahan?** Poori website / Sirf pehli screen / Cards aur button / Ek khaas jagah
-4. **Kya khaas chahiye?** (several allowed) 3D cheez / Scroll par kahani / Chalta character / Paani, rang, particles. Name each with an example from *their* business: "scroll par chai ka glass bharna", not "scroll animation".
+1. **How much animation?** Simple (light, quick, clean) / Premium (every section alive, one special scene) / Master (3D, scroll story, everything, larger files) / You choose
+2. **What feel?** Professional / Playful / Royal / Tech or Desi, whichever suits the business better
+3. **Where?** The whole website / Only the first screen / Cards and buttons / One particular place
+4. **Anything special?** (several allowed) A 3D object / A story told by scrolling / A walking character / Water, colour, particles. Name each with an example from *their* business: "a tea glass that fills as you scroll", not "scroll animation".
 
-**Only a slider was asked for?** Ask three things instead: kis section me (hero, services, kaam, product, grahak ki baat); kaisa (shaant, 3D, cinematic, haath se kheenchne wala), naming two or three fitting kinds from `references/sliders.md`; aur tasveerein hain ya bana dun.
+**Only a slider was asked for?** Ask three things instead: which section (hero, services, work, products, customer quotes); what kind (calm, 3D, cinematic, dragged by hand), naming two or three fitting kinds from `references/sliders.md`; and whether they have pictures or want you to make them.
 
 Put your recommendation first and mark it. They want to see before choosing: `motion.py catalog FOLDER` (all combinations, filter and tap to pick) `motion.py gallery FOLDER` (the big ones) and `motion.py sliders FOLDER` (34 sliders); publish them if an artifact tool is available. Names they paste from there, such as `text:fan/chars/center/spring` or `slider:coverflow`, are orders: use exactly those.
 
@@ -64,7 +64,7 @@ It also takes `http://localhost:3000`. Open every sheet it names. Fix what is we
 
 ## 5. Report
 
-In the person's language: what moves on each page and why, how to open it, how to change one thing ("bolo: heading wala animation badlo"), what is not tested.
+In the person's language: what moves on each page and why, how to open it, how to change one thing ("say: change the heading animation"), what is not tested.
 
 An existing site: also read `references/improve.md`. Something the engine lacks: `references/libraries.md`. A new site from nothing: `motion.py new EMPTY_FOLDER` gives a complete animated one to rework. Everything available: `motion.py list`, `motion.py count`.
 

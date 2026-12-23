@@ -6,7 +6,7 @@ A slider is for looking through things of the same kind: works, products, quotes
 ```html
 <link rel="stylesheet" href="motion/slider.css">
 <section data-slider="coverflow" data-autoplay="5" aria-label="Hamari services">
-  <article><img src="web.webp" alt="Phone par khuli website" width="1600" height="900"><h3>Website</h3><p>Ek line.</p><a class="btn" href="/web">Dekhein</a></article>
+  <article><img src="web.webp" alt="Website open on a phone" width="1600" height="900"><h3>Website</h3><p>One line.</p><a class="btn" href="/web">View</a></article>
   ...
 </section>
 <script src="motion/vendor/gsap.min.js"></script><script src="motion/slider.js"></script>

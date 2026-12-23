@@ -3,7 +3,7 @@
 "no": "01",
 "id": "naram-clay",
 "name": "Naram Clay",
-"about": "Ubhre hue naram safed cards, halka neela rang",
+"about": "Soft raised white cards with a light blue tint",
 "font": "nunito",
 "head": "nunito",
 "fit": [
@@ -25,7 +25,7 @@
 "no": "02",
 "id": "paani-glass",
 "name": "Paani Glass",
-"about": "iPhone jaisa paani wala sheesha, peeche shaam ke pahaad",
+"about": "iPhone-style liquid glass over evening mountains",
 "font": "inter",
 "head": "inter",
 "fit": [
@@ -47,7 +47,7 @@
 "no": "03",
 "id": "one-ui",
 "name": "One UI Saaf",
-"about": "Samsung jaisa: upar bada title, safed gol khaane, neeche tak angootha",
+"about": "Samsung style: large title on top, rounded white panels, controls within thumb reach",
 "font": "figtree",
 "head": "figtree",
 "fit": [
@@ -69,7 +69,7 @@
 "no": "04",
 "id": "boond",
 "name": "Boond",
-"about": "Har button paani ki asli boond, andar se chamak",
+"about": "Every button is a real water drop, glowing from inside",
 "font": "quicksand",
 "head": "quicksand",
 "fit": [
@@ -91,7 +91,7 @@
 "no": "05",
 "id": "raat-clay",
 "name": "Raat Clay",
-"about": "Gehra jamuni clay, garam aadoo rang ka button",
+"about": "Deep purple clay with warm peach buttons",
 "font": "manrope",
 "head": "manrope",
 "fit": [
@@ -113,7 +113,7 @@
 "no": "06",
 "id": "khula-rang",
 "name": "Khula Rang",
-"about": "Naye Android jaisa: mote akshar, bharpoor rang",
+"about": "New Android style: bold letters, full colour",
 "font": "roboto-flex",
 "head": "roboto-flex",
 "fit": [
@@ -135,7 +135,7 @@
 "no": "07",
 "id": "kaagaz",
 "name": "Kaagaz",
-"about": "Kaata hua rangeen kaagaz, har parat ki parchhai",
+"about": "Cut coloured paper, a shadow under every layer",
 "font": "baloo-2",
 "head": "baloo-2",
 "fit": [
@@ -157,7 +157,7 @@
 "no": "08",
 "id": "bento",
 "name": "Bento Dabba",
-"about": "Tiffin jaise khaane, har khaane me ek cheez",
+"about": "Compartments like a tiffin box, one thing in each",
 "font": "bricolage-grotesque",
 "head": "bricolage-grotesque",
 "fit": [
@@ -179,7 +179,7 @@
 "no": "09",
 "id": "ticket",
 "name": "Purana Ticket",
-"about": "Har card asli ticket, kata hua kinara aur phaadne wali line",
+"about": "Every card is a real ticket with a notched edge and a tear line",
 "font": "figtree",
 "head": "barlow-condensed",
 "fit": [
@@ -202,7 +202,7 @@
 "no": "10",
 "id": "haat",
 "name": "Desi Haat",
-"about": "Block print, jharokha aur sone ki lakeer",
+"about": "Block print, palace-window arches and gold lines",
 "font": "mukta",
 "head": "yatra-one",
 "fit": [
@@ -224,7 +224,7 @@
 "no": "11",
 "id": "truck-art",
 "name": "Truck Art",
-"about": "Highway ke truck jaisi rangeen painting",
+"about": "Colourful painting like Indian highway trucks",
 "font": "mukta",
 "head": "modak",
 "fit": [
@@ -246,7 +246,7 @@
 "no": "12",
 "id": "blueprint",
 "name": "Neela Naksha",
-"about": "Engineer ki drawing, safed lakeer, peela button",
+"about": "An engineer's drawing: white lines, yellow button",
 "font": "chakra-petch",
 "head": "chakra-petch",
 "fit": [
@@ -268,7 +268,7 @@
 "no": "13",
 "id": "purana-radio",
 "name": "Purana Radio",
-"about": "Asli radio: dabne wale button, ghoomne wale knob",
+"about": "A real radio: push buttons and turning knobs",
 "font": "red-hat-display",
 "head": "red-hat-display",
 "fit": [
@@ -290,7 +290,7 @@
 "no": "14",
 "id": "denim",
 "name": "Denim",
-"about": "Jeans ka kapda, chamde ke patch aur dhaage ki silaai",
+"about": "Denim cloth, leather patches and thread stitching",
 "font": "karla",
 "head": "alfa-slab-one",
 "fit": [
@@ -312,7 +312,7 @@
 "no": "15",
 "id": "slate",
 "name": "Slate aur Chalk",
-"about": "Blackboard, chalk ki lakeer, lakdi ka frame",
+"about": "Blackboard, chalk lines and a wooden frame",
 "font": "patrick-hand",
 "head": "cabin-sketch",
 "fit": [
@@ -334,7 +334,7 @@
 "no": "16",
 "id": "comic",
 "name": "Comic",
-"about": "Kaali moti lakeer, dhamaka rang, bolte hue dabbe",
+"about": "Thick black outlines, loud colours, speech bubbles",
 "font": "comic-neue",
 "head": "bangers",
 "fit": [
@@ -356,7 +356,7 @@
 "no": "17",
 "id": "origami",
 "name": "Origami",
-"about": "Muda hua kaagaz, tez dhaar, har kona fold",
+"about": "Folded paper, sharp edges, a fold at every corner",
 "font": "jost",
 "head": "jost",
 "fit": [
@@ -378,7 +378,7 @@
 "no": "18",
 "id": "shaahi",
 "name": "Shaahi Shaadi",
-"about": "Gehra hara aur chamakta sona",
+"about": "Deep green and shining gold",
 "font": "marcellus",
 "head": "rozha-one",
 "fit": [
@@ -400,7 +400,7 @@
 "no": "19",
 "id": "palat-board",
 "name": "Palat Board",
-"about": "Station ka palatne wala board, kaala aur peela",
+"about": "A station flip board in black and yellow",
 "font": "figtree",
 "head": "oswald",
 "fit": [
@@ -422,7 +422,7 @@
 "no": "20",
 "id": "kaanch",
 "name": "Rangeen Kaanch",
-"about": "Mandir ki rangeen khidki, sone ka kinara",
+"about": "A temple's stained-glass window with a gold edge",
 "font": "philosopher",
 "head": "philosopher",
 "fit": [
@@ -445,7 +445,7 @@
 "no": "61",
 "id": "makkhan-clay",
 "name": "Makkhan Clay",
-"about": "Makkhan jaisa naram clay, gulabi button",
+"about": "Soft clay like butter, with a pink button",
 "font": "baloo-2",
 "head": "baloo-2",
 "fit": [
@@ -467,7 +467,7 @@
 "no": "62",
 "id": "barf-glass",
 "name": "Barf Glass",
-"about": "Barfeele pahaad par paani jaisa sheesha",
+"about": "Liquid glass over snowy mountains",
 "font": "figtree",
 "head": "figtree",
 "fit": [
@@ -489,7 +489,7 @@
 "no": "63",
 "id": "raat-roshni",
 "name": "Raat Roshni",
-"about": "Andhere me neeche se jalti roshni",
+"about": "Light glowing from below in the dark",
 "font": "onest",
 "head": "onest",
 "fit": [
@@ -511,7 +511,7 @@
 "no": "64",
 "id": "jelly",
 "name": "Jelly",
-"about": "Chamakdar jelly jaise button",
+"about": "Shiny buttons like jelly",
 "font": "rubik",
 "head": "rubik",
 "fit": [
@@ -533,7 +533,7 @@
 "no": "65",
 "id": "steel",
 "name": "Steel Dabba",
-"about": "Brush kiya hua steel, chamakti ring",
+"about": "Brushed steel with a shining ring",
 "font": "hanken-grotesk",
 "head": "hanken-grotesk",
 "fit": [
@@ -555,7 +555,7 @@
 "no": "66",
 "id": "titanium",
 "name": "Titanium",
-"about": "Gehra neela, titanium ka frame",
+"about": "Deep blue with a titanium frame",
 "font": "manrope",
 "head": "manrope",
 "fit": [
@@ -578,7 +578,7 @@
 "no": "67",
 "id": "porcelain",
 "name": "Gulabi Porcelain",
-"about": "Safed cheeni mitti, rose gold ka kinara",
+"about": "White porcelain with a rose gold edge",
 "font": "quicksand",
 "head": "quicksand",
 "fit": [
@@ -600,7 +600,7 @@
 "no": "68",
 "id": "chrome",
 "name": "Chrome Scooter",
-"about": "Enamel rang aur chrome ki ring",
+"about": "Enamel paint and chrome rings",
 "font": "red-hat-display",
 "head": "red-hat-display",
 "fit": [
@@ -622,7 +622,7 @@
 "no": "69",
 "id": "paani-music",
 "name": "Paani Music",
-"about": "Rangeen roshni par safed sheesha",
+"about": "White glass over colourful light",
 "font": "plus-jakarta-sans",
 "head": "plus-jakarta-sans",
 "fit": [
@@ -644,7 +644,7 @@
 "no": "70",
 "id": "keycap",
 "name": "Keycap",
-"about": "Keyboard ke button jaisa, neeche dabne wala",
+"about": "Like keyboard keys that press down",
 "font": "lexend",
 "head": "lexend",
 "fit": [
@@ -666,7 +666,7 @@
 "no": "71",
 "id": "office-saaf",
 "name": "Office Saaf",
-"about": "Company website: safed, saaf neela, halki par saaf gehrai",
+"about": "Company website: white, clean blue, light but clear depth",
 "font": "geist",
 "head": "geist",
 "fit": [
@@ -688,7 +688,7 @@
 "no": "72",
 "id": "bahi-khata",
 "name": "Bahi Khata",
-"about": "Hisaab-kitaab: krem kaagaz, gehra neela, laal lakeer",
+"about": "Account book: cream paper, deep blue, red line",
 "font": "instrument-sans",
 "head": "newsreader",
 "fit": [
@@ -711,7 +711,7 @@
 "no": "73",
 "id": "graphite",
 "name": "Graphite",
-"about": "Software ka dark mode: kaala graphite, saaf lakeer",
+"about": "Software dark mode: black graphite, clean lines",
 "font": "geist",
 "head": "geist",
 "fit": [
@@ -734,7 +734,7 @@
 "no": "74",
 "id": "clinic",
 "name": "Clinic",
-"about": "Hospital aur lab: saaf safed, sukoon wala hara-neela",
+"about": "Hospital and lab: clean white, calming blue-green",
 "font": "public-sans",
 "head": "public-sans",
 "fit": [
@@ -756,7 +756,7 @@
 "no": "75",
 "id": "vakeel",
 "name": "Vakeel",
-"about": "Law aur property: gehra chamda, peetal ka nishaan",
+"about": "Law and property: dark leather, brass emblem",
 "font": "schibsted-grotesk",
 "head": "young-serif",
 "fit": [
@@ -777,7 +777,7 @@
 "no": "76",
 "id": "studio-white",
 "name": "Studio White",
-"about": "Agency aur portfolio: safed par safed, sirf parchhai",
+"about": "Agency and portfolio: white on white, shadows only",
 "font": "instrument-sans",
 "head": "syne",
 "fit": [
@@ -799,7 +799,7 @@
 "no": "77",
 "id": "janseva",
 "name": "Janseva",
-"about": "Sarkari aur public seva: sabse saaf padhne layak",
+"about": "Government and public service: the easiest to read",
 "font": "public-sans",
 "head": "archivo",
 "fit": [
@@ -822,7 +822,7 @@
 "no": "78",
 "id": "control-room",
 "name": "Control Room",
-"about": "Dashboard: gehra samudri neela, number sabse aage",
+"about": "Dashboard: deep sea blue, numbers first",
 "font": "overpass",
 "head": "overpass",
 "fit": [
@@ -845,7 +845,7 @@
 "no": "79",
 "id": "khet",
 "name": "Khet",
-"about": "Kheti aur organic: mitti, patta aur dhoop",
+"about": "Farming and organic: soil, leaf and sunlight",
 "font": "work-sans",
 "head": "bree-serif",
 "fit": [
@@ -868,7 +868,7 @@
 "no": "80",
 "id": "sheesha-office",
 "name": "Sheesha Office",
-"about": "Premium company: dhundhla sheesha, halki roshni",
+"about": "Premium company: frosted glass, soft light",
 "font": "onest",
 "head": "onest",
 "fit": [

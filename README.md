@@ -1,45 +1,49 @@
-# UI Master 2: design aur animation
+# UI Master 2: design and animation
 
-Bas bolo kya chahiye. "Sharma Kirana ke liye app banao" ya "meri website me next level animation lagao". Baaki agent khud sochega, banayega aur khud dekhkar sudharega.
+Just say what you need: "Make an app for Sharma Grocery" or "Add next-level animation to my website". The agent works out the rest, builds it, then looks at its own work and improves it.
 
-*Tell it what you are building. It picks the theme, colours, buttons, icons and layout, shows a finished picture, and builds it after you say yes. New in version 2: Motion Master, which animates a whole website with 3D, scroll, text, character and slider effects.*
+It picks the theme, colours, buttons, icons and layout, shows you a finished picture, and builds it after you say yes. New in version 2: **Motion Master**, which animates a whole website with 3D, scroll, text, character and slider effects.
 
-![UI Master ka banaya design](docs/sample.jpg)
+![A design made by UI Master](docs/sample.jpg)
 
-## Kaise use karein / How to use
+## How to use
 
 ### Claude Code
 ```
 /plugin marketplace add aashudrdc/ui-master
 /plugin install ui-master@ui-master
 ```
-Purana version laga hai? `/plugin marketplace update ui-master` chalao, phir plugin update karo.
+Already have an older version? Run `/plugin marketplace update ui-master`, then update the plugin.
 
 ### Claude app (claude.ai)
-Dono download karo, phir Claude ki settings me Skills me upload karo:
+Download both files, then upload them under Skills in Claude's settings:
 - [ui-master.skill](https://github.com/aashudrdc/ui-master/raw/main/download/ui-master.skill) (design)
 - [motion-master.skill](https://github.com/aashudrdc/ui-master/raw/main/download/motion-master.skill) (animation)
 
-### ChatGPT, Gemini, Cursor ya koi bhi AI
-[UI-MASTER-har-AI-ke-liye.md](UI-MASTER-har-AI-ke-liye.md) (design) ya [MOTION-MASTER-har-AI-ke-liye.md](MOTION-MASTER-har-AI-ke-liye.md) (animation) poori copy karke chat ke shuru me paste karo, ya use `AGENTS.md`, `.cursorrules` ya `GEMINI.md` naam se project me rakho.
+### ChatGPT, Gemini, Cursor or any other AI
+Copy all of [UI-MASTER-for-any-AI.md](UI-MASTER-for-any-AI.md) (design) or [MOTION-MASTER-for-any-AI.md](MOTION-MASTER-for-any-AI.md) (animation) and paste it at the start of a chat. You can also save it in your project as `AGENTS.md`, `.cursorrules` or `GEMINI.md`.
 
-### Tasveer aur film ke liye (ek baar)
+### For pictures and films (once)
 ```
 npm i -g playwright && npx playwright install chromium
 ```
 
-## Andar kya hai
+## What is inside
 
 **Design**
-- `skills/ui-master`: rules, 40 theme aur design engine
-- `agents/ui-master`, `ui-critic`, `ui-builder`
+- `skills/ui-master`: the rules, 40 themes and the design engine
+- `agents/ui-master`: the main agent, for new designs and for improving an existing UI
+- `agents/ui-critic`: looks for faults through a customer's eyes
+- `agents/ui-builder`: turns the approved design into real code
 
 **Animation**
-- `skills/motion-master`: 7,000 se zyada animation combinations, chunne ke page ke saath (3D, scroll, 34 tarah ke slider, mouse, text, liquid, character, button, page transition), poori website ka template, gallery, aur recorder jo animation ko frame karke dikhata hai
-- `agents/motion-master`: pehle poochta hai (simple, premium ya master; kaisa andaaz; kahan; kya khaas), phir poori website par ek saath lagata hai
-- `agents/motion-builder`: ek page ya ek bada scene banata hai
-- `agents/motion-critic`: film dekhkar kami batata hai
+- `skills/motion-master`: over 7,000 animation combinations with a page to pick from (3D, scroll, 34 kinds of sliders, mouse, text, liquid, characters, buttons, page transitions), a complete website template, a gallery, and a recorder that shows an animation frame by frame
+- `agents/motion-master`: first asks what you want (simple, premium or master; the feel; where; anything special), then animates the whole website together
+- `agents/motion-builder`: builds one page or one big scene
+- `agents/motion-critic`: watches the film and reports what is weak
+
+The sample shops, demo pages and theme names are Indian, and their sample text is in Hinglish. The agents are told to write your design in your own language.
 
 ## License
 
-Apna code MIT. Banaya [Aashish Kumar](https://github.com/aashudrdc) ne. Fonts, icons, emoji aur animation libraries apni-apni license ke saath hain. GSAP MIT nahi hai: uski [apni free license](https://gsap.com/standard-license) hai. Poori list: [LICENCES.md](skills/motion-master/assets/LICENCES.md).
+The project's own code is MIT, by [Aashish Kumar](https://github.com/aashudrdc). Fonts, icons, emoji and animation libraries keep their own licenses. GSAP is not MIT: it has [its own free license](https://gsap.com/standard-license). Full list: [LICENCES.md](skills/motion-master/assets/LICENCES.md).
