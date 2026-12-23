@@ -1,0 +1,889 @@
+[
+{
+"no": "01",
+"id": "naram-clay",
+"name": "Naram Clay",
+"about": "Ubhre hue naram safed cards, halka neela rang",
+"font": "nunito",
+"head": "nunito",
+"fit": [
+"dukaan",
+"ai",
+"bachche",
+"education"
+],
+"pro": false,
+"mode": "light",
+"accent": [
+"#8ecaff",
+"#4fa6fb",
+"#1a63bb",
+"#071a40"
+]
+},
+{
+"no": "02",
+"id": "paani-glass",
+"name": "Paani Glass",
+"about": "iPhone jaisa paani wala sheesha, peeche shaam ke pahaad",
+"font": "inter",
+"head": "inter",
+"fit": [
+"travel",
+"hotel",
+"photo",
+"music"
+],
+"pro": false,
+"mode": "scene",
+"accent": [
+"#fff",
+"#eef3ff",
+"#1b4fc4",
+"#123a99"
+]
+},
+{
+"no": "03",
+"id": "one-ui",
+"name": "One UI Saaf",
+"about": "Samsung jaisa: upar bada title, safed gol khaane, neeche tak angootha",
+"font": "figtree",
+"head": "figtree",
+"fit": [
+"health",
+"bank",
+"settings",
+"office"
+],
+"pro": true,
+"mode": "light",
+"accent": [
+"#5f86ff",
+"#2a59f0",
+"#1238a8",
+"#fff"
+]
+},
+{
+"no": "04",
+"id": "boond",
+"name": "Boond",
+"about": "Har button paani ki asli boond, andar se chamak",
+"font": "quicksand",
+"head": "quicksand",
+"fit": [
+"yoga",
+"spa",
+"skin",
+"sehat"
+],
+"pro": false,
+"mode": "light",
+"accent": [
+"#8df0e6",
+"#36bcbf",
+"#066b76",
+"#022b31"
+]
+},
+{
+"no": "05",
+"id": "raat-clay",
+"name": "Raat Clay",
+"about": "Gehra jamuni clay, garam aadoo rang ka button",
+"font": "manrope",
+"head": "manrope",
+"fit": [
+"bank",
+"upi",
+"movie",
+"music"
+],
+"pro": false,
+"mode": "dark",
+"accent": [
+"#ffd0ae",
+"#ff9f7a",
+"#b34a34",
+"#3a1210"
+]
+},
+{
+"no": "06",
+"id": "khula-rang",
+"name": "Khula Rang",
+"about": "Naye Android jaisa: mote akshar, bharpoor rang",
+"font": "roboto-flex",
+"head": "roboto-flex",
+"fit": [
+"khana",
+"cafe",
+"event",
+"brand"
+],
+"pro": false,
+"mode": "light",
+"accent": [
+"#ff7a55",
+"#d8371f",
+"#8c1a08",
+"#fff"
+]
+},
+{
+"no": "07",
+"id": "kaagaz",
+"name": "Kaagaz",
+"about": "Kaata hua rangeen kaagaz, har parat ki parchhai",
+"font": "baloo-2",
+"head": "baloo-2",
+"fit": [
+"school",
+"bachche",
+"kitab",
+"ngo"
+],
+"pro": false,
+"mode": "light",
+"accent": [
+"#ff9a80",
+"#f2664b",
+"#a83521",
+"#2b0b06"
+]
+},
+{
+"no": "08",
+"id": "bento",
+"name": "Bento Dabba",
+"about": "Tiffin jaise khaane, har khaane me ek cheez",
+"font": "bricolage-grotesque",
+"head": "bricolage-grotesque",
+"fit": [
+"ecommerce",
+"company",
+"portfolio",
+"furniture"
+],
+"pro": false,
+"mode": "light",
+"accent": [
+"#3f8d6b",
+"#1f5c43",
+"#0c3524",
+"#fff"
+]
+},
+{
+"no": "09",
+"id": "ticket",
+"name": "Purana Ticket",
+"about": "Har card asli ticket, kata hua kinara aur phaadne wali line",
+"font": "figtree",
+"head": "barlow-condensed",
+"fit": [
+"train",
+"bus",
+"movie",
+"event",
+"coupon"
+],
+"pro": false,
+"mode": "light",
+"accent": [
+"#ff8a5e",
+"#e4502b",
+"#8f2a0e",
+"#200600"
+]
+},
+{
+"no": "10",
+"id": "haat",
+"name": "Desi Haat",
+"about": "Block print, jharokha aur sone ki lakeer",
+"font": "mukta",
+"head": "yatra-one",
+"fit": [
+"saree",
+"handicraft",
+"tyohar",
+"mithai"
+],
+"pro": false,
+"mode": "light",
+"accent": [
+"#d1476a",
+"#a3213f",
+"#5f0c20",
+"#fff3da"
+]
+},
+{
+"no": "11",
+"id": "truck-art",
+"name": "Truck Art",
+"about": "Highway ke truck jaisi rangeen painting",
+"font": "mukta",
+"head": "modak",
+"fit": [
+"transport",
+"dhaba",
+"punjabi",
+"mela"
+],
+"pro": false,
+"mode": "light",
+"accent": [
+"#2aa07b",
+"#0d6b4f",
+"#053a29",
+"#fff"
+]
+},
+{
+"no": "12",
+"id": "blueprint",
+"name": "Neela Naksha",
+"about": "Engineer ki drawing, safed lakeer, peela button",
+"font": "chakra-petch",
+"head": "chakra-petch",
+"fit": [
+"construction",
+"architect",
+"interior",
+"plot"
+],
+"pro": true,
+"mode": "dark",
+"accent": [
+"#fff08a",
+"#ffdb2e",
+"#a87c00",
+"#0b2d63"
+]
+},
+{
+"no": "13",
+"id": "purana-radio",
+"name": "Purana Radio",
+"about": "Asli radio: dabne wale button, ghoomne wale knob",
+"font": "red-hat-display",
+"head": "red-hat-display",
+"fit": [
+"music",
+"podcast",
+"speaker",
+"news"
+],
+"pro": false,
+"mode": "light",
+"accent": [
+"#ff9a6b",
+"#ec6230",
+"#9a2f07",
+"#260b00"
+]
+},
+{
+"no": "14",
+"id": "denim",
+"name": "Denim",
+"about": "Jeans ka kapda, chamde ke patch aur dhaage ki silaai",
+"font": "karla",
+"head": "alfa-slab-one",
+"fit": [
+"kapde",
+"darzi",
+"streetwear",
+"thrift"
+],
+"pro": false,
+"mode": "dark",
+"accent": [
+"#f07c50",
+"#c44622",
+"#6d1d06",
+"#fff"
+]
+},
+{
+"no": "15",
+"id": "slate",
+"name": "Slate aur Chalk",
+"about": "Blackboard, chalk ki lakeer, lakdi ka frame",
+"font": "patrick-hand",
+"head": "cabin-sketch",
+"fit": [
+"tuition",
+"coaching",
+"cafe",
+"workshop"
+],
+"pro": false,
+"mode": "dark",
+"accent": [
+"#fff3b8",
+"#ffe27a",
+"#a98718",
+"#1b2f28"
+]
+},
+{
+"no": "16",
+"id": "comic",
+"name": "Comic",
+"about": "Kaali moti lakeer, dhamaka rang, bolte hue dabbe",
+"font": "comic-neue",
+"head": "bangers",
+"fit": [
+"sale",
+"event",
+"youth",
+"snacks"
+],
+"pro": false,
+"mode": "light",
+"accent": [
+"#ff5a6c",
+"#d81a31",
+"#111",
+"#fff"
+]
+},
+{
+"no": "17",
+"id": "origami",
+"name": "Origami",
+"about": "Muda hua kaagaz, tez dhaar, har kona fold",
+"font": "jost",
+"head": "jost",
+"fit": [
+"insurance",
+"consulting",
+"startup",
+"travel"
+],
+"pro": true,
+"mode": "light",
+"accent": [
+"#ff9a7e",
+"#f56f4d",
+"#a3351a",
+"#2b0c03"
+]
+},
+{
+"no": "18",
+"id": "shaahi",
+"name": "Shaahi Shaadi",
+"about": "Gehra hara aur chamakta sona",
+"font": "marcellus",
+"head": "rozha-one",
+"fit": [
+"shaadi",
+"jewellery",
+"hotel",
+"mithai"
+],
+"pro": false,
+"mode": "dark",
+"accent": [
+"#ffeeb8",
+"#dcab48",
+"#7d5510",
+"#352102"
+]
+},
+{
+"no": "19",
+"id": "palat-board",
+"name": "Palat Board",
+"about": "Station ka palatne wala board, kaala aur peela",
+"font": "figtree",
+"head": "oswald",
+"fit": [
+"bus",
+"flight",
+"cricket",
+"share"
+],
+"pro": true,
+"mode": "dark",
+"accent": [
+"#ffd952",
+"#f2b705",
+"#8c6500",
+"#1c1500"
+]
+},
+{
+"no": "20",
+"id": "kaanch",
+"name": "Rangeen Kaanch",
+"about": "Mandir ki rangeen khidki, sone ka kinara",
+"font": "philosopher",
+"head": "philosopher",
+"fit": [
+"dhyan",
+"mandir",
+"museum",
+"art",
+"event"
+],
+"pro": false,
+"mode": "scene",
+"accent": [
+"#ffe9ae",
+"#f0a531",
+"#8f5404",
+"#2b1703"
+]
+},
+{
+"no": "61",
+"id": "makkhan-clay",
+"name": "Makkhan Clay",
+"about": "Makkhan jaisa naram clay, gulabi button",
+"font": "baloo-2",
+"head": "baloo-2",
+"fit": [
+"mithai",
+"cake",
+"bakery",
+"gift"
+],
+"pro": false,
+"mode": "light",
+"accent": [
+"#ff8fb2",
+"#e23a76",
+"#a0104a",
+"#fff"
+]
+},
+{
+"no": "62",
+"id": "barf-glass",
+"name": "Barf Glass",
+"about": "Barfeele pahaad par paani jaisa sheesha",
+"font": "figtree",
+"head": "figtree",
+"fit": [
+"mausam",
+"trek",
+"travel",
+"hotel"
+],
+"pro": false,
+"mode": "scene",
+"accent": [
+"#d9fff4",
+"#4fd9b4",
+"#07604f",
+"#04302c"
+]
+},
+{
+"no": "63",
+"id": "raat-roshni",
+"name": "Raat Roshni",
+"about": "Andhere me neeche se jalti roshni",
+"font": "onest",
+"head": "onest",
+"fit": [
+"smarthome",
+"gaming",
+"bijli",
+"device"
+],
+"pro": false,
+"mode": "dark",
+"accent": [
+"#ffd08d",
+"#ff8a35",
+"#973a00",
+"#351300"
+]
+},
+{
+"no": "64",
+"id": "jelly",
+"name": "Jelly",
+"about": "Chamakdar jelly jaise button",
+"font": "rubik",
+"head": "rubik",
+"fit": [
+"raashan",
+"sabzi",
+"delivery",
+"juice"
+],
+"pro": false,
+"mode": "light",
+"accent": [
+"#5fd77c",
+"#0f8437",
+"#05501d",
+"#fff"
+]
+},
+{
+"no": "65",
+"id": "steel",
+"name": "Steel Dabba",
+"about": "Brush kiya hua steel, chamakti ring",
+"font": "hanken-grotesk",
+"head": "hanken-grotesk",
+"fit": [
+"tiffin",
+"bartan",
+"hardware",
+"factory"
+],
+"pro": true,
+"mode": "light",
+"accent": [
+"#ffdf82",
+"#f6a21c",
+"#8f4d00",
+"#2f1800"
+]
+},
+{
+"no": "66",
+"id": "titanium",
+"name": "Titanium",
+"about": "Gehra neela, titanium ka frame",
+"font": "manrope",
+"head": "manrope",
+"fit": [
+"bank",
+"payment",
+"security",
+"wallet",
+"crypto"
+],
+"pro": true,
+"mode": "dark",
+"accent": [
+"#8dffd0",
+"#1fce8b",
+"#04492d",
+"#002414"
+]
+},
+{
+"no": "67",
+"id": "porcelain",
+"name": "Gulabi Porcelain",
+"about": "Safed cheeni mitti, rose gold ka kinara",
+"font": "quicksand",
+"head": "quicksand",
+"fit": [
+"salon",
+"makeup",
+"skin",
+"boutique"
+],
+"pro": false,
+"mode": "light",
+"accent": [
+"#e8799a",
+"#b52f5b",
+"#6d0a30",
+"#fff"
+]
+},
+{
+"no": "68",
+"id": "chrome",
+"name": "Chrome Scooter",
+"about": "Enamel rang aur chrome ki ring",
+"font": "red-hat-display",
+"head": "red-hat-display",
+"fit": [
+"scooter",
+"car",
+"service",
+"garage"
+],
+"pro": true,
+"mode": "light",
+"accent": [
+"#ff9c6b",
+"#d8430f",
+"#7a1d00",
+"#fff"
+]
+},
+{
+"no": "69",
+"id": "paani-music",
+"name": "Paani Music",
+"about": "Rangeen roshni par safed sheesha",
+"font": "plus-jakarta-sans",
+"head": "plus-jakarta-sans",
+"fit": [
+"music",
+"video",
+"party",
+"podcast"
+],
+"pro": false,
+"mode": "scene",
+"accent": [
+"#fff",
+"#ffe2ec",
+"#a31259",
+"#7c0f4c"
+]
+},
+{
+"no": "70",
+"id": "keycap",
+"name": "Keycap",
+"about": "Keyboard ke button jaisa, neeche dabne wala",
+"font": "lexend",
+"head": "lexend",
+"fit": [
+"doctor",
+"hospital",
+"form",
+"app"
+],
+"pro": true,
+"mode": "light",
+"accent": [
+"#66adff",
+"#1b69da",
+"#07397f",
+"#fff"
+]
+},
+{
+"no": "71",
+"id": "office-saaf",
+"name": "Office Saaf",
+"about": "Company website: safed, saaf neela, halki par saaf gehrai",
+"font": "geist",
+"head": "geist",
+"fit": [
+"company",
+"saas",
+"software",
+"hr"
+],
+"pro": true,
+"mode": "light",
+"accent": [
+"#5b8cff",
+"#1f55e0",
+"#0e2f8c",
+"#fff"
+]
+},
+{
+"no": "72",
+"id": "bahi-khata",
+"name": "Bahi Khata",
+"about": "Hisaab-kitaab: krem kaagaz, gehra neela, laal lakeer",
+"font": "instrument-sans",
+"head": "newsreader",
+"fit": [
+"accounting",
+"ca",
+"finance",
+"tax",
+"loan"
+],
+"pro": true,
+"mode": "light",
+"accent": [
+"#4c6da8",
+"#1e3b70",
+"#0a1c3f",
+"#fff"
+]
+},
+{
+"no": "73",
+"id": "graphite",
+"name": "Graphite",
+"about": "Software ka dark mode: kaala graphite, saaf lakeer",
+"font": "geist",
+"head": "geist",
+"fit": [
+"saas",
+"developer",
+"ai",
+"startup",
+"crypto"
+],
+"pro": true,
+"mode": "dark",
+"accent": [
+"#e3ff9c",
+"#b9ee3b",
+"#577a05",
+"#182200"
+]
+},
+{
+"no": "74",
+"id": "clinic",
+"name": "Clinic",
+"about": "Hospital aur lab: saaf safed, sukoon wala hara-neela",
+"font": "public-sans",
+"head": "public-sans",
+"fit": [
+"hospital",
+"lab",
+"pharmacy",
+"doctor"
+],
+"pro": true,
+"mode": "light",
+"accent": [
+"#4fc0bd",
+"#0a7a7c",
+"#034548",
+"#fff"
+]
+},
+{
+"no": "75",
+"id": "vakeel",
+"name": "Vakeel",
+"about": "Law aur property: gehra chamda, peetal ka nishaan",
+"font": "schibsted-grotesk",
+"head": "young-serif",
+"fit": [
+"lawperty",
+"consultant",
+"luxury"
+],
+"pro": true,
+"mode": "dark",
+"accent": [
+"#f6dca0",
+"#d0a04a",
+"#6f4a0c",
+"#2f1c02"
+]
+},
+{
+"no": "76",
+"id": "studio-white",
+"name": "Studio White",
+"about": "Agency aur portfolio: safed par safed, sirf parchhai",
+"font": "instrument-sans",
+"head": "syne",
+"fit": [
+"agency",
+"portfolio",
+"architect",
+"photo"
+],
+"pro": true,
+"mode": "light",
+"accent": [
+"#55555e",
+"#1d1d21",
+"#000",
+"#fff"
+]
+},
+{
+"no": "77",
+"id": "janseva",
+"name": "Janseva",
+"about": "Sarkari aur public seva: sabse saaf padhne layak",
+"font": "public-sans",
+"head": "archivo",
+"fit": [
+"sarkari",
+"school",
+"ngo",
+"bijli",
+"panchayat"
+],
+"pro": true,
+"mode": "light",
+"accent": [
+"#2f8f5b",
+"#0a6a3a",
+"#033d1f",
+"#fff"
+]
+},
+{
+"no": "78",
+"id": "control-room",
+"name": "Control Room",
+"about": "Dashboard: gehra samudri neela, number sabse aage",
+"font": "overpass",
+"head": "overpass",
+"fit": [
+"dashboard",
+"logistics",
+"factory",
+"data",
+"crm"
+],
+"pro": true,
+"mode": "dark",
+"accent": [
+"#8fe6ff",
+"#2dbbe6",
+"#04546f",
+"#02212d"
+]
+},
+{
+"no": "79",
+"id": "khet",
+"name": "Khet",
+"about": "Kheti aur organic: mitti, patta aur dhoop",
+"font": "work-sans",
+"head": "bree-serif",
+"fit": [
+"kisan",
+"organic",
+"dairy",
+"nursery",
+"export"
+],
+"pro": true,
+"mode": "light",
+"accent": [
+"#8dba4d",
+"#4a7a1a",
+"#274708",
+"#fff"
+]
+},
+{
+"no": "80",
+"id": "sheesha-office",
+"name": "Sheesha Office",
+"about": "Premium company: dhundhla sheesha, halki roshni",
+"font": "onest",
+"head": "onest",
+"fit": [
+"consulting",
+"investment",
+"luxury",
+"travel"
+],
+"pro": true,
+"mode": "scene",
+"accent": [
+"#5b78b8",
+"#22408a",
+"#0c2050",
+"#fff"
+]
+}
+]

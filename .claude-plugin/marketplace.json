@@ -1,0 +1,14 @@
+{
+  "name": "ui-master",
+  "owner": {
+    "name": "Aashish Kumar"
+  },
+  "plugins": [
+    {
+      "name": "ui-master",
+      "source": "./",
+      "description": "Designs and refines any app, website, shop or dashboard with raised buttons and icons and 40 ready themes."
+    }
+  ],
+  "description": "UI Master: design skill and agents with 40 ready themes."
+}

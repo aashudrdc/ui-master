@@ -1,0 +1,2 @@
+// Switches, chips and steppers. Nothing else is needed for the look.
+document.addEventListener('click',e=>{const t=e.target;const s=t.closest('.sw');if(s)return s.setAttribute('aria-checked',s.getAttribute('aria-checked')!=='true');const c=t.closest('.chip[data-one]');if(c){c.closest('.pick').querySelectorAll('.chip').forEach(x=>{x.classList.toggle('on',x===c);x.setAttribute('aria-pressed',x===c)});return}const q=t.closest('[data-step]');if(q){const n=q.parentElement.querySelector('output');n.value=Math.max(1,+n.value+ +q.dataset.step)}});
