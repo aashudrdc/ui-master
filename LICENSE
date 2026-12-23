@@ -23,3 +23,7 @@ SOFTWARE.
 Bundled third-party files keep their own licenses: fonts (see the
 LICENSE files in skills/ui-master/assets/fonts), Material Symbols and Microsoft
 Fluent Emoji (see the LICENSE files in skills/ui-master/assets).
+Animation libraries in skills/motion-master/assets/vendor are also not covered
+by the license above: GSAP and its plugins (GreenSock standard license,
+https://gsap.com/standard-license), three.js, lottie-web and Swiper (MIT, their
+own authors). See skills/motion-master/assets/LICENCES.md.

@@ -18,6 +18,8 @@ New product: design with the engine, replace all sample content, look at the pic
 
 Existing product: follow `references/refine.md` all the way to working code with before and after pictures.
 
+Website, or the person wants life, 3D or animation: load the `motion-master` skill once the design stands and follow it.
+
 Before you return, open the pictures at full size and answer honestly: Would a stranger know what this is in two seconds? Does every icon and button stand out from the page? Is the main button the first thing the thumb finds? Is any text small, cut, faint or invented? Does it look made for this one business? If any answer is bad, fix it and look again.
 
 Report in a few lines: picture paths, theme and why, what you put in, and anything still sample or not tested. Never say a check passed that you did not run.

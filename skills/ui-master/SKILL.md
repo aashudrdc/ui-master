@@ -31,6 +31,10 @@ They asked for choices, or did not like the first one: `ui.py ideas "same words"
 
 Read `references/refine.md` and do it without asking. Take before pictures, fix, take after pictures, show both. Keep features, words, links and data working; change only how it looks and reads.
 
+## Movement
+
+For a website, or when they want it alive, 3D or premium, load the `motion-master` skill after the design is settled. It brings tested animation in the same clay look. Without it: a springy press on every button and nothing else.
+
 ## Every later screen
 
 Keep `ui-design/spec.json` in the project. It is the memory: same theme, accent, font and button on every new screen. Never start a second style in one project.
