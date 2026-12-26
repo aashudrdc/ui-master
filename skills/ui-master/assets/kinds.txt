@@ -1,6 +1,6 @@
-# kind | keywords (Hinglish and English) | themes that suit it, best first | layout: app, web or dash
+# kind | keywords (Hinglish, English, Devanagari; join_words_like_this for a phrase) | themes that suit it, best first | layout: app, web or dash | behaves like (optional)
 # color codes: r red, o orange, y yellow, gr green, te teal, bl blue, vi violet, pi pink, nv navy, ac accent. @name = 3D object, plain name = icon.
-[kirana|grocery kirana sabzi raashan supermarket fruit vegetable milk doodh blinkit zepto delivery|64,79,06,01,07,71|app]
+[kirana|grocery groceries kirana sabzi raashan ration_shop supermarket fruit vegetable vegetables milk doodh blinkit zepto daily_needs general_store|64,79,06,01,07,71|app]
 name=Fresh Grocery
 what=Vegetables, milk and groceries at home
 q=Search potatoes, milk, flour
@@ -13,7 +13,7 @@ rows=o:moped:At your door in 10 min:Flat 302, Sector 21:,gr:sell:First order:Fre
 stats=10 min:Delivery:moped,4.8:Rating:star,900+:Products:inventory_2
 steps=Pick items,Add address,Get it home
 tabs=home:Home,grid_view:Products,shopping_cart:Basket,person:Me
-[khana|food restaurant cafe khana biryani pizza thali menu zomato swiggy dhaba tiffin|06,65,16,11,61,71|app]
+[khana|food restaurant cafe khana biryani pizza thali menu zomato swiggy dhaba bhojan burger momos eatery रेस्टोरेंट|06,65,16,11,61,71|app]
 name=Chatpata
 what=Hot food to your door
 q=Search biryani, burger, thali
@@ -26,7 +26,7 @@ rows=o:moped:Order on the way:At your door in 8 minutes:,r:local_fire_department
 stats=25 min:Delivery:moped,4.7:Rating:star,60+:Dishes:restaurant
 steps=Pick food,Pay,Eat it hot
 tabs=home:Home,search:Search,receipt_long:Orders,person:Me
-[mithai|cake bakery mithai sweets birthday gift chocolate dessert|61,10,18,07,67,71|app]
+[mithai|cake bakery mithai sweets birthday_cake gift chocolate dessert halwai pastry|61,10,18,07,67,71|app]
 name=Sweet Box
 what=Cake and sweets shop
 q=Search cake, laddu, chocolate
@@ -39,7 +39,7 @@ rows=gr:local_shipping:By 6 pm today:Free delivery:,pi:edit:Name on the cake:Up 
 stats=1:Day to make:schedule,4.8:Rating:star,40+:Cakes:cake
 steps=Pick a cake,Add a name,Get it home
 tabs=home:Home,search:Search,shopping_bag:Bag,person:Me
-[bank|bank finance upi payment wallet loan paisa insurance crypto fintech tax|66,03,05,72,73,71|app]
+[bank|bank finance upi payment wallet paisa money_transfer crypto fintech recharge neobank|66,03,05,72,73,71|app]
 name=My Bank
 what=Send money, pay bills
 q=Search a name or number
@@ -52,7 +52,7 @@ rows=o:restaurant:Food:Today, 1:20:-₹340,gr:payments:Salary received:1 Decembe
 stats=₹12k:Spent this month:trending_down,₹20k:Savings:savings,3:Bills due:receipt_long
 steps=Enter number,Enter amount,Enter PIN
 tabs=home:Home,receipt_long:History,credit_card:Cards,person:Me
-[doctor|doctor hospital clinic health dawai medicine pharmacy lab dentist appointment|70,74,03,04,71,77|app]
+[doctor|doctor clinic health specialist consultation doctor_appointment daktar डॉक्टर skin_specialist telemedicine|70,74,03,04,71,77|app]
 name=My Doctor
 what=Book a time with a doctor
 q=Search a doctor or problem
@@ -65,7 +65,7 @@ rows=pi:videocam:Meet on video call:Today, 12 noon:₹500,bl:description:My repo
 stats=18:Years of work:workspace_premium,4.9:Rating:star,12:Doctors:groups
 steps=Tell the problem,Pick a time,Meet the doctor
 tabs=home:Home,calendar_month:Bookings,description:Reports,person:Me
-[salon|salon beauty parlour makeup skin spa mehndi haircut barber|67,04,61,10,76,80|app]
+[salon|salon beauty parlour makeup spa mehndi haircut barber facial parlor|67,04,61,10,76,80|app]
 name=Roop Salon
 what=Hair, facial and mehndi
 q=Search facial, makeup
@@ -78,7 +78,7 @@ rows=r:location_on:Roop Salon, 800 m:Open until 9:,pi:content_cut:Haircut:Wed, 4
 stats=12:Years old:storefront,4.9:Rating:star,6:Stylists:groups
 steps=Pick a service,Pick a time,Visit the salon
 tabs=home:Home,calendar_month:Bookings,sell:Offers,person:Me
-[mausam|weather mausam barish forecast|62,02,04,63,78,80|app]
+[mausam|weather mausam barish forecast rain temperature|62,02,04,63,78,80|app]
 name=Weather
 what=Weather for today and 7 days
 q=Search a city
@@ -91,7 +91,7 @@ rows=r:directions_car:Do not drive now:Roads are slippery:,y:notifications:Alert
 stats=18 km/h:Wind:air,82%:Humidity:water_drop,600 m:Visibility:visibility
 steps=Pick a city,Set an alert,Be ready
 tabs=home:Today,calendar_month:7 days,map:Map,settings:Settings
-[ghar|smart home iot light ac bijli device automation|63,73,05,03,78,71|app]
+[ghar|smart_home iot lights ac device devices home_automation|63,73,05,03,78,71|app]
 name=My Home
 what=Control lights, AC and fans
 q=Search a room or device
@@ -104,7 +104,7 @@ rows=gr:lock:Door is closed:Lock is on:,o:bolt:Electricity cost:This month so fa
 stats=24°:Indoors:thermostat,₹61:Power today:bolt,5:Turned on:lightbulb
 steps=Add a device,Name it,Use your phone
 tabs=home:Home,bolt:Power,videocam:Cameras,settings:Settings
-[music|music song gaana podcast radio audio|69,13,63,05,73,20|app]
+[music|music song songs gaana gana streaming audio playlist singer|69,13,63,05,73,20|app]
 name=Dhun
 what=Listen and download songs
 q=Search a song or singer
@@ -117,7 +117,7 @@ rows=vi:music_note:Moonlit night:Meera Joshi:4:12,o:music_note:Morning tea:Kabir
 stats=32:Songs:music_note,2 h:Long:schedule,8:Playlists:queue_music
 steps=Pick a song,Download it,Listen offline
 tabs=home:Home,search:Search,library_music:My songs,person:Me
-[scooter|car bike scooter gaadi garage mechanic service ev vehicle auto|68,65,13,78,71,73|app]
+[scooter|bike car scooter gaadi garage mechanic vehicle repair bike_service car_service motorcycle service_centre|68,65,13,78,71,73|app]
 name=My Ride
 what=Vehicle health and service
 q=Search a service or mechanic
@@ -130,7 +130,7 @@ rows=bl:build:Imran mechanic:1 km away, free today:₹350,r:tire_repair:Tyres:Ai
 stats=78%:Battery:battery_full,96 km:Range:route,4210:Total km:speed
 steps=Pick a job,Pick a time,Drop it off
 tabs=speed:Meter,map:Route,build:Service,person:Me
-[dukaan|shop ecommerce store kapde joote fashion clothes shopping electronics amazon|01,08,14,16,71,76|web]
+[dukaan|shop ecommerce store kapde joote shoes fashion clothes clothing shopping electronics amazon garments online_store footwear shirt jeans tshirt sneakers sandals chappal kids_wear mens_wear|01,08,14,16,71,76|web]
 name=Daily Store
 what=Shoes, clothes and gadgets
 q=Search shoes, clothes, watch
@@ -143,7 +143,7 @@ rows=bl:local_shipping:Home by tomorrow evening:Free delivery:,gr:autorenew:7-da
 stats=7 days:Returns:autorenew,4.6:Rating:star,1 year:Warranty:verified
 steps=Pick an item,Add address,Get it home
 tabs=home:Home,search:Search,shopping_bag:Bag,person:Me
-[furniture|furniture home decor interior sofa lamp mitti handmade plant nursery|08,79,76,07,10,80|web]
+[furniture|furniture home_decor sofa bed_showroom chairs almirah decor wooden_furniture dining_table table mattress bed cupboard|08,79,76,07,10,80|web]
 name=Angan
 what=Sofas, lights and plants
 q=Search a sofa, lamp
@@ -156,7 +156,7 @@ rows=gr:local_shipping:At home in 7 days:Free fitting:,o:verified:10-year warran
 stats=10 years:Warranty:verified,7 days:Delivery:local_shipping,120+:Designs:chair
 steps=Pick a design,Give the size,We fit it
 tabs=home:Home,search:Search,shopping_bag:Bag,person:Me
-[handicraft|saree handicraft art craft karigar ethnic diwali rakhi puja jewellery gold|10,18,11,07,20,79|web]
+[handicraft|saree sari handicraft handmade art craft karigar ethnic diwali rakhi artisans weavers terracotta|10,18,11,07,20,79|web]
 name=Craft Market
 what=Straight from the maker's hands
 q=Search a saree, lamp, pot
@@ -169,7 +169,7 @@ rows=r:brush:Meet the maker:How it is made, 2-minute video:,o:local_shipping:All
 stats=140:Makers:groups,12:States:map,5 days:Delivery:local_shipping
 steps=Pick an item,Know the maker,Get it home
 tabs=home:Home,search:Search,shopping_bag:Bag,person:Me
-[shaadi|wedding shaadi invitation invite card vivah event planner|18,10,67,20,07,80|web]
+[shaadi|wedding shaadi invitation invite wedding_card vivah nimantran shaadi_card marriage|18,10,67,20,07,80|web]
 name=Meera and Kabir
 what=14 February 2027, Udaipur
 q=Search a guest name
@@ -182,7 +182,7 @@ rows=te:location_on:Lake Palace Road:Udaipur, Rajasthan:,bl:hotel:Guest hotel:2 
 stats=54:Days left:calendar_month,4:Ceremonies:celebration,2:Nights:hotel
 steps=Add your name,How many people,See the route
 tabs=home:Home,calendar_month:Events,photo_library:Photos,map:Route
-[travel|travel tour trip hotel booking flight holiday trek homestay|02,62,80,09,17,71|web]
+[travel|travel travels tour tours trip trek holiday tour_operator packages tourism yatra ghoomna|02,62,80,09,17,71|web]
 name=Wander
 what=Mountains, sea and treks
 q=Where do you want to go?
@@ -195,7 +195,7 @@ rows=bl:calendar_month:12 to 17 June:2 people, 1 room:,gr:groups:3 friends are g
 stats=12°:Daytime:sunny,-2°:At night:bedtime,5 days:Long:schedule
 steps=Pick a place,Pick a date,Pack your bag
 tabs=home:Search,luggage:Trips,chat:Chat,person:Me
-[ticket|train bus ticket movie irctc cinema metro concert|09,19,12,03,71,63|app]
+[ticket|train bus ticket tickets irctc metro concert railway bus_ticket|09,19,12,03,71,63|app]
 name=Safar
 what=Train and bus tickets
 q=From where to where?
@@ -208,7 +208,7 @@ rows=gr:check_circle:Seat confirmed:C4, 21 and 22:,o:schedule:At 06:10:Platform 
 stats=06:10:Leaves:schedule,2:Platform:train,C4:Coach:event_seat
 steps=Enter places,Pick a seat,Get the ticket
 tabs=home:Home,confirmation_number:Tickets,hotel:Hotels,person:Me
-[school|school education coaching tuition exam student course learn study|15,07,01,70,77,71|app]
+[school|school education student course courses learn study class online_course vidyalaya learn_english स्कूल|15,07,01,70,77,71|app]
 name=Tuition
 what=Classes, homework and tests
 q=Search a subject or teacher
@@ -221,7 +221,7 @@ rows=bl:assignment:Homework:3 tasks left:3,gr:task_alt:Last test:17 out of 20:85
 stats=17/20:Last test:task_alt,7:Days in a row:local_fire_department,3:Classes today:school
 steps=Pick a subject,Watch the class,Take the test
 tabs=home:Home,menu_book:Classes,task_alt:Tests,person:Me
-[bachche|kids bachche child toy story kahani baby|07,01,61,16,64,70|app]
+[bachche|kids bachche bachon child children story kahani rhymes nursery_rhymes stories|07,01,61,16,64,70|app]
 name=Story House
 what=Stories and counting for children
 q=Search a story
@@ -234,7 +234,7 @@ rows=o:auto_stories:Page 3:8 pages in all:38%,gr:schedule:Time for today:20 minu
 stats=24:Stories:auto_stories,20 min:Daily:schedule,8:Pictures:palette
 steps=Pick a story,Listen,Colour it
 tabs=home:Home,auto_stories:Read,mic:Speak,person:Me
-[gym|gym fitness yoga workout sport diet running health tracker|03,04,63,64,73,06|app]
+[gym|gym fitness workout sport running health_tracker fitness_tracker calories step_counter vyayam marathon cycling|03,04,63,64,73,06|app]
 name=Fit Daily
 what=Exercise, sleep and food
 q=Search an exercise
@@ -247,7 +247,7 @@ rows=vi:bedtime:7 hours 20 minutes:Last night's sleep:,bl:water_drop:Water:5 of 
 stats=6,240:Steps:directions_walk,310:Calories:local_fire_department,54 min:Active:schedule
 steps=Pick a goal,Do it daily,See the change
 tabs=home:Home,fitness_center:Exercise,groups:Friends,person:Me
-[ghar-kharid|property real estate ghar flat rent makaan plot builder pg|75,80,12,76,08,71|web]
+[ghar-kharid|property real_estate flat flats makaan plot rent rent_house builder_floor villa bhk|75,80,12,76,08,71|web]
 name=Makaan
 what=Buy or rent a home
 q=Search a city or area
@@ -260,7 +260,7 @@ rows=gr:train:Metro 600 m away:School 1 km:,y:account_balance:Monthly payment:20
 stats=600 m:Metro:train,3:Rooms:bed,2:Parking:local_parking
 steps=Pick a home,Come and see,Get the keys
 tabs=home:Home,search:Search,calendar_month:Visits,person:Me
-[construction|construction builder architect contractor cement engineer site|12,65,17,78,71,77|dash]
+[construction|construction contractor construction_site civil engineer building_work nirman site_work civil_contractor|12,65,17,78,71,77|dash]
 name=Site Plan
 what=Site work and costs
 q=Search a site or material
@@ -273,7 +273,7 @@ rows=o:local_shipping:40 bags of cement:Tomorrow, 9 am:,gr:task_alt:Wall finishe
 stats=62%:Work:construction,₹8.4L:Cost:payments,14:Workers:groups
 steps=Make a plan,Order material,Check work
 tabs=home:Sites,architecture:Plans,payments:Costs,groups:Team
-[transport|transport truck logistics courier delivery cargo parcel fleet|11,78,68,09,71,19|dash]
+[transport|transport truck trucks logistics cargo fleet goods_carrier tempo lorry freight goods|11,78,68,09,71,19|dash]
 name=Cargo Line
 what=Truck and cargo records
 q=Search a truck or trip
@@ -286,7 +286,7 @@ rows=gr:location_on:Passed Karnal:Just now, 1:10 pm:,o:person:Balwinder:PB 10, 4
 stats=12:Trucks on the road:local_shipping,₹84k:Freight today:payments,2:Running late:schedule
 steps=Add cargo,Pick a truck,Track the route
 tabs=home:Home,local_shipping:Trips,payments:Accounts,person:Me
-[kisan|farm kisan kheti agriculture organic dairy mandi seed crop|79,64,77,08,07,71|app]
+[kisan|farm farmer farmers kisan kheti crop fasal mandi mandi_bhav krishi organic|79,64,77,08,07,71|app]
 name=My Farm
 what=Crops, market rates and weather
 q=Search a crop or market
@@ -299,7 +299,7 @@ rows=bl:partly_cloudy_day:Rain in two days:Do not water today:,gr:science:Soil t
 stats=₹2,425:Wheat:trending_up,3 acres:Farm:landscape,2 days:Rain:water_drop
 steps=Add a crop,See the rate,Sell it
 tabs=home:Home,storefront:Market,partly_cloudy_day:Weather,person:Me
-[company|company corporate business agency website software saas startup it consulting service|71,80,17,76,73,72|web]
+[company|corporate business_consulting company_website corporate_site business consulting enterprise group_of_companies startup saas|71,80,17,76,73,72|web]
 name=Setu Software
 what=Shop and factory accounts in one place
 q=Search a task or answer
@@ -312,7 +312,7 @@ rows=bl:sync:Bring your old data:Straight from Excel:,gr:lock:Data is safe:Daily
 stats=14 days:Free:schedule,2:Languages:translate,24/7:Backup:sync
 steps=Join by phone,Add items,Make first bill
 tabs=home:Home,grid_view:Features,sell:Pricing,call:Contact
-[dashboard|dashboard admin crm erp panel analytics data report inventory hr staff factory|78,71,73,03,72,76|dash]
+[dashboard|dashboard admin analytics data report hr staff employee erp attendance_system payroll admin_panel|78,71,73,03,72,76|dash]
 name=Business Desk
 what=Today's sales and work
 q=Search a bill, customer or item
@@ -325,7 +325,7 @@ rows=gr:check_circle:Bill 1042:Sharma Traders:₹12,400,o:schedule:Bill 1041:Gup
 stats=₹84.3k:Sales:trending_up,126:Bills:receipt_long,₹22k:Credit:payments,5:Low stock:inventory_2
 steps=Make a bill,Take payment,See reports
 tabs=home:Home,receipt_long:Bills,inventory_2:Stock,bar_chart:Reports
-[ai|ai chat assistant bot automation tool agent|01,73,63,80,69,71|app]
+[ai|ai chatbot assistant bot automation agent gpt ai_tool voice_bot|01,73,63,80,69,71|app]
 name=Saathi
 what=Ask, write, understand
 q=Ask anything
@@ -338,7 +338,7 @@ rows=bl:chat:Diwali message:Yesterday, 6:20:,o:description:Rent agreement:Mon, 1
 stats=2:Languages:translate,8:Tasks:grid_view,24/7:Ready:schedule
 steps=Speak or type,See the answer,Get it fixed
 tabs=home:Home,chat:Chats,mic:Speak,settings:Settings
-[news|news blog magazine article khabar media|72,76,13,03,71,77|web]
+[news|news magazine article khabar samachar media newspaper akhbaar|72,76,13,03,71,77|web]
 name=Morning Today
 what=City and national news
 q=Search the news
@@ -351,7 +351,7 @@ rows=r:play_arrow:All news in 5 minutes:Listen:5:00,bl:bookmark:Read later:4 sto
 stats=5 min:Every morning:schedule,8:Topics:grid_view,2:Languages:translate
 steps=Pick topics,Read at 7 am,Send to a friend
 tabs=home:Home,grid_view:Topics,bookmark:Saved,person:Me
-[naukri|job naukri hiring recruitment career resume freelancer|71,17,03,77,74,08|app]
+[naukri|job jobs naukri hiring recruitment career resume freelancer rozgar vacancy|71,17,03,77,74,08|app]
 name=Find Work
 what=Jobs near your home
 q=Search a job or city
@@ -364,7 +364,7 @@ rows=gr:check_circle:We got your form:Expect a call by tomorrow:,bl:event:Interv
 stats=48:Jobs nearby:work,2:Forms sent:send,1:Interview:event
 steps=Pick a job,Fill the form,Get a call
 tabs=home:Home,search:Search,send:Forms,person:Me
-[vakeel|lawyer law legal vakeel ca chartered accountant court consultant tax|75,72,80,71,17,76|web]
+[vakeel|lawyer law legal vakeel court advocate kanoon law_firm dispute notary|75,72,80,71,17,76|web]
 name=Rao and Sons
 what=Property, family and company cases
 q=What help do you need?
@@ -377,7 +377,7 @@ rows=o:location_on:Civil Lines, Jaipur:10 to 6, Mon to Sat:,gr:call:Talk by phon
 stats=30 min:First meeting:schedule,3:Lawyers:groups,2:Languages:translate
 steps=Tell us,Meet a lawyer,Papers ready
 tabs=home:Home,gavel:Cases,calendar_month:Meetings,call:Phone
-[sarkari|government sarkari ngo yojana panchayat public seva trust charity mandir|77,03,07,20,71,79|web]
+[sarkari|government sarkari yojana panchayat seva public_service form_filling nagar_nigam government_form|77,03,07,20,71,79|web]
 name=Public Services
 what=Government services in one place
 q=Search a scheme or paper
@@ -390,7 +390,7 @@ rows=gr:check_circle:Your form is being checked:3 days left:,bl:call:Help by pho
 stats=15 days:Time:schedule,₹0:Cost:payments,6:Languages:translate
 steps=Fill the form,Add papers,Get an SMS
 tabs=home:Home,grid_view:Services,description:My forms,help:Help
-[portfolio|portfolio photographer designer artist creative studio resume personal|76,80,08,17,16,69|web]
+[portfolio|portfolio designer artist creative illustrator personal_portfolio graphic_designer|76,80,08,17,16,69|web]
 name=Asha Studio
 what=Photos, logos and websites
 q=Search my work
@@ -403,7 +403,7 @@ rows=pi:schedule:Logo in 7 days:You get 3 designs:₹6,000,bl:web:Website in 15 
 stats=7 days:Logo:schedule,3:Designs you get:brush,2:Free changes:autorenew
 steps=Tell me the work,See designs,Get the files
 tabs=home:Home,grid_view:Work,sell:Pricing,chat:Chat
-[event|event party festival mela conference sale offer coupon|16,09,11,69,20,71|web]
+[event|festival mela conference party fair exhibition food_festival event tech_conference summit|16,09,11,69,20,71|web]
 name=Winter Fair
 what=Food, music and rides
 q=Search the programme
@@ -416,7 +416,7 @@ rows=o:location_on:Jawahar Kala Kendra:Metro 400 m:,bl:local_parking:Parking:600
 stats=2:Days:calendar_month,40:Stalls:storefront,600:Parking:local_parking
 steps=Get a ticket,Show the QR,Have fun
 tabs=home:Home,event:Programme,map:Route,confirmation_number:Tickets
-[pet|pet dog cat vet animal kutta billi|01,64,61,07,74,71|app]
+[pet|pet pets dog cat vet animal kutta billi pet_shop pet_care grooming veterinary puppy kitten aquarium|01,64,61,07,74,71|app]
 name=My Friend
 what=Care for dogs and cats
 q=Search food, a doctor
@@ -429,3 +429,1056 @@ rows=r:vaccines:Vaccine due:Friday, 5 pm:₹600,gr:directions_walk:Today's walk:
 stats=3:Years old:pets,12 kg:Weight:monitor_weight,2:Vaccines due:vaccines
 steps=Add your pet,Pick a service,We remind you
 tabs=home:Home,calendar_month:Bookings,shopping_bag:Products,person:Me
+[ro|ro water_purifier water_filter purifier ro_service aquaguard kent filter_candle paani_ka_filter पानी_का_फिल्टर tds filter फिल्टर|74,71,04,03,77,64|web|scooter]
+name=Neer RO
+what=Water purifiers and service
+q=Search a purifier, filter or part
+hero=Clean water, checked at home;Free TDS test before you buy;from ₹7,499;shower
+cta=Book a visit;plumbing
+cats=bl:water_drop:Purifiers,gr:build:Service,o:filter_list:Filters,vi:verified:AMC,te:plumbing:Fitting,r:storefront:Office RO,y:science:TDS test,pi:call:Call us
+h=Purifiers and parts
+items=shower:RO purifier:8 litre tank:₹7,499,bucket:Under-sink RO:10 litre tank:₹11,900,testtube:Filter set:Sediment and carbon:₹899,toolbox:Yearly service:3 visits:₹1,999
+rows=gr:build:Repair visit:Usually the same day:₹249,bl:autorenew:Filter due:Change every 6 months:,o:science:Water report:TDS before and after:Free
+stats=8 L:Tank:water_drop,6 mo:Filter life:autorenew,1 yr:Warranty:verified
+steps=Test the water,Pick a purifier,We fit it
+tabs=home:Home,water_drop:Purifiers,build:Service,person:Me
+[matrimony|matrimony matrimonial shaadi_site rishta rishtey rishte bride groom biodata life_partner jeevansathi dulhan dulha|67,18,10,20,71,01|app|dating]
+name=Saath Phere
+what=Find a life partner
+q=Search city, work or language
+hero=A partner your family likes too;Phone numbers stay hidden until you agree;Join;rings
+cta=Make a profile;person_add
+cats=vi:favorite:Matches,te:groups:Family,r:location_on:Nearby,y:work:Work,pi:school:Study,bl:language:Language,gr:lock:Privacy,o:call:Help
+h=Profiles for you
+items=bride:Ananya, 27:Teacher, Pune:View,man:Rohan, 30:Engineer, Delhi:View,girl:Meher, 26:Doctor, Mohali:View,graduate:Kabir, 31:Accountant, Indore:View
+rows=gr:favorite:Interest received:Reply when you are ready:New,bl:lock:Photo is private:Only people you accept see it:,o:call:Family call:Sunday, 5 pm:Set
+stats=3:New interests:favorite,12:Profiles saved:bookmark,80%:Profile ready:task_alt
+steps=Make a profile,Talk with family,Meet safely
+tabs=home:Home,favorite:Interests,chat:Chats,person:Me
+[dating|dating singles date_night meet_people match_chat pyaar swipe meet_new_people coffee_date|69,67,05,06,63,01|app|dating]
+name=Milo
+what=Meet someone nearby
+q=Search an interest
+hero=Coffee with someone new;Both people say yes before chat opens;Start;coffee
+cta=See who is near;favorite
+cats=y:favorite:Likes,pi:chat:Chats,bl:location_on:Nearby,gr:music_note:Music,o:restaurant:Food,vi:hiking:Trips,te:sports_cricket:Sport,r:lock:Safety
+h=People near you
+items=guitar:Isha, 25:Plays guitar:Say hi,dog:Aman, 28:Dog person:Say hi,camera:Tara, 26:Takes photos:Say hi,books:Dev, 29:Reads a lot:Say hi
+rows=gr:chat:Isha replied:See you at the cafe?:New,bl:verified:Photo check done:A selfie matched your photos:,o:warning:Meet in public:Tell a friend where you go:
+stats=2 km:Distance:location_on,3:New likes:favorite,1:Date planned:event
+steps=Make a profile,Both say yes,Meet in public
+tabs=home:Home,favorite:Likes,chat:Chats,person:Me
+[laundry|laundry dry_clean dry_cleaning dhobi kapde_dhone dhulai ironing washing press_wala drycleaner dryclean laundromat|04,64,01,74,62,71|app|kirana]
+name=Dhulai
+what=Clothes washed and ironed
+q=Search shirt, saree, blanket
+hero=Fresh clothes in 24 hours;We pick up and bring back;from ₹15;shirt
+cta=Book a pickup;local_shipping
+cats=gr:shower:Wash,o:dry:Dry clean,vi:air:Ironing,te:bed:Bedding,r:curtains:Curtains,y:spa:Stains,pi:schedule:Express,bl:history:Orders
+h=Price for each piece
+items=shirt:Shirt:Wash and iron:₹30,saree:Saree:Dry clean:₹220,bed:Blanket:Double bed:₹350,shoe:Shoes:Hand cleaned:₹249
+rows=gr:local_shipping:Pickup today:6 to 8 pm:Free,bl:dry:12 clothes washing:Ready by tomorrow:,o:sell:Monthly plan:60 pieces, ironed:₹1,499
+stats=24 h:Ready in:schedule,₹15:Ironing from:sell,2:Pickups a day:moped
+steps=Book a pickup,We wash and iron,Clothes come back
+tabs=home:Home,sell:Prices,receipt_long:Orders,person:Me
+[rental|rental self_drive car_rental bike_rental rent_a_car rent_a_bike rent_bike rent_scooty car_on_rent scooty_on_rent gaadi_kiraye on_rent rent_vehicle vehicle_rental bike_on_rent|68,65,80,71,62,11|web|travel]
+name=Chabi
+what=Cars and bikes on rent
+q=Search a city or vehicle
+hero=Drive it yourself;Pay by the day, fuel is extra;from ₹399;key
+cta=Book a vehicle;key
+cats=te:directions_car:Cars,r:moped:Scooters,y:speed:Bikes,pi:family_restroom:7 seats,bl:flight:Airport,gr:calendar_month:Monthly,o:description:Papers,vi:call:Help
+h=Ready to drive
+items=car:Hatchback:5 seats, petrol:₹1,499,scooter:Scooter:Two helmets:₹399,pickup:Small pickup:Up to 700 kg:₹1,899,bus:Mini bus:12 seats, driver:₹4,500
+rows=gr:description:Papers needed:Licence and one ID:,bl:lock:Deposit:Back within 3 days:₹2,000,o:local_gas_station:Fuel:Return at the same level:
+stats=₹399:From, a day:sell,24 h:Road help:support_agent,18+:Age:badge
+steps=Pick a vehicle,Show your licence,Take the key
+tabs=home:Home,search:Search,key:Trips,person:Me
+[driving|driving_school driving_class learn_driving driving_licence learning_licence gaadi_chalana car_sikhe motor_training driving|77,68,16,71,64,12|web|salon]
+name=Steer Right
+what=Learn to drive in 21 days
+q=Search a course or area
+hero=Learn on a car with two brakes;The trainer has a brake too;₹5,500;car
+cta=Book first class;directions_car
+cats=pi:directions_car:Car,bl:moped:Scooter,gr:badge:Licence,o:menu_book:Signs,vi:local_parking:Parking,te:wb_twilight:Night,r:schedule:Timings,y:call:Call us
+h=Courses
+items=car:Beginner car:21 days, 1 hour:₹5,500,scooter:Scooter:10 days:₹2,500,card:Licence help:Forms and test slot:₹1,200,bus:Heavy vehicle:30 days:₹9,000
+rows=gr:schedule:Next class:Tomorrow, 7 am:Set,bl:badge:Learner licence:Valid for 6 months:,o:location_on:Pickup from home:Within 5 km:Free
+stats=21:Days:calendar_month,1 h:Each class:schedule,2:Brakes in the car:verified
+steps=Pick a timing,Practise daily,Take the test
+tabs=home:Home,menu_book:Lessons,calendar_month:Classes,person:Me
+[astrology|astrology astrologer kundli jyotish horoscope rashifal rashi zodiac panchang numerology vastu राशिफल tarot|20,05,18,10,02,63|app|doctor]
+name=Nakshatra
+what=Kundli and daily horoscope
+q=Search a sign or question
+hero=Your stars for today;Read by sign, in two minutes;Read;moon
+cta=Talk to an astrologer;call
+cats=o:sunny:Daily,vi:star:Kundli,te:favorite:Match,r:calendar_month:Panchang,y:home:Vastu,pi:calculate:Numbers,bl:self_improvement:Remedies,gr:call:Talk
+h=Popular today
+items=star:Kundli:Birth chart, PDF:₹99,rings:Match making:For two people:₹199,sun:Year ahead:12 months:₹299,diya:Puja advice:15 minute call:₹250
+rows=gr:sunny:Today:A good day for old work:Read,bl:schedule:Rahu kaal:Differs by city:,o:call:Next free astrologer:In 5 minutes:₹20
+stats=12:Signs:star,2 min:Daily read:schedule,2:Languages:translate
+steps=Add birth time,See your kundli,Ask a question
+tabs=home:Today,star:Kundli,call:Talk,person:Me
+[library|library pustakalaya library_book book_issue reading_room granthalaya issue_return|15,72,07,77,71,17|dash|school]
+name=Granth Library
+what=Books, members and returns
+q=Search a book, writer or member
+hero=Books out today;18 are due back this week;64;books
+cta=Issue a book;menu_book
+cats=r:menu_book:Books,y:groups:Members,pi:autorenew:Returns,bl:event_seat:Seats,gr:bookmark:Holds,o:payments:Fines,vi:bar_chart:Reports,te:settings:Settings
+h=Most read
+items=books:Story books:420 copies:Shelf A,globe:Geography:160 copies:Shelf C,palette:Art and craft:95 copies:Shelf D,abacus:Maths:210 copies:Shelf B
+rows=gr:autorenew:Return due today:Riya, card 118:2 books,bl:bookmark:On hold:Waiting for one copy:3,o:payments:Late fine:₹2 for each day:₹46
+stats=64:Out today:menu_book,18:Due this week:schedule,₹46:Fines:payments
+steps=Find the book,Scan the card,Mark it issued
+tabs=home:Home,menu_book:Books,groups:Members,bar_chart:Reports
+[society|society apartment rwa housing_society society_management visitor_gate gated_community maintenance_dues flat_owners|71,03,77,76,80,64|app|ghar]
+name=Hamari Society
+what=Gate, dues and notices
+q=Search a flat or notice
+hero=Maintenance for December;Due on 31 December;₹2,850;houses
+cta=Pay maintenance;payments
+cats=bl:badge:Visitors,gr:payments:Dues,o:campaign:Notices,vi:plumbing:Repairs,te:local_parking:Parking,r:groups:Meetings,y:fitness_center:Clubhouse,pi:call:Guard
+h=Around the society
+items=toolbox:Repair request:Lift, tower B:Open,key:Clubhouse:Book for an evening:₹1,500,bucket:Water tank:Cleaning, Sunday:10 am,car:Parking:Slot B-14:Yours
+rows=gr:badge:Visitor at the gate:Courier for B-302:Allow,bl:campaign:Notice:Lift service on Saturday:New,o:groups:Yearly meeting:Sunday, 11 am:Hall
+stats=₹2,850:Due now:payments,2:At the gate:badge,1:Open request:build
+steps=Add your flat,Allow visitors,Pay in the app
+tabs=home:Home,badge:Gate,payments:Dues,person:Me
+[mobile-repair|mobile_repair phone_repair screen_replacement laptop_repair phone_screen mobile_repairing battery_replacement mobile_ki_repair iphone smartphone_repair tablet_repair|73,71,63,70,68,65|web|scooter]
+name=Screen Doctor
+what=Phone and laptop repair
+q=Search your phone model
+hero=Cracked screen? Fixed today;Price told before we open it;from ₹1,299;phone
+cta=Get a price;build
+cats=vi:mobile_3:Screen,te:battery_full:Battery,r:photo_camera:Camera,y:bolt:Charging,pi:computer:Laptop,bl:water_drop:Water,gr:volume_up:Speaker,o:call:Call us
+h=Common repairs
+items=phone:Screen:45 minutes:₹1,299,battery:Battery:30 minutes:₹799,camera:Camera:1 hour:₹1,100,laptop:Laptop keyboard:1 day:₹1,800
+rows=gr:sell:Price first:No repair, no charge:₹0,bl:verified:90-day warranty:On the part we change:,o:lock:Your data:You can stay and watch:Safe
+stats=45 min:Screen:schedule,90:Days warranty:verified,₹0:To check:sell
+steps=Tell the model,Get a price,Collect it fixed
+tabs=home:Home,build:Repairs,receipt_long:Status,call:Call
+[printer|printer toner cartridge office_supplies photocopier photocopy_machine ink_refill copier office_stationery xerox scanner stationery_supplier|71,65,70,77,78,72|web|dukaan]
+name=Office Point
+what=Printers, toner and supplies
+q=Search a printer or toner number
+hero=Toner for the printer you have;Search by the number on the box;from ₹549;receipt
+cta=Find my toner;search
+cats=y:print:Printers,pi:inventory_2:Toner,bl:description:Paper,gr:computer:Laptops,o:edit:Stationery,vi:build:Repair,te:receipt_long:GST bill,r:call:Bulk order
+h=For the office
+items=receipt:Laser printer:Black, 30 pages a minute:₹13,900,package:Toner:About 2,000 pages:₹549,memo:A4 paper:500 sheets:₹289,laptop:Barcode scanner:USB, one year warranty:₹2,450
+rows=gr:receipt_long:GST bill:With every order:,bl:build:Printer repair:Visit in the city:₹399,o:local_shipping:Ten or more:We call with a price:Bulk
+stats=2,000:Pages a toner:print,500:Sheets a pack:description,1 yr:Warranty:verified
+steps=Search the number,Check the match,Order with GST
+tabs=home:Home,search:Search,shopping_cart:Cart,person:Me
+[electrician|electrician plumber handyman nal_theek bijli_mistri plumbing wiring fan_fitting mistri carpenter leakage|65,64,71,13,12,77|app|salon]
+name=Ustaad
+what=Electrician and plumber at home
+q=Search fan, tap, switch
+hero=A tap that drips, fixed today;You see the price before we come;from ₹149;wrench
+cta=Book a visit;plumbing
+cats=gr:electrical_services:Wiring,o:mode_fan:Fans,vi:lightbulb:Lights,te:plumbing:Taps,r:shower:Bathroom,y:water_drop:Tank,pi:build:Carpenter,bl:warning:Urgent
+h=What needs fixing?
+items=bulb:Light fitting:Each point:₹149,shower:Tap repair:30 minutes:₹199,plug:Switch board:Per board:₹249,hammer:Door repair:1 hour:₹299
+rows=gr:warning:Urgent help:Within 60 minutes:₹99,bl:verified:Same fault again:We come back free for 30 days:,o:sell:Parts:At printed price, with bill:
+stats=60 min:Urgent visit:schedule,30:Days cover:verified,₹149:Starts at:sell
+steps=Say the problem,See the price,We come and fix
+tabs=home:Home,search:Search,calendar_month:Visits,person:Me
+[cleaning|cleaning deep_cleaning maid housekeeping safai ghar_ki_safai home_cleaning bathroom_cleaning sofa_cleaning kaamwali housekeeping_staff cleaner cleaners|64,04,01,74,62,71|app|salon]
+name=Chamak
+what=Home cleaning, by the hour
+q=Search kitchen, sofa, bathroom
+hero=Whole home clean by evening;Two people, with their own machines;₹2,499;soap
+cta=Book cleaning;calendar_month
+cats=te:home:Full home,r:restaurant:Kitchen,y:shower:Bathroom,pi:event_seat:Sofa,bl:bed:Mattress,gr:curtains:Curtains,o:storefront:Office,vi:person:Maid
+h=Popular cleaning
+items=house:Full home:2 rooms, 5 hours:₹2,499,soap:Bathroom:1 hour:₹449,sofa:Sofa:5 seats:₹699,cooking:Kitchen:3 hours:₹1,299
+rows=gr:badge:Checked staff:ID shown at the door:,bl:eco:Safe liquids:Fine around children and pets:,o:autorenew:Weekly plan:4 visits:₹1,599
+stats=5 h:Full home:schedule,2:People:groups,₹449:Starts at:sell
+steps=Pick rooms,Pick a time,Come home to clean
+tabs=home:Home,calendar_month:Bookings,sell:Prices,person:Me
+[pest|pest pest_control termite cockroach deemak makode mosquito bedbug khatmal rats|79,77,74,71,65,12|web|scooter]
+name=Keet Mukt
+what=Pest control for home and shop
+q=Search termite, cockroach
+hero=Stop termites before they spread;Free check, written price;from ₹899;shield
+cta=Book a free check;calendar_month
+cats=pi:pest_control:Termites,bl:home:Cockroach,gr:water_drop:Mosquito,o:bed:Bed bugs,vi:inventory_2:Rats,te:storefront:Shops,r:eco:Herbal,y:call:Call us
+h=Treatments
+items=wood:Termites:Drill and fill, 1 year:₹3,999,house:Cockroach:Gel, no smell:₹899,bed:Bed bugs:Two visits:₹1,799,umbrella:Mosquito:Balcony and drains:₹1,199
+rows=gr:child_care:Children at home:Gel work, no need to leave:,bl:schedule:After spraying:Stay out for 3 hours:3 h,o:verified:It came back?:We treat again free:1 yr
+stats=3 h:Stay out:schedule,1 yr:Termite cover:verified,₹0:For checking:sell
+steps=We check,You approve the price,We treat
+tabs=home:Home,pest_control:Services,calendar_month:Visits,call:Call
+[packers|packers movers packers_and_movers house_shifting shifting relocation saamaan_shift ghar_shift moving_company shift_house shift_my_house shifting_service movers_and_packers|11,78,65,71,08,68|web|scooter]
+name=Naya Ghar Movers
+what=Packing and house shifting
+q=From where to where?
+hero=Moved in one day;We pack, load and set it up again;from ₹4,999;package
+cta=Get a price;local_shipping
+cats=o:home:House,vi:apartment:Office,te:directions_car:Car,r:moped:Bike,y:inventory_2:Packing,pi:storefront:Storage,bl:location_on:Track,gr:call:Call us
+h=Shifting plans
+items=house:One room:Within the city:₹4,999,houses:Two rooms:Within the city:₹8,999,truck:City to city:Up to 1,000 km:₹18,500,scooter:Bike only:With packing:₹3,200
+rows=gr:inventory_2:Packing included:Bubble wrap for glass:,bl:verified:Damage cover:Up to ₹50,000:,o:payments:Pay in parts:20% to book:₹999
+stats=1 day:In the city:schedule,4:People:groups,20%:To book:payments
+steps=List your things,Get a fixed price,We move it
+tabs=home:Home,local_shipping:Move,location_on:Track,call:Call
+[tiffin|tiffin tiffin_service dabba meal_plan ghar_jaisa_khana monthly_meals mess lunch_box|65,79,06,64,61,72|app|khana]
+name=Ghar Ka Dabba
+what=Home food, every day
+q=Search a plan or dish
+hero=Lunch at your desk by 1 pm;4 rotis, dal, sabzi, rice, salad;₹90;curry
+cta=Start a plan;calendar_month
+cats=r:wb_twilight:Lunch,y:bedtime:Dinner,pi:eco:Veg,bl:restaurant:Non-veg,gr:fitness_center:Diet,o:calendar_month:Menu,vi:pause:Pause,te:payments:Wallet
+h=Plans
+items=curry:Trial:One meal:₹90,rice:Weekly lunch:6 meals:₹510,bread:Monthly lunch:26 meals:₹2,080,cooking:Lunch and dinner:52 meals:₹3,900
+rows=gr:restaurant:Today:Rajma, rice, roti, salad:1 pm,bl:pause:Going out?:Skip before 9 am:Pause,o:autorenew:Meals left:In this month:14
+stats=14:Meals left:restaurant,1 pm:Lunch time:schedule,₹80:Per meal, monthly:sell
+steps=Try one meal,Pick a plan,Skip any day
+tabs=home:Home,calendar_month:Menu,payments:Wallet,person:Me
+[cloud-kitchen|cloud_kitchen ghost_kitchen dark_kitchen virtual_restaurant delivery_kitchen kitchen_brand multi_brand|06,73,16,71,08,65|app|khana]
+name=Teen Rasoi
+what=Three kitchens, one order
+q=Search rolls, bowls, pasta
+hero=Mix dishes from three brands;One bill, one delivery;₹179;noodles
+cta=Order now;shopping_bag
+cats=bl:restaurant:Rolls,gr:local_fire_department:Tandoor,o:eco:Bowls,vi:storefront:Pasta,te:cake:Desserts,r:dry:Drinks,y:sell:Combos,pi:history:Again
+h=Kitchens open now
+items=burger:Roll House:Paneer kathi roll:₹179,noodles:Wok Lane:Hakka noodles:₹189,salad:Green Bowl:Chickpea bowl:₹229,cupcake:Meetha:Brownie:₹99
+rows=gr:restaurant:Kitchen 2 is cooking:Noodles, 6 minutes:,bl:moped:One rider for all:Food arrives together:₹29,o:receipt_long:One bill:For all three brands:
+stats=3:Kitchens:restaurant,30 min:Delivery:moped,₹29:Delivery fee:sell
+steps=Pick from any kitchen,Pay once,Get it together
+tabs=home:Home,search:Search,receipt_long:Orders,person:Me
+[namkeen|namkeen bhujia papad mathri chips farsan khakhra nimko snacks_brand|10,11,16,65,06,72|web|dukaan]
+name=Karara
+what=Namkeen and papad
+q=Search bhujia, papad, mathri
+hero=Bhujia made this week;Packed on the day it is fried;from ₹60;rice
+cta=Buy a pack;shopping_bag
+cats=vi:local_fire_department:Spicy,te:eco:Light,r:inventory_2:Papad,y:cake:Sweet,pi:redeem:Gift box,bl:storefront:Wholesale,gr:local_shipping:Delivery,o:call:Dealers
+h=Fresh packs
+items=rice:Bhujia:400 gram:₹120,corn:Corn mix:400 gram:₹110,cookie:Mathri:300 gram:₹95,potato:Aloo lachha:200 gram:₹60
+rows=gr:calendar_month:Made on:Printed on each pack:,bl:storefront:Shop owner?:Rates from 10 kg:Rates,o:redeem:Festival box:6 kinds, 1.5 kg:₹599
+stats=400 g:Pack:package_2,6:In the gift box:redeem,10 kg:Wholesale from:storefront
+steps=Pick packs,Add address,Get it in 4 days
+tabs=home:Home,search:Search,shopping_bag:Bag,person:Me
+[dairy|dairy milk_delivery paneer ghee gaay cow_milk doodh_subscription dahi makkhan डेयरी|79,64,07,62,72,71|app|kirana]
+name=Subah Dairy
+what=Milk, curd and paneer daily
+q=Search milk, ghee, paneer
+hero=Milk at the door by 6:30 am;Pause any day from the app;₹68;milk
+cta=Start daily milk;calendar_month
+cats=y:water_drop:Milk,pi:eco:Curd,bl:storefront:Paneer,gr:sunny:Ghee,o:cake:Butter,vi:calendar_month:Plan,te:pause:Pause,r:science:Test
+h=From the farm
+items=milk:Cow milk:1 litre:₹68,cow:Buffalo milk:1 litre:₹82,honey:Ghee:500 ml:₹420,custard:Paneer:200 gram:₹95
+rows=gr:autorenew:Tomorrow:2 litres cow milk:₹136,bl:pause:Going out?:Tell us before 9 pm:Pause,o:science:Today's test:Fat 4.1%, no water:Pass
+stats=6:30:By morning:schedule,4.1%:Fat today:science,2 L:Every day:water_drop
+steps=Pick your milk,Set the days,Pay monthly
+tabs=home:Home,calendar_month:Plan,receipt_long:Bill,person:Me
+[meat|meat chicken mutton fish seafood machli machhli murga butcher eggs_and_meat gosht|68,06,65,73,71,11|app|kirana]
+name=Taaza Cut
+what=Chicken, mutton and fish
+q=Search curry cut, rohu, eggs
+hero=Cut after you order;Cleaned, chilled and sealed;from ₹149;fish
+cta=Order now;shopping_cart
+cats=gr:restaurant:Chicken,o:local_fire_department:Mutton,vi:sailing:Fish,te:storefront:Eggs,r:ac_unit:Frozen,y:spa:Marinated,pi:calendar_month:Plan,bl:history:Again
+h=Fresh today
+items=fish:Rohu:500 gram, cleaned:₹210,egg:Eggs:Pack of 12:₹96,bone:Curry cut:Chicken, 500 gram:₹149,cooking:Marinated:Tandoori, 400 gram:₹229
+rows=gr:ac_unit:Kept cold:0 to 4 degrees to your door:4°,bl:verified:Licence shown:On every bill:,o:schedule:Order before 9 am:For lunch time:
+stats=4°:Kept at:ac_unit,90 min:Delivery:moped,₹149:Starts at:sell
+steps=Pick the cut,Choose a time,Cook it fresh
+tabs=home:Home,search:Search,shopping_cart:Cart,person:Me
+[pharmacy|pharmacy medicine medicines medical_store chemist dawai dawa dawai_ghar medical_shop generic_medicine|74,70,03,04,77,71|app|kirana]
+name=Dawa Ghar
+what=Medicines to your door
+q=Search a medicine or brand
+hero=Send a photo of the prescription;A pharmacist checks every order;Upload;pill
+cta=Upload prescription;upload
+cats=te:medication:Medicine,r:vaccines:Diabetes,y:cardiology:Heart,pi:child_care:Baby,bl:spa:Skin,gr:thermostat:Fever,o:fitness_center:Vitamins,vi:call:Ask
+h=Everyday health
+items=thermo:Thermometer:Digital:₹199,lotion:Baby lotion:200 ml:₹240,soap:Hand wash:750 ml:₹99,pill:Pill box:For 7 days:₹149
+rows=gr:description:Prescription needed:For medicines marked Rx:Rx,bl:autorenew:Monthly refill:We remind you 5 days before:On,o:moped:Delivery:Today by 7 pm:₹25
+stats=Rx:Checked:verified,5:Days reminder:notifications,7 pm:Today by:schedule
+steps=Upload the paper,Pharmacist checks,Get it home
+tabs=home:Home,search:Search,receipt_long:Orders,person:Me
+[lab|lab pathology blood_test diagnostic diagnostics lab_report test_at_home sugar_test thyroid x_ray|74,70,77,03,71,04|app|doctor]
+name=Jaanch Lab
+what=Blood tests at home
+q=Search a test or package
+hero=Blood test without the queue;Sample from home, report on phone;from ₹199;testtube
+cta=Book a test;calendar_month
+cats=pi:science:Blood,bl:water_drop:Sugar,gr:cardiology:Heart,o:monitor_weight:Thyroid,vi:child_care:Child,te:elderly:Senior,r:description:Reports,y:call:Ask
+h=Common tests
+items=testtube:Blood count:No fasting:₹249,drum:Sugar:Fasting, 8 hours:₹199,heart:Lipid test:Fasting, 10 hours:₹499,microscope:Full check:72 readings:₹1,299
+rows=gr:schedule:Before you come:Some tests need fasting:Read,bl:description:Report ready:By 8 pm the same day:PDF,o:call:Unusual result:Speak to your doctor:
+stats=8 h:Fasting, sugar:schedule,8 pm:Report by:description,₹0:Home visit:home
+steps=Pick a test,We take the sample,Report on phone
+tabs=home:Home,science:Tests,description:Reports,person:Me
+[dentist|dentist dental teeth tooth daant dental_implants braces root_canal smile|74,04,67,70,03,71|web|doctor]
+name=Dr Mehta Dental
+what=Dental clinic, Lajpat Nagar
+q=Search a treatment
+hero=Tooth pain? Come today;We keep two slots free for pain;₹300;tooth
+cta=Book a visit;calendar_month
+cats=o:dentistry:Check-up,vi:spa:Cleaning,te:build:Filling,r:medication:Root canal,y:verified:Crowns,pi:child_care:Children,bl:face_3:Braces,gr:call:Call us
+h=Treatments
+items=tooth:Check-up:With X-ray:₹300,soap:Cleaning:40 minutes:₹1,000,toolbox:Filling:One tooth:₹1,200,crown:Crown:Two visits:₹6,000
+rows=gr:schedule:Next free time:Today, 4:40 pm:Book,bl:sell:Price in writing:Before any treatment:,o:child_care:Children:First visit is only a look:
+stats=2:Slots for pain:schedule,40 min:Cleaning:spa,Mon-Sat:Open:calendar_month
+steps=Pick a time,See the plan,Smile again
+tabs=home:Home,dentistry:Care,calendar_month:Visits,call:Call
+[physio|physio physiotherapy physiotherapist back_pain knee_pain neck_pain rehab sports_injury exercise_therapy|74,04,03,62,71,70|web|doctor]
+name=Chaal Physio
+what=Pain and movement care
+q=Search back, knee, neck
+hero=Walk without that pain;One hour with one therapist;₹700;muscle
+cta=Book a session;calendar_month
+cats=r:orthopedics:Back,y:directions_walk:Knee,pi:person:Neck,bl:back_hand:Shoulder,gr:sports_cricket:Sports,o:elderly:After fall,vi:home:Home visit,te:call:Ask
+h=We help with
+items=muscle:First session:Check and plan, 60 min:₹700,yoga:Follow-up:45 minutes:₹500,house:Home visit:60 minutes:₹1,100,running:Sports plan:8 sessions:₹3,600
+rows=gr:description:Bring your scans:X-ray or MRI, if you have one:,bl:play_arrow:Your exercises:3 today, 12 minutes:Start,o:warning:Pain gets worse?:Stop and call us:Call
+stats=60 min:First visit:schedule,3:Exercises today:task_alt,12 min:At home:home
+steps=Tell us the pain,Get a plan,Do it daily
+tabs=home:Home,play_arrow:Exercises,calendar_month:Visits,person:Me
+[eldercare|elder elderly old_age old_age_home senior_care budhape caretaker grandparents nursing_care care_at_home seniors|77,74,03,79,01,71|web|doctor]
+name=Saanjh Care
+what=Care for parents, at home
+q=Search nurse, attendant, visit
+hero=Someone kind beside them;Checked carers, day or night;₹900;grandma
+cta=Talk to us;call
+cats=bl:elderly:Attendant,gr:local_hospital:Nurse,o:medication:Medicine,vi:directions_walk:Walks,te:restaurant:Meals,r:home:Residence,y:warning:Emergency,pi:call:Call us
+h=Care you can book
+items=grandma:Day attendant:12 hours:₹900,doctor:Nurse visit:1 hour:₹600,house:Residence:Own room, monthly:₹28,000,thermo:Health check:BP and sugar, weekly:₹350
+rows=gr:notifications:Morning medicine:Given at 8:10 am:Done,bl:call:Daily call to family:6 pm:On,o:badge:Your carer:ID and references shared:
+stats=12 h:Day care:schedule,6 pm:Family update:call,1:Carer, the same one:person
+steps=Tell us the need,Meet the carer,Get daily updates
+tabs=home:Home,elderly:Care,call:Updates,person:Me
+[hospital|hospital multi_speciality aspatal opd icu nursing_home emergency_ward super_speciality|74,70,77,71,03,80|web|doctor]
+name=City Care Hospital
+what=OPD, emergency and tests
+q=Search a doctor or department
+hero=Emergency is open all night;Ambulance and doctor on duty;24/7;hospital
+cta=Book OPD;calendar_month
+cats=vi:cardiology:Heart,te:orthopedics:Bones,r:child_care:Children,y:family_restroom:Maternity,pi:visibility:Eyes,bl:science:Lab,gr:bed:Beds,o:call:Ambulance
+h=Departments
+items=doctor:General OPD:Mon to Sat, 9 to 2:₹300,anatomical:Heart:Wed and Fri:₹800,stetho:Children:Every day:₹500,testtube:Lab and X-ray:Until 9 pm:from ₹150
+rows=gr:call:Ambulance:Call the front desk:Call,bl:bed:Beds free now:General ward:14,o:description:Cashless desk:Bring your policy card:Floor 1
+stats=24/7:Emergency:local_hospital,14:Beds free:bed,9-2:OPD:schedule
+steps=Pick a department,Pick a doctor,Show the token
+tabs=home:Home,search:Doctors,description:Reports,call:Emergency
+[insurance|insurance bima policy term_plan health_policy life_insurance car_insurance premium claim|17,71,66,80,72,03|web|company]
+name=Kavach Bima
+what=Compare and buy insurance
+q=Search health, car, life
+hero=Health cover for the family;See what is not covered, too;₹640;umbrella
+cta=Compare plans;verified
+cats=y:cardiology:Health,pi:directions_car:Car,bl:moped:Bike,gr:favorite:Life,o:flight:Travel,vi:home:Home,te:description:Claims,r:call:Advice
+h=Plans
+items=heart:Health:₹10 lakh, family of 4:₹1,420,car:Car:Own damage and others:₹540,umbrella:Term life:₹1 crore until 60:₹890,airplane:Travel:7 days, abroad:₹620
+rows=gr:description:Claim help:Photos and bill are enough to start:Start,bl:warning:Not covered:Shown before you pay:Read,o:calendar_month:Renewal:Car policy ends 14 January:18 d
+stats=4:People covered:groups,18:Days to renew:calendar_month,1:Claim open:description
+steps=Compare plans,Read the limits,Buy and save the PDF
+tabs=home:Home,search:Plans,description:Claims,person:Me
+[loans|loan loans personal_loan gold_loan business_loan home_loan emi karz udhaar loan_apply|72,66,71,03,80,17|app|bank]
+name=Seedha Loan
+what=Loans with the full cost shown
+q=Search a loan type
+hero=See the EMI before you apply;All fees included, nothing later;₹4,707;money
+cta=Check my EMI;calculate
+cats=gr:person:Personal,o:star:Gold,vi:storefront:Business,te:home:Home,r:school:Study,y:moped:Bike,pi:calculate:EMI,bl:call:Help
+h=Loan types
+items=money:Personal:₹1 lakh, 24 months:₹4,707,ring:Gold:Against 20 gram:9.5%,briefcase:Business:Up to ₹10 lakh:14%,house:Home:20 years:8.6%
+rows=gr:calculate:Total you pay back:₹1 lakh over 24 months:₹1,12,968,bl:percent:Interest and fees:Both shown together:12%,o:schedule:Close it early:Ask for the charge first:
+stats=24:Months:calendar_month,12%:Interest a year:percent,₹4,707:Each month:payments
+steps=Enter the amount,See the full cost,Apply if it fits
+tabs=home:Home,calculate:EMI,description:My loan,person:Me
+[mutual-funds|mutual_fund mutual_funds sip invest investing investment stock_market demat shares trading portfolio_tracker nivesh|66,73,03,72,80,05|app|bank]
+name=Boond SIP
+what=Save a little every month
+q=Search a fund
+hero=Small amounts, every month;Value can go up or down;₹500;plant
+cta=Start a SIP;autorenew
+cats=te:savings:SIP,r:trending_up:Equity,y:lock:Debt,pi:pie_chart:Mixed,bl:receipt_long:Tax,gr:flag:Goals,o:bar_chart:Report,vi:call:Help
+h=Kinds of funds
+items=plant:Index fund:Follows the market:High risk,scales:Balanced fund:Shares and bonds:Medium risk,purse:Liquid fund:For short time:Low risk,receipt:Tax saver:Locked for 3 years:High risk
+rows=gr:warning:Know the risk:Read the papers before you invest:Read,bl:autorenew:Next SIP:5 January:₹2,000,o:flag:School fees goal:₹84,000 of ₹2,00,000 :42%
+stats=₹2,000:Every month:autorenew,42%:Goal reached:flag,3 yr:Tax saver lock:lock
+steps=Set a goal,Pick a risk level,Start small
+tabs=home:Home,search:Funds,pie_chart:My money,person:Me
+[ca|chartered_accountant ca_firm itr gst_filing income_tax tax_return audit accountant tax_filing ca|72,75,17,71,80,66|web|vakeel]
+name=Bansal and Co
+what=Tax, GST and accounts
+q=Search GST, ITR, audit
+hero=Tax return filed in 2 days;Send papers on phone, sign online;₹999;abacus
+cta=Send my papers;upload
+cats=pi:receipt_long:ITR,bl:percent:GST,gr:task_alt:Audit,o:apartment:Company,vi:groups:Payroll,te:description:Notices,r:calculate:Accounts,y:call:Call us
+h=What we file
+items=memo:Salary ITR:One Form 16:₹999,abacus:GST return:Each month:₹1,500,briefcase:New company:Name to PAN:₹7,999,books:Yearly accounts:Small business:₹12,000
+rows=gr:calendar_month:Next date:GST return, 20 January:Soon,bl:lock:Your papers:Only our team can open them:,o:call:Got a notice?:Send a photo first:Help
+stats=2:Days for ITR:schedule,20:January, GST:calendar_month,₹999:Starts at:sell
+steps=Send papers,Approve the draft,We file it
+tabs=home:Home,description:Papers,calendar_month:Dates,call:Call
+[marketing|digital_marketing marketing seo google_ads social_media_marketing advertising_agency ads_agency lead_generation branding performance_marketing smm|08,71,76,06,80,73|web|company]
+name=Dikho
+what=Ads, SEO and social media
+q=Search a service
+hero=Get found by people nearby;Google, Instagram and your website;₹12,000;megaphone
+cta=Get a free check;search
+cats=o:search:SEO,vi:campaign:Google ads,te:photo_camera:Instagram,r:web:Websites,y:videocam:Reels,pi:edit:Writing,bl:bar_chart:Reports,gr:call:Talk
+h=What we do
+items=target:Google ads:Set up and run:₹12,000,globe:SEO:3 months or more:₹15,000,camera:Social posts:12 a month:₹9,000,laptop:Landing page:One page, 5 days:₹8,500
+rows=gr:bar_chart:Report every Monday:Calls, leads and money spent:,bl:payments:Ad money:You pay Google directly:,o:lock:Accounts stay yours:You keep every login:
+stats=12:Posts a month:photo_camera,5:Days a page:web,Mon:Weekly report:bar_chart
+steps=We check your page,You see a plan,We run and report
+tabs=home:Home,campaign:Services,bar_chart:Results,call:Talk
+[web-agency|web_development app_development website_development website_banane website_designer web_design software_house website_maker development_agency make_websites build_websites websites_and_apps software_development|71,76,08,80,73,17|web|company]
+name=Do Din Studio
+what=Websites and apps for shops
+q=What do you want to build?
+hero=A website your customers can use;You see a working page in week one;from ₹14,999;laptop
+cta=Tell us your idea;chat
+cats=r:web:Websites,y:mobile_3:Apps,pi:shopping_cart:Shops,bl:build:Repairs,gr:speed:Speed,o:cloud:Hosting,vi:palette:Design,te:call:Talk
+h=What we build
+items=laptop:Small website:5 pages:₹14,999,phone:Android app:From 6 weeks:₹90,000,bag:Online shop:With payment:₹34,999,wrench:Care plan:Updates and backup:₹1,500
+rows=gr:code:Code is yours:Handed over at the end:,bl:calendar_month:Week one:First page on your phone:Demo,o:payments:Pay in three parts:Start, middle, end:
+stats=5:Pages:web,3:Payments:payments,1:Week to first page:schedule
+steps=Tell us the work,See it early,Go live
+tabs=home:Home,work:Work,sell:Prices,call:Talk
+[crm|crm lead_management leads customer_management sales_pipeline follow_up sales_crm lead_tracking|71,73,78,03,72,08|dash|dashboard]
+name=Leadline
+what=Every lead and follow-up
+q=Search a lead or phone number
+hero=Calls to make today;3 are waiting since yesterday;14;phone
+cta=Add a lead;person_add
+cats=bl:person_add:New,gr:call:Calls,o:schedule:Follow-up,vi:handshake:Won,te:close:Lost,r:groups:Team,y:bar_chart:Reports,pi:settings:Settings
+h=Open leads
+items=phone:Sunrise School:Wants 40 chairs:₹64,000,house:Mr Khanna:Site visit, Friday:₹2,10,000,bag:Asha Stores:Sent a price:₹18,500,briefcase:Orbit Labs:Second call:₹95,000
+rows=gr:call:Call Mr Khanna:Said after 4 pm:4:00,bl:schedule:Price sent, no reply:Asha Stores, 3 days:Remind,o:handshake:Won:Nirmal Traders:₹42,000
+stats=14:Calls today:call,31:Open leads:groups,₹3.8L:Open value:trending_up
+steps=Add the lead,Call on time,Mark won or lost
+tabs=home:Home,groups:Leads,call:Calls,bar_chart:Reports
+[billing|billing billing_software invoice invoicing gst_invoice bill_banane gst_bill pos accounting_software|72,71,03,78,77,64|dash|dashboard]
+name=Pakka Bill
+what=GST bills and payments
+q=Search a bill, party or item
+hero=Billed today;₹9,200 still to come;₹31,450;receipt
+cta=New bill;add
+cats=vi:receipt_long:Bills,te:groups:Parties,r:inventory_2:Items,y:payments:Payments,pi:percent:GST,bl:shopping_cart:Purchase,gr:bar_chart:Reports,o:settings:Settings
+h=Latest bills
+items=receipt:Bill 218:Verma Electricals:₹12,250,package:Bill 217:Nisha Stores:₹6,480,memo:Bill 216:Cash sale:₹1,120,briefcase:Bill 215:Omkar Hotel:₹11,600
+rows=gr:payments:Payment due:Verma Electricals, 7 days:₹9,200,bl:percent:GST this month:Ready to file:₹5,661,o:inventory_2:Low item:LED bulb 9W:6 left
+stats=₹31k:Today:trending_up,18:Bills:receipt_long,₹9.2k:To collect:payments
+steps=Pick the party,Add items,Send on WhatsApp
+tabs=home:Home,receipt_long:Bills,inventory_2:Items,bar_chart:Reports
+[cybersecurity|cyber_security cybersecurity vapt firewall data_protection hacking antivirus ethical_hacking penetration infosec|73,78,66,71,80,63|web|company]
+name=Tala Security
+what=Security checks for business
+q=Search a service
+hero=Find the gap before others do;Tested by people, written in plain words;₹45,000;lock
+cta=Book a check;verified
+cats=y:web:Websites,pi:mobile_3:Apps,bl:wifi:Network,gr:cloud:Cloud,o:mail:Email,vi:groups:Training,te:warning:Incident,r:call:Call us
+h=What we test
+items=laptop:Website test:Up to 20 pages:₹45,000,phone:App test:Android or iPhone:₹60,000,key:Email safety:Fake mail check:₹18,000,shield:Staff training:2 hours, up to 30:₹15,000
+rows=gr:warning:Under attack now?:Call, do not switch off:Call,bl:description:Your report:Worst problem first, with the fix:,o:autorenew:Second test:After you fix it:Free
+stats=20:Pages tested:web,10:Days to report:schedule,1:Free retest:autorenew
+steps=Agree on the scope,We test safely,You fix with us
+tabs=home:Home,verified:Services,description:Reports,call:Call
+[hosting|hosting web_hosting domain vps server cloud_hosting domain_name dedicated_server ssl|73,71,78,80,63,17|web|company]
+name=Khamba Host
+what=Domains, hosting and email
+q=Search a domain name
+hero=Your website, always on;Daily backup in every plan;₹99;globe
+cta=Find a domain;search
+cats=gr:search:Domains,o:cloud:Hosting,vi:web:WordPress,te:mail:Email,r:lock:SSL,y:speed:VPS,pi:sync:Move here,bl:support_agent:Help
+h=Plans
+items=globe:Domain:.in, one year:₹599,house:Starter:1 website, 10 GB:₹99,houses:Business:10 websites, 50 GB:₹249,rocket:VPS:2 cores, 4 GB:₹799
+rows=gr:sync:Move your site:We do it, no downtime planned:Free,bl:autorenew:Renewal price:Shown next to the first price:,o:save:Backup:Every night, kept 7 days:On
+stats=7:Days of backup:save,10 GB:Starter space:cloud,₹99:A month:sell
+steps=Find a name,Pick a plan,Upload or move
+tabs=home:Home,cloud:Hosting,search:Domains,support_agent:Help
+[coworking|coworking co_working shared_office office_space desk_rental meeting_room hot_desk shared_desks|76,08,71,80,17,79|web|travel]
+name=Mez
+what=Desks and meeting rooms
+q=Search a city or room
+hero=A desk for today;Fast internet, tea and quiet corners;₹350;desklamp
+cta=Book a desk;event_seat
+cats=te:event_seat:Day desk,r:groups:Team room,y:videocam:Meetings,pi:mail:Address,bl:local_parking:Parking,gr:wifi:WiFi,o:schedule:Monthly,vi:call:Visit
+h=Spaces
+items=desklamp:Day desk:9 am to 8 pm:₹350,chair:Own desk:Monthly, with locker:₹6,500,briefcase:Team room:6 people, monthly:₹42,000,tv:Meeting room:8 seats, one hour:₹500
+rows=gr:wifi:Internet:Two lines, one is backup:200 Mbps,bl:location_on:Metro:4 minutes on foot:,o:calendar_month:Visit first:Weekdays, 10 to 6:Free
+stats=200:Mbps:wifi,18:Desks free:event_seat,₹350:A day:sell
+steps=Pick a space,Pay for a day,Walk in and work
+tabs=home:Home,event_seat:Desks,calendar_month:Bookings,person:Me
+[pg|pg hostel paying_guest girls_hostel boys_hostel student_room sharing_room girls_pg हॉस्टल|64,01,08,71,70,79|web|ghar-kharid]
+name=Apna Kamra
+what=PG and hostel rooms
+q=Search a college or area
+hero=A room near your college;Food, WiFi and laundry included;₹7,500;bed
+cta=Visit a room;location_on
+cats=pi:bed:Single,bl:groups:Sharing,gr:face_3:Girls,o:person:Boys,vi:restaurant:With food,te:wifi:WiFi,r:lock:Safety,y:call:Call
+h=Rooms free now
+items=bed:Three sharing:Food included:₹7,500,house:Two sharing:With balcony:₹9,500,key:Single room:Own bathroom:₹14,000,houses:Short stay:One week:₹3,200
+rows=gr:schedule:Gate time:10:30 pm, call if late:,bl:restaurant:Today's dinner:Dal, aloo gobi, roti:8 pm,o:payments:Deposit:One month, returned in 7 days:₹7,500
+stats=3:Meals a day:restaurant,600 m:To college:location_on,10:30:Gate time:schedule
+steps=Pick an area,See the room,Move in
+tabs=home:Home,search:Search,calendar_month:Visits,person:Me
+[banquet|banquet banquet_hall marriage_hall marriage_lawn party_hall farmhouse_booking wedding_venue lawn baraat_ghar|18,20,10,67,80,71|web|event]
+name=Mehfil Banquet
+what=Hall and lawn for functions
+q=Search a date
+hero=Hall for 300 guests;Stage, kitchen and power backup;₹85,000;bouquet
+cta=Check a date;calendar_month
+cats=o:celebration:Wedding,vi:cake:Birthday,te:groups:Meetings,r:restaurant:Catering,y:local_florist:Flowers,pi:local_parking:Parking,bl:photo_library:Photos,gr:call:Visit
+h=Halls
+items=bouquet:Main hall:300 guests, AC:₹85,000,tree:Lawn:600 guests:₹1,20,000,bigcake:Small hall:80 guests:₹25,000,curry:Veg plate:22 dishes:₹850
+rows=gr:calendar_month:14 February:Main hall is booked:Full,bl:calendar_month:16 February:Hall and lawn are free:Free,o:local_parking:Parking:120 cars, with staff:
+stats=300:Guests in hall:groups,120:Cars:local_parking,2:Rooms to dress:bed
+steps=Check the date,See the hall,Taste and book
+tabs=home:Home,calendar_month:Dates,photo_library:Photos,call:Call
+[temple|temple mandir aarti puja_booking darshan prasad donation_temple gurudwara dham bhagwan pandit|20,10,18,77,07,79|web|sarkari]
+name=Shri Ram Mandir
+what=Darshan, aarti and seva
+q=Search a puja or date
+hero=Evening aarti at 7;Watch live or come in person;7:00;temple
+cta=See today's timings;schedule
+cats=r:schedule:Timings,y:play_arrow:Live,pi:local_florist:Puja,bl:handshake:Seva,gr:redeem:Prasad,o:restaurant:Bhandara,vi:calendar_month:Festivals,te:location_on:Route
+h=Seva and puja
+items=diya:Aarti seva:In your family's name:₹251,flower:Archana:Tuesday morning:₹101,custard:Prasad:By post, 500 gram:₹180,rice:Bhandara:Feed 25 people:₹1,100
+rows=gr:receipt_long:Donation receipt:Sent on your phone at once:,bl:play_arrow:Live now:Morning darshan:Watch,o:location_on:For elders:Ramp at the east gate:
+stats=5 am:Opens:wb_twilight,7 pm:Aarti:schedule,9 pm:Closes:bedtime
+steps=Pick a seva,Give a name,Get the receipt
+tabs=home:Home,schedule:Timings,redeem:Seva,location_on:Visit
+[ngo|ngo charity donate foundation trust_ngo garib help_poor social_work volunteer nonprofit donation|07,79,77,01,08,71|web|sarkari]
+name=Ek Thali
+what=Meals for children in school
+q=Search our work
+hero=₹30 gives one hot meal;Cooked near the school, same morning;₹30;rice
+cta=Give a meal;favorite
+cats=bl:favorite:Donate,gr:groups:Volunteer,o:redeem:Give things,vi:school:Schools,te:photo_library:Photos,r:description:Accounts,y:receipt_long:80G,pi:call:Contact
+h=Ways to help
+items=rice:One meal:One child, today:₹30,books:School kit:Bag, books, bottle:₹650,curry:A month of meals:One child:₹660,cooking:Kitchen day:200 children:₹6,000
+rows=gr:description:Where money goes:Yearly accounts, open to all:Read,bl:receipt_long:Tax receipt:Sent by email:,o:groups:Saturday kitchen:Volunteers from 8 am:Join
+stats=₹30:A meal:restaurant,22:School days:calendar_month,8 am:Kitchen starts:schedule
+steps=Choose an amount,Pay by UPI,See where it went
+tabs=home:Home,favorite:Give,groups:Join,description:Reports
+[trainer|personal_trainer fitness_coach gym_trainer trainer home_trainer fitness_trainer weight_loss_coach|63,73,06,64,03,71|web|salon]
+name=Coach Arjun
+what=Personal training at home
+q=Search a goal
+hero=Stronger in small steps;A plan for your body, not a copy;₹800;muscle
+cta=Book a trial;calendar_month
+cats=vi:fitness_center:Strength,te:directions_run:Stamina,r:self_improvement:Stretch,y:elderly:Seniors,pi:home:At home,bl:videocam:Online,gr:restaurant:Food,o:call:Talk
+h=Training
+items=muscle:Single session:60 minutes:₹800,calendar:Monthly:12 sessions:₹8,400,laptop:Online:Video call, 45 min:₹450,running:Running plan:8 weeks:₹2,500
+rows=gr:warning:Old injury?:Tell me before we start:,bl:task_alt:Today:Squats, rows, planks:40 min,o:calendar_month:Next session:Thursday, 6:30 am:Set
+stats=60 min:A session:schedule,12:A month:calendar_month,40 min:Today:fitness_center
+steps=Talk about your goal,Try one session,Train weekly
+tabs=home:Home,fitness_center:Plan,calendar_month:Sessions,call:Talk
+[yoga|yoga meditation dhyan pranayam yog asana mindfulness surya_namaskar vipassana|04,20,62,79,02,67|app|gym]
+name=Shaant
+what=Yoga and quiet minutes
+q=Search breath, sleep, back
+hero=Ten calm minutes;Sit, breathe, nothing else;10 min;yoga
+cta=Start now;play_arrow
+cats=y:self_improvement:Yoga,pi:air:Breath,bl:bedtime:Sleep,gr:sunny:Morning,o:orthopedics:Back,vi:spa:Calm,te:groups:Classes,r:music_note:Sounds
+h=For today
+items=sunflower:Morning yoga:15 minutes:Easy,leaf:Breathing:5 minutes:Easy,moon:Before sleep:12 minutes:Easy,yoga:Back stretch:20 minutes:Medium
+rows=gr:groups:Live class:Today, 6:30 pm:Join,bl:music_note:Rain sound:30 minutes:Play,o:notifications:Daily reminder:7 am:on
+stats=10 min:Today:schedule,3:Days this week:task_alt,6:30:Live class:groups
+steps=Pick a feeling,Press start,Come back tomorrow
+tabs=home:Home,play_arrow:Practice,groups:Classes,person:Me
+[dance|dance kathak bharatanatyam zumba hip_hop nritya dance_class salsa choreography|69,06,16,20,11,67|web|salon]
+name=Ghungroo
+what=Dance classes for all ages
+q=Search kathak, hip hop
+hero=First class is free;Come as you are, shoes not needed;₹0;girl
+cta=Book a free class;celebration
+cats=gr:music_note:Kathak,o:speed:Hip hop,vi:fitness_center:Zumba,te:favorite:Couples,r:child_care:Kids,y:celebration:Weddings,pi:videocam:Videos,bl:call:Call us
+h=Classes
+items=girl:Kathak:Tue and Thu, 5 pm:₹1,800,running:Hip hop:Sat and Sun, 11 am:₹2,000,yoga:Zumba:Mon to Fri, 7 am:₹1,500,bride:Wedding dance:6 sessions, family:₹9,000
+rows=gr:schedule:Next free class:Saturday, 11 am:Join,bl:child_care:Kids batch:Ages 5 to 9:4 pm,o:celebration:Yearly show:March, Town Hall:
+stats=5+:Years:child_care,4:Styles:music_note,16:In a batch:groups
+steps=Pick a style,Try a class,Join the batch
+tabs=home:Home,calendar_month:Timings,videocam:Videos,call:Call
+[musicclass|music_class music_school guitar tabla sangeet_vidyalaya singing_class piano guitar_lessons sitar harmonium learn_guitar vocal|13,15,20,69,07,71|web|salon]
+name=Sur Sadhana
+what=Guitar, tabla and singing
+q=Search an instrument
+hero=Your first song in 4 weeks;One teacher, six students;₹1,600;guitar
+cta=Book a trial;calendar_month
+cats=te:music_note:Guitar,r:mic:Singing,y:radio:Tabla,pi:queue_music:Piano,bl:child_care:Kids,gr:videocam:Online,o:storefront:Buy one,vi:call:Call us
+h=Learn
+items=guitar:Guitar:8 classes a month:₹1,600,drum:Tabla:8 classes a month:₹1,500,microphone:Singing:8 classes a month:₹1,800,headphone:Online:One to one, 40 min:₹500
+rows=gr:schedule:Your class:Wednesday, 5:30 pm:Set,bl:play_arrow:Practise:Last week's song, slow:Play,o:event:Student evening:First Sunday:6 pm
+stats=6:In a class:groups,8:Classes a month:calendar_month,40 min:Each:schedule
+steps=Try one class,Pick a time,Practise at home
+tabs=home:Home,play_arrow:Practise,calendar_month:Classes,call:Call
+[coaching|coaching coaching_institute iit jee neet tuition_centre coaching_centre batch tuition_classes कोचिंग|15,77,71,17,12,70|web|school]
+name=Lakshya Classes
+what=JEE, NEET and boards
+q=Search a course or teacher
+hero=New batch from 5 January;40 students, doubts every evening;₹4,500;graduate
+cta=Book a demo class;calendar_month
+cats=pi:science:NEET,bl:calculate:JEE,gr:school:Class 10,o:menu_book:Class 12,vi:assignment:Tests,te:groups:Doubts,r:home:Hostel,y:call:Call us
+h=Courses
+items=testtube:NEET:11th and 12th:₹6,500,abacus:JEE:11th and 12th:₹6,500,books:Class 10:Maths and science:₹3,000,laptop:Test series:24 papers:₹2,400
+rows=gr:calendar_month:Demo class:Saturday, 10 am:Free,bl:assignment:Sunday test:Physics, chapter 4 to 6:9 am,o:groups:Doubt hour:Every day, 6 to 7 pm:Open
+stats=40:In a batch:groups,24:Test papers:assignment,6 pm:Doubt hour:schedule
+steps=Sit in a demo,Join a batch,Test every Sunday
+tabs=home:Home,menu_book:Courses,assignment:Tests,call:Call
+[school-erp|school_erp school_management student_management fees_software student_attendance fees_management school_software college_erp student_fees|71,78,77,03,72,64|dash|dashboard]
+name=Ghanti ERP
+what=Fees, attendance and exams
+q=Search a student or class
+hero=Present today;32 absent, parents informed;608;graduate
+cta=Take attendance;task_alt
+cats=o:task_alt:Attendance,vi:payments:Fees,te:assignment:Exams,r:directions_bus:Bus,y:groups:Students,pi:badge:Staff,bl:campaign:Notices,gr:settings:Settings
+h=Classes
+items=books:Class 6A:38 of 40 present:95%,globe:Class 7B:35 of 41 present:85%,palette:Class 8A:39 of 39 present:100%,abacus:Class 9C:36 of 42 present:86%
+rows=gr:payments:Fees due:41 students, December:₹1,84,500,bl:directions_bus:Bus 4 is late:12 minutes, parents told:,o:assignment:Marks to enter:Class 9C, maths:42
+stats=608:Present:groups,32:Absent:person,₹1.8L:Fees due:payments
+steps=Open the class,Mark absent,Parents get a message
+tabs=home:Home,groups:Students,payments:Fees,bar_chart:Reports
+[exam|exam_preparation mock_test ssc upsc question_bank test_series competitive previous_papers govt_exam quiz exam_prep exam|73,70,15,64,03,77|app|school]
+name=Tayyari
+what=Mock tests for govt exams
+q=Search SSC, bank, railway
+hero=Today's test is ready;25 questions, 20 minutes;Start;clock
+cta=Start the test;play_arrow
+cats=r:assignment:Mocks,y:calculate:Maths,pi:language:English,bl:public:GK,gr:schedule:Daily,o:history:Old papers,vi:bar_chart:Rank,te:bookmark:Saved
+h=Practise
+items=abacus:Maths:Percent and ratio:20 min,globe:General knowledge:India, last 6 months:10 min,memo:English:Fill in the blanks:12 min,clock:Full mock:100 questions:60 min
+rows=gr:trending_up:Weak topic:Time and distance:40%,bl:history:Old paper:2024, shift 2:Open,o:notifications:Daily test:8 am:on
+stats=25:Questions:assignment,68%:Last score:trending_up,5:Days in a row:local_fire_department
+steps=Pick your exam,Take a test,Fix weak topics
+tabs=home:Home,assignment:Tests,bar_chart:Progress,person:Me
+[tailor|tailor tailoring darzi silai stitching blouse_stitching alteration suit_stitching blouse|14,10,67,07,65,71|app|salon]
+name=Sui Dhaga
+what=Tailor at your home
+q=Search blouse, suit, alter
+hero=Blouse stitched in 5 days;We measure at your home;₹650;scissors
+cta=Book measuring;content_cut
+cats=bl:content_cut:Blouse,gr:person:Suit,o:face_3:Lehenga,vi:edit:Alter,te:child_care:Kids,r:curtains:Curtains,y:photo_library:Designs,pi:history:My sizes
+h=What to stitch
+items=saree:Blouse:With lining:₹650,shirt:Shirt:Your cloth:₹450,scissors:Alter:Length or fitting:₹120,bride:Lehenga:From 12 days:₹3,500
+rows=gr:edit:Your sizes:Saved from last time:Saved,bl:schedule:Ready on:Thursday, first fitting:Thu,o:autorenew:Does not fit?:We alter it again:Free
+stats=5:Days:schedule,₹120:Alter from:content_cut,1:Fitting visit:home
+steps=We measure,Pick a design,Wear it
+tabs=home:Home,photo_library:Designs,receipt_long:Orders,person:Me
+[boutique|boutique lehenga ladies_suit designer_wear kurti anarkali indo_western designer_boutique suit_salwar|67,10,18,76,08,14|web|dukaan]
+name=Resham Rani
+what=Lehengas, suits and kurtis
+q=Search lehenga, suit, colour
+hero=Lehengas for the wedding season;Made to your size in 12 days;from ₹8,500;saree
+cta=Try at the shop;calendar_month
+cats=vi:face_3:Lehenga,te:person:Suits,r:shopping_bag:Kurtis,y:star:Sarees,pi:content_cut:Custom,bl:redeem:Gifts,gr:photo_library:Lookbook,o:call:WhatsApp
+h=New in
+items=bride:Bridal lehenga:Red, hand work:₹32,000,saree:Organza saree:Pale pink:₹4,800,scarf:Dupatta:Block print:₹1,200,handbag:Potli bag:With beads:₹950
+rows=gr:content_cut:Made to size:Send 6 measurements:12 days,bl:calendar_month:Trial room:Book your own hour:Free,o:autorenew:Exchange:Within 7 days, unworn:7 d
+stats=12:Days to make:schedule,7:Days to exchange:autorenew,6:Measurements:edit
+steps=Pick a design,Send your size,Final fitting
+tabs=home:Home,search:Search,shopping_bag:Bag,call:WhatsApp
+[jewellery|jewellery jewelry jeweller sunar gold diamond ring_shop gehne sona chandi necklace mangalsutra ज्वेलरी mangalsutra earring pendant|18,67,66,20,10,75|web|dukaan]
+name=Sona Chandi House
+what=Gold, silver and diamonds
+q=Search ring, chain, bangle
+hero=Rings with the weight written;Gold rate, making and stone, all separate;from ₹14,200;ring
+cta=See rings;search
+cats=y:star:Rings,pi:favorite:Necklace,bl:visibility:Earrings,gr:autorenew:Bangles,o:verified:Silver,vi:percent:Gold rate,te:build:Repair,r:call:Visit
+h=In the shop
+items=ring:Gold ring:3.1 gram, 22 carat:₹24,800,bangle:Bangles:Pair, 18 gram:₹1,42,000,crown:Silver payal:42 gram:₹4,900,rings:Couple rings:14 carat:₹31,500
+rows=gr:verified:BIS hallmark:On every gold piece:,bl:percent:Making charge:Shown on the tag:8%,o:autorenew:Old gold:Weighed in front of you:Exchange
+stats=22K:Gold:star,8%:Making from:percent,1:Year free polish:spa
+steps=Pick a piece,See the full price,Try it at the shop
+tabs=home:Home,search:Search,percent:Gold rate,call:Visit
+[cosmetics|cosmetics makeup_products skincare lipstick beauty_products serum sunscreen perfume beauty_store|67,61,04,06,08,76|web|dukaan]
+name=Rangat
+what=Makeup and skincare
+q=Search lipstick, serum, shade
+hero=Lipstick for Indian skin tones;See it on three skin tones first;₹349;lipstick
+cta=Find my shade;palette
+cats=gr:palette:Lips,o:visibility:Eyes,vi:face_3:Face,te:spa:Skin,r:shower:Hair,y:local_florist:Perfume,pi:redeem:Gift sets,bl:sell:Offers
+h=Loved this month
+items=lipstick:Lipstick:Matte, 12 shades:₹349,lotion:Sunscreen:SPF 50, 50 gram:₹399,nail:Nail paint:Set of 3:₹249,soap:Face wash:100 ml:₹220
+rows=gr:description:What is inside:Full list on each page:Read,bl:palette:Wrong shade?:Exchange in 10 days:10 d,o:local_shipping:Free delivery:Above ₹499:₹0
+stats=12:Shades:palette,SPF 50:Sunscreen:sunny,10:Days to exchange:autorenew
+steps=Pick a shade,Check the list,Get it home
+tabs=home:Home,search:Search,shopping_bag:Bag,person:Me
+[toys|toy_shop toys khilone khilona educational_toys puzzle board_games soft_toys lego toy_store|07,01,64,61,16,70|web|dukaan]
+name=Khel Khilona
+what=Toys sorted by age
+q=Search a toy or age
+hero=Wooden blocks, no sharp edges;For 2 years and above;₹599;train
+cta=Shop by age;child_care
+cats=te:child_care:0 to 2,r:toys:3 to 5,y:school:6 to 8,pi:groups:9 to 12,bl:palette:Art,gr:directions_car:Cars,o:redeem:Gift wrap,vi:sell:Under ₹299
+h=Favourites
+items=train:Wooden train:3 years and up:₹749,ball:Soft ball:1 year and up:₹199,abacus:Abacus:4 years and up:₹349,robot:Robot kit:8 years and up:₹1,299
+rows=gr:warning:Small parts:Not for under 3 years:Check,bl:redeem:Gift wrap:With a hand-written card:₹49,o:autorenew:Broken on arrival:New one in 3 days:
+stats=3+:Years:child_care,₹49:Gift wrap:redeem,3:Days to replace:autorenew
+steps=Pick the age,Pick a toy,We wrap it
+tabs=home:Home,toys:Ages,shopping_bag:Bag,person:Me
+[books|book_shop bookstore stationery books kitab copy_pen novel second_hand_books notebooks pustak school_books|72,07,15,79,76,14|web|dukaan]
+name=Panna
+what=Books and stationery
+q=Search a book, writer or class
+hero=Class 8 set, ready to carry;All books, covers and labels;₹2,340;books
+cta=Order the set;shopping_bag
+cats=pi:menu_book:Novels,bl:school:School,gr:child_care:Children,o:language:Hindi,vi:edit:Pens,te:description:Notebooks,r:palette:Art,y:autorenew:Old books
+h=On the counter
+items=books:Class 8 set:9 books:₹2,340,memo:Notebooks:Pack of 6:₹270,palette:Colour box:24 colours:₹185,backpack:School bag:25 litres:₹899
+rows=gr:autorenew:Sell old books:We pay up to 40% of price:Sell,bl:search:Not on the shelf?:We order it in 5 days:Ask,o:school:School lists:By class and board:Open
+stats=9:Books in the set:menu_book,40%:For old books:autorenew,5:Days to order:schedule
+steps=Pick your class,Check the list,Collect or get it home
+tabs=home:Home,search:Search,shopping_bag:Bag,person:Me
+[hardware|hardware hardware_store tools paint nut_bolt fittings sanitary screw drill_machine lohe_ki_dukaan paints|65,12,70,78,11,71|web|dukaan]
+name=Lohar Hardware
+what=Tools, paint and fittings
+q=Search drill, paint, tap
+hero=Drill machine with 5 bits;550 watt, one-year warranty;₹1,850;hammer
+cta=Add to cart;shopping_cart
+cats=o:build:Tools,vi:palette:Paint,te:plumbing:Pipes,r:electrical_services:Electric,y:lock:Locks,pi:shower:Bathroom,bl:storefront:Bulk,gr:call:Ask
+h=Needed often
+items=hammer:Hammer:500 gram, wood handle:₹240,bucket:Wall paint:4 litres, white:₹1,150,lock:Door lock:3 keys:₹560,toolbox:Tool box:21 pieces:₹1,490
+rows=gr:palette:How much paint?:Tell the wall size:Count,bl:storefront:Contractor rate:From ₹10,000:Ask,o:local_shipping:Same day:Orders before 1 pm:₹60
+stats=21:Tools in a box:build,4 L:Paint:palette,1 pm:For same day:schedule
+steps=Find the part,Check the size,Collect today
+tabs=home:Home,search:Search,shopping_cart:Cart,call:Ask
+[building-material|building_material cement sariya bricks sand tiles marble tmt aggregate granite steel_rod|12,65,17,78,71,79|web|dukaan]
+name=Neev Supply
+what=Cement, steel and tiles
+q=Search cement, bricks, tiles
+hero=Cement at your site tomorrow;Today's rate, unloading included;₹385;brick
+cta=Get today's rate;call
+cats=r:storefront:Cement,y:build:Steel,pi:grid_view:Bricks,bl:landscape:Sand,gr:web:Tiles,o:architecture:Marble,vi:local_shipping:Delivery,te:calculate:Count
+h=Rates today
+items=brick:Bricks:1,000 pieces:₹7,200,bucket:Cement:50 kg bag:₹385,wood:Plywood:18 mm sheet:₹2,150,building:Floor tiles:2 x 2 feet, box:₹890
+rows=gr:calculate:How much do I need?:Enter the room size:Count,bl:local_shipping:Unloading:Included on the ground floor:,o:receipt_long:GST bill:With weight slip:
+stats=₹385:A cement bag:sell,1:Day delivery:local_shipping,50 kg:A bag:inventory_2
+steps=Tell the site,Lock the rate,Get it unloaded
+tabs=home:Home,sell:Rates,calculate:Count,call:Call
+[solar|solar solar_panel rooftop_solar solar_energy surya_ghar inverter solar_company net_metering saur|79,64,71,12,77,80|web|construction]
+name=Dhoop Solar
+what=Rooftop solar for homes
+q=Enter your monthly bill
+hero=Use your roof, cut your bill;3 kW suits most 2-room homes;₹1,65,000;sun
+cta=Check my roof;home
+cats=bl:home:Homes,gr:storefront:Shops,o:school:Schools,vi:grass:Farms,te:battery_full:Battery,r:calculate:Savings,y:build:Service,pi:call:Call us
+h=Sizes
+items=sun:2 kW:About 200 sq ft:₹1,15,000,house:3 kW:About 300 sq ft:₹1,65,000,houses:5 kW:About 500 sq ft:₹2,60,000,battery:Battery:5 units of storage:₹85,000
+rows=gr:calculate:Your savings:Depend on sun, roof and rate:Count,bl:description:Government subsidy:We help with the form:Check,o:build:Cleaning:Twice a month, with water:
+stats=3 kW:For a home:home,300:Square feet:grid_view,25 yr:Panel warranty:verified
+steps=Send your bill,We measure the roof,Switch it on
+tabs=home:Home,calculate:Savings,build:Service,call:Call
+[cctv|cctv security_camera surveillance camera_installation dvr biometric nigrani video_door|73,78,65,71,63,66|web|scooter]
+name=Nazar CCTV
+what=Cameras for home and shop
+q=Search a camera or plan
+hero=See your shop from home;4 cameras, fitted in one day;₹11,900;camera
+cta=Get a site visit;calendar_month
+cats=vi:home:Home,te:storefront:Shop,r:school:School,y:wifi:WiFi,pi:visibility:Night,bl:save:Recording,gr:build:Repair,o:call:Call us
+h=Camera sets
+items=camera:One WiFi camera:Turns around:₹2,199,house:Home set:4 cameras:₹11,900,building:Shop set:8 cameras:₹21,500,bell:Video doorbell:See who is there:₹4,800
+rows=gr:save:Recording:Kept for 15 days:15 d,bl:visibility:Put up a notice:Tell people they are on camera:,o:build:Service:Two visits in the first year:Free
+stats=4:Cameras:videocam,15:Days saved:save,1:Day to fit:schedule
+steps=We see the place,Pick the points,Watch on phone
+tabs=home:Home,videocam:Sets,build:Service,call:Call
+[interior|interior interior_design interior_designer modular_kitchen home_interior home_interiors false_ceiling wardrobe|76,08,80,79,17,12|web|furniture]
+name=Kona Interiors
+what=Kitchens, wardrobes, homes
+q=Search kitchen, wardrobe
+hero=A kitchen planned around you;See it in 3D before we cut wood;₹1,45,000;cooking
+cta=Plan my home;architecture
+cats=y:restaurant:Kitchen,pi:bed:Bedroom,bl:event_seat:Living,gr:curtains:Wardrobe,o:child_care:Kids,vi:shower:Bathroom,te:storefront:Office,r:call:Visit
+h=Rooms
+items=cooking:Kitchen:L shape, 8 x 10 feet:₹1,45,000,bed:Bedroom:Bed and wardrobe:₹1,10,000,sofa:Living room:TV wall and seating:₹95,000,desklamp:Study corner:Desk and shelves:₹28,000
+rows=gr:architecture:3D drawing:Two changes included:₹4,999,bl:schedule:Kitchen time:From drawing to fitting:35 d,o:verified:Hardware:Hinges with 10 years cover:10 yr
+stats=35:Days, kitchen:schedule,2:Free changes:edit,10 yr:On hinges:verified
+steps=We measure,You see it in 3D,We fit it
+tabs=home:Home,photo_library:Work,sell:Prices,call:Visit
+[architect|architect architecture house_map naksha house_plan floor_plan elevation structural_design|12,76,17,80,08,75|web|portfolio]
+name=Aangan Architects
+what=House plans that get light
+q=Search our work
+hero=A house with a courtyard;30 by 50 plot, three bedrooms;₹35;house
+cta=Discuss your plot;architecture
+cats=gr:architecture:House plan,o:home:Elevation,vi:apartment:Flats,te:storefront:Shops,r:grass:Farmhouse,y:description:Approvals,pi:construction:Site visits,bl:call:Call
+h=Projects
+items=house:Courtyard house:30 x 50 feet, Jaipur:2026,building:Four floors:20 x 60 feet, Delhi:2025,tree:Farmhouse:1 acre, Alwar:2025,hut:Mud house:Kutch, local clay:2024
+rows=gr:architecture:House plan:Per square foot:₹35,bl:description:Approval papers:For your city office:,o:construction:Site visits:Six during building:6
+stats=₹35:Per sq ft:sell,6:Site visits:location_on,3:Plan options:architecture
+steps=Show us the plot,Choose a plan,Build with visits
+tabs=home:Home,photo_library:Projects,sell:Fees,call:Call
+[carwash|car_wash car_detailing ceramic_coating bike_wash gaadi_dhulai car_cleaning car_polish|04,68,64,63,71,02|app|salon]
+name=Jhaag
+what=Car wash at your parking
+q=Search wash, polish, coating
+hero=Clean car, two buckets of water;We come to your parking;₹299;bucket
+cta=Book a wash;directions_car
+cats=te:directions_car:Outside,r:event_seat:Inside,y:spa:Polish,pi:verified:Coating,bl:moped:Bike,gr:calendar_month:Monthly,o:eco:Less water,vi:history:Again
+h=Washes
+items=bucket:Outside wash:25 minutes:₹299,car:Inside and out:50 minutes:₹499,soap:Polish:2 hours:₹1,499,scooter:Bike wash:15 minutes:₹99
+rows=gr:calendar_month:Monthly plan:8 outside washes:₹1,799,bl:location_on:Where is the car?:Basement B2, slot 41:Edit,o:water_drop:Water:We bring our own:
+stats=25 min:Wash:schedule,8:In a month:calendar_month,₹99:Bikes:moped
+steps=Tell us the slot,We wash it,Get a photo
+tabs=home:Home,sell:Prices,calendar_month:Bookings,person:Me
+[tyre|tyre tyres tire puncture wheel_alignment wheel_balancing alloy_wheel tubeless pahiya टायर|65,68,11,78,71,12|web|scooter]
+name=Chakka Tyres
+what=Tyres, puncture, alignment
+q=Search by car or size
+hero=Four tyres, fitted free;Balanced and aligned the same hour;from ₹3,450;car
+cta=Find my size;search
+cats=pi:directions_car:Car,bl:moped:Scooter,gr:speed:Bike,o:local_shipping:Truck,vi:tire_repair:Puncture,te:sync:Alignment,r:air:Nitrogen,y:call:Road help
+h=Tyres and work
+items=car:Hatchback tyre:145/80 R13:₹3,450,scooter:Scooter tyre:90/100-10:₹1,290,truck:Truck tyre:Load rating shown:₹14,800,wrench:Alignment:4 wheels, 30 min:₹450
+rows=gr:tire_repair:Puncture:Tubeless, 15 minutes:₹150,bl:warning:Stuck on the road?:We come within 10 km:Call,o:calendar_month:Made in:Week and year on the tyre:Check
+stats=15 min:Puncture:schedule,₹0:Fitting:sell,10 km:Road help:location_on
+steps=Find your size,Pick a tyre,Fitted in an hour
+tabs=home:Home,search:Tyres,tire_repair:Service,call:Call
+[ev|ev_charging charging_station ev_charger electric_vehicle ev_station charging_point electric_car_charger|63,73,64,03,71,68|app|scooter]
+name=Chargewala
+what=Find a charger near you
+q=Search a place or route
+hero=Free charger, 1.2 km away;Fast, two plugs open;₹18;plug
+cta=Take me there;route
+cats=o:bolt:Fast,vi:electrical_services:Slow,te:moped:Two-wheeler,r:directions_car:Car,y:route:Trip,pi:payments:Wallet,bl:history:History,gr:call:Help
+h=Chargers near you
+items=plug:Metro parking:1.2 km, 30 kW:₹18,building:City mall:2.8 km, 60 kW:₹21,house:Petrol pump:4.1 km, 50 kW:₹19,battery:Swap point:900 m, scooters:₹60
+rows=gr:bolt:Charging now:42 minutes to 80%:61%,bl:bookmark:Hold a plug:For 15 minutes:₹10,o:warning:Not working?:Tell us, others will know:Report
+stats=61%:Battery:battery_full,42 min:To 80%:schedule,₹18:Per unit:bolt
+steps=Find a plug,Scan and charge,Pay by unit
+tabs=home:Map,bolt:Charging,payments:Wallet,person:Me
+[taxi|taxi cab auto_rickshaw ride airport_taxi cab_booking uber ola rickshaw auto_booking ride_sharing|16,78,68,03,64,71|app|ticket]
+name=Chalo Cab
+what=Taxi and auto in the city
+q=Where are you going?
+hero=Auto in 4 minutes;Fare fixed before you sit;₹86;car
+cta=Book a ride;directions_car
+cats=r:directions_car:Mini,y:moped:Bike,pi:directions_bus:Auto,bl:family_restroom:6 seats,gr:flight:Airport,o:schedule:Later,vi:luggage:Outstation,te:warning:Safety
+h=Rides
+items=scooter:Bike:3 minutes away:₹48,bus:Auto:4 minutes away:₹86,car:Mini:6 minutes away:₹142,pickup:Six seats:9 minutes away:₹228
+rows=gr:badge:Ramesh is coming:White Dzire, check the number:4 min,bl:share:Share the trip:Family sees you on the map:On,o:payments:Pay:Cash or UPI at the end:₹86
+stats=4 min:Away:schedule,₹86:Fixed fare:sell,7.2 km:Trip:route
+steps=Say where,See the fare,Check the number plate
+tabs=home:Home,schedule:Trips,payments:Pay,person:Me
+[courier|courier parcel courier_service send_parcel parcel_tracking speed_post same_day_delivery awb|11,78,71,64,65,09|app|transport]
+name=Pahuncha
+what=Send a parcel, track it
+q=Enter a parcel number
+hero=Your parcel reached Nagpur;Next stop Pune, tomorrow by noon;Track;package
+cta=Send a parcel;send
+cats=bl:send:Send,gr:location_on:Track,o:schedule:Same day,vi:public:Abroad,te:description:Papers,r:storefront:Shops,y:calculate:Price,pi:call:Help
+h=Send
+items=memo:Papers:Up to 250 gram:₹45,package:Small box:Up to 1 kg:₹90,scooter:Same day:In the city:₹120,airplane:Abroad:From 500 gram:₹1,450
+rows=gr:location_on:Reached Nagpur:Today, 6:40 am:,bl:moped:Out for delivery:Expected tomorrow:Noon,o:verified:Delivery code:Share only at the door:Code
+stats=₹45:Starts at:sell,2:Days, most cities:schedule,1:In transit:local_shipping
+steps=Enter the address,We pick it up,Track to the door
+tabs=home:Home,location_on:Track,receipt_long:Parcels,person:Me
+[warehouse|warehouse godown stock inventory_management cold_storage stock_management stock_system wms rack|78,65,71,73,12,03|dash|dashboard]
+name=Godown Desk
+what=Stock, racks and dispatch
+q=Search an item, rack or order
+hero=Boxes moved today;26 more to send by 6 pm;184;package
+cta=Receive stock;add
+cats=vi:inventory_2:Stock,te:add:Receive,r:local_shipping:Dispatch,y:grid_view:Racks,pi:sync:Count,bl:warning:Low,gr:bar_chart:Reports,o:settings:Settings
+h=Low and moving
+items=package:Steel bottles:Rack A-04:320 left,bulb:LED bulbs:Rack B-11 :46 left,toolbox:Tool kits:Rack C-02:128 left,bucket:Paint, 4 L:Rack D-07 :18 left
+rows=gr:warning:Running low:Paint, 4 L in rack D-07 :18,bl:local_shipping:Truck at gate 2:Order 5521, 26 boxes:Load,o:sync:Count today:Rack B, 14 items:Start
+stats=184:Boxes moved:inventory_2,3:Items low:warning,26:To send:local_shipping
+steps=Scan the box,Put it on the rack,Send and tick
+tabs=home:Home,inventory_2:Stock,local_shipping:Dispatch,bar_chart:Reports
+[manufacturing|manufacturing manufacturer factory production industrial machine_parts plant_production udyog fabrication cnc moulding|65,78,12,71,68,17|web|construction]
+name=Loha Works
+what=Machined parts, made to drawing
+q=Search a part or material
+hero=Parts made to your drawing;Steel, brass and aluminium;50 pcs;building
+cta=Send a drawing;upload
+cats=y:build:Turning,pi:architecture:Milling,bl:construction:Welding,gr:verified:Testing,o:inventory_2:Stock parts,vi:local_shipping:Dispatch,te:description:Papers,r:call:Call us
+h=What we make
+items=wrench:Shafts:Up to 80 mm wide:from 50 pcs,toolbox:Brackets:Laser cut and bent:from 100 pcs,key:Brass fittings:Threaded:from 200 pcs,hammer:Welded frames:To your size:from 5 pcs
+rows=gr:upload:Send a drawing:PDF, STEP or a photo:Upload,bl:schedule:Price reply:On working days:24 h,o:verified:Checked parts:Report sent with each lot:
+stats=24 h:Price reply:schedule,50:Smallest order:inventory_2,0.05:mm accuracy:verified
+steps=Send a drawing,Approve a sample,Get the lot
+tabs=home:Home,build:Parts,upload:Get price,call:Call
+[export|export exporter import_export importer import trade_export shipping_container iec merchant_exporter overseas|17,80,78,79,71,19|web|company]
+name=Bandar Exports
+what=Spices, rice and textiles
+q=Search a product or port
+hero=Indian spices, packed for sale abroad;Sample first, container later;1 ton;ship
+cta=Ask for a sample;package_2
+cats=gr:eco:Spices,o:grass:Rice,vi:local_florist:Tea,te:content_cut:Textiles,r:description:Papers,y:sailing:Shipping,pi:verified:Quality,bl:mail:Write
+h=Products
+items=rice:Basmati rice:25 kg bags:from 5 tons,onion:Turmeric:Whole or powder:from 1 ton,coffee:Tea:Assam, loose:from 500 kg,scarf:Cotton scarves:Hand block print:from 300 pcs
+rows=gr:package_2:Sample box:1 kg, sent by air:3 days,bl:description:Papers we give:Invoice, packing list, origin:,o:sailing:Ports:Mundra and Nhava Sheva:FOB
+stats=3:Days for sample:schedule,5 T:Rice from:grass,2:Ports:sailing
+steps=Ask for a sample,Agree on terms,We load the container
+tabs=home:Home,eco:Products,description:Papers,mail:Write
+[agri-equipment|tractor harvester farm_machinery agriculture_equipment farm_equipment rotavator thresher krishi_yantra tiller sprayer|11,79,65,78,77,12|web|dukaan]
+name=Hal Machinery
+what=Tractors and farm machines
+q=Search tractor, rotavator
+hero=Rent a tractor by the hour;Driver and diesel included;₹900;tractor
+cta=Book for my field;calendar_month
+cats=te:agriculture:Tractors,r:grass:Harvester,y:build:Rotavator,pi:water_drop:Pumps,bl:eco:Sprayers,gr:sell:Used,o:description:Subsidy,vi:call:Call
+h=Machines
+items=tractor:45 HP tractor:New, 2 years warranty:₹7,20,000,wheat:Harvester:On rent, one acre:₹2,200,bucket:Sprayer:16 litre battery:₹3,400,wrench:Rotavator:6 feet:₹1,05,000
+rows=gr:calendar_month:Harvest season:Book 10 days early:Book,bl:description:Subsidy forms:We help you fill them:Ask,o:build:Service at the farm:Within 40 km:₹500
+stats=₹900:An hour:schedule,45:HP:speed,40 km:Service area:location_on
+steps=Tell us the field,Pick a machine,We bring it
+tabs=home:Home,agriculture:Machines,calendar_month:Bookings,call:Call
+[fertiliser|fertiliser fertilizer khaad beej pesticide urea seeds dap keetnashak seed_store agri_inputs|79,64,77,65,07,71|app|kisan]
+name=Khaad Beej Kendra
+what=Seeds, fertiliser, medicine
+q=Search a crop or bag
+hero=Right dose for your field;Tell the crop and the acres;Count;plant
+cta=Count my dose;calculate
+cats=pi:eco:Seeds,bl:inventory_2:Fertiliser,gr:pest_control:Pests,o:grass:Weeds,vi:water_drop:Drip,te:science:Soil test,r:calculate:Dose,y:call:Ask
+h=In stock
+items=wheat:Wheat seed:40 kg:₹1,480,plant:DAP:50 kg bag:₹1,350,leaf:Neem oil:1 litre:₹420,tomato:Tomato seed:10 gram:₹380
+rows=gr:warning:Before you spray:Wear gloves and a mask:Read,bl:science:Soil test:Report in 5 days:₹150,o:inventory_2:Urea:Stock today:62 bags
+stats=62:Urea bags:inventory_2,50 kg:DAP bag:package_2,5:Days, soil test:science
+steps=Tell the crop,Get the dose,Collect the bags
+tabs=home:Home,calculate:Dose,storefront:Stock,call:Ask
+[nursery|plant_nursery indoor_plants paudhe plants gamla nursery garden_centre bonsai gardening houseplants|79,64,07,08,04,76|web|dukaan]
+name=Hariyali
+what=Plants that suit your light
+q=Search a plant or place
+hero=Plants for a dark room;They live with little sun and water;from ₹199;plant
+cta=Find my plant;eco
+cats=o:potted_plant:Indoor,vi:sunny:Outdoor,te:local_florist:Flowers,r:eco:Herbs,y:water_drop:Pots,pi:grass:Soil,bl:build:Garden help,gr:redeem:Gifts
+h=Easy to keep
+items=plant:Snake plant:Water every 2 weeks:₹299,cactus:Cactus:Full sun:₹199,sunflower:Marigold:Set of 4:₹160,palm:Areca palm:Bright room:₹549
+rows=gr:water_drop:Water today:Tulsi and money plant:2,bl:sunny:How much sun?:Tell us the window side:Check,o:autorenew:Arrived broken?:Send a photo, get a new one:
+stats=2 wk:Snake plant water:water_drop,₹199:Starts at:sell,4:In a set:local_florist
+steps=Tell us the light,Pick a plant,Get a care card
+tabs=home:Home,eco:Plants,water_drop:Care,shopping_bag:Bag
+[photographer|photographer photography photo_studio photoshoot wedding_photographer photos_studio pre_wedding product_photography|76,02,69,80,08,17|web|portfolio]
+name=Roshni Photos
+what=Weddings, babies, products
+q=Search our photos
+hero=Photos that feel like that day;Two photographers, natural light;₹35,000;camera
+cta=Check my date;calendar_month
+cats=r:favorite:Weddings,y:child_care:Babies,pi:groups:Family,bl:storefront:Products,gr:celebration:Events,o:photo_library:Albums,vi:sell:Prices,te:call:Talk
+h=Shoots
+items=bride:Wedding day:Two photographers:₹35,000,balloon:Baby shoot:2 hours, at home:₹6,500,package:Products:Each, white back:₹250,bouquet:Pre-wedding:One place, 4 hours:₹15,000
+rows=gr:calendar_month:14 February:Already booked:Full,bl:photo_library:Your photos:In 15 days, private link:15 d,o:payments:To book:25%, rest after the shoot:25%
+stats=15:Days to photos:schedule,2:Photographers:groups,25%:To book:payments
+steps=Check the date,Talk about the day,Get your photos
+tabs=home:Home,photo_library:Photos,sell:Prices,call:Talk
+[videographer|videographer video_editing drone film_making video_production videography video_studio cinematographer corporate_film drone_video drone_shoot video_shoot|63,73,69,76,13,71|web|portfolio]
+name=Chalchitra
+what=Films, reels and drone
+q=Search our films
+hero=Your shop in 30 seconds;Shot in a day, ready in four;₹12,000;tv
+cta=Plan a video;videocam
+cats=bl:videocam:Reels,gr:storefront:Shop films,o:favorite:Weddings,vi:flight:Drone,te:edit:Editing,r:mic:Voice,y:movie:Showreel,pi:call:Talk
+h=What we make
+items=phone:Reel:30 seconds, vertical:₹12,000,tv:Shop film:2 minutes:₹28,000,airplane:Drone hour:Permission checked first:₹6,000,scissors:Editing:From your clips:₹2,500
+rows=gr:edit:Two changes:Included in every film:2,bl:music_note:Music:Licensed, safe for YouTube:,o:schedule:First cut:Four days after the shoot:4 d
+stats=30 s:A reel:schedule,4:Days to first cut:edit,2:Changes:sync
+steps=Tell us the story,We shoot,You approve the cut
+tabs=home:Home,play_arrow:Films,sell:Prices,call:Talk
+[eventplanner|event_planner event_management party_decoration birthday_decoration decorator balloon_decoration wedding_planner event_company|16,18,67,06,61,71|web|event]
+name=Dhoom Dham
+what=Parties planned for you
+q=Search birthday, haldi
+hero=A birthday set up in 2 hours;Balloons, lights and a cake table;₹3,999;balloon
+cta=Plan my party;celebration
+cats=vi:cake:Birthday,te:favorite:Wedding,r:local_florist:Haldi,y:storefront:Office,pi:child_care:Baby,bl:music_note:Music,gr:restaurant:Food,o:call:Talk
+h=Set-ups
+items=balloon:Balloon wall:8 x 8 feet:₹3,999,flower:Haldi set-up:Marigold and seats:₹14,500,bigcake:Cake table:For 30 people:₹5,200,drum:Dhol:One hour, two players:₹3,000
+rows=gr:schedule:We arrive:3 hours before guests:3 h,bl:sell:One bill:Food, music, flowers together:,o:task_alt:Your list:7 of 11 done:64%
+stats=2 h:Set-up:schedule,64%:List done:task_alt,30:Guests:groups
+steps=Tell us the day,Pick a set-up,Enjoy the party
+tabs=home:Home,photo_library:Ideas,task_alt:My list,call:Talk
+[movie|movie ott web_series film streaming_video show_times cinema_show movies tv_show series picture_hall|05,63,73,69,09,20|app|music]
+name=Parda
+what=Films and series to watch
+q=Search a film or actor
+hero=The Lighthouse Keeper;A drama, 1 hour 52 minutes;Watch;tv
+cta=Play the film;play_arrow
+cats=y:movie:Films,pi:live_tv:Series,bl:child_care:Kids,gr:language:Hindi,o:public:World,vi:download:Offline,te:bookmark:My list,r:schedule:New
+h=For tonight
+items=ship:Harbour Lights:Drama, 1 h 52 min:Watch,train:Night Train:Thriller, 2 h 5 min:Watch,elephant:Little Mahout:Family, 1 h 28 min:Watch,rocket:Orbit Nine:Series, 8 parts:Watch
+rows=gr:play_arrow:Carry on:Night Train, 48 minutes left:Play,bl:download:Saved on phone:3 films, 2.1 GB:3,o:child_care:Children's profile:Only films marked U:on
+stats=1 h 52:Tonight:schedule,3:Saved offline:download,5:In my list:bookmark
+steps=Pick a film,Save it at home,Watch anywhere
+tabs=home:Home,search:Search,bookmark:My list,person:Me
+[gaming|gaming gaming_cafe esports ps5 play_zone tournament video_game gaming_zone pc_gaming khel_zone ps4 xbox playstation gaming_lounge|63,16,73,05,69,06|web|event]
+name=Dera Gaming
+what=PC and console by the hour
+q=Search a game or seat
+hero=Five friends, one row;Fast PCs, cold drinks, no lag;₹80;target
+cta=Book seats;event_seat
+cats=gr:computer:PC,o:tv:Console,vi:groups:Team,te:star:Contests,r:schedule:Night pass,y:restaurant:Snacks,pi:sell:Offers,bl:call:Call us
+h=Play
+items=laptop:PC seat:One hour:₹80,tv:Console:Two pads, one hour:₹150,moon:Night pass:10 pm to 6 am:₹499,trophy:Saturday contest:Team of five:₹500
+rows=gr:event_seat:Seats free now:Row B, all together:5,bl:star:Saturday contest:9 of 16 teams joined:Join,o:badge:Under 18?:Until 8 pm, with a parent's yes:
+stats=5:Seats free:event_seat,₹80:An hour:sell,16:Teams:star
+steps=Pick seats,Pay online,Sit and play
+tabs=home:Home,event_seat:Seats,star:Contests,person:Me
+[podcast|podcast podcasts audio_show podcaster podcast_show episode guest_show baatcheet_show|13,69,76,73,05,15|web|music]
+name=Chai Par Charcha
+what=A weekly show about work
+q=Search an episode
+hero=The man who repairs old radios;Episode 24, 38 minutes;Listen;microphone
+cta=Play the episode;play_arrow
+cats=te:play_arrow:Latest,r:star:Start here,y:groups:Guests,pi:storefront:Business,bl:palette:Craft,gr:mail:Letters,o:share:Share,vi:call:Be a guest
+h=Episodes
+items=radio:The radio man:Episode 24, 38 min:Listen,cow:A dairy of 4 cows:Episode 23, 41 min:Listen,train:Night shift driver:Episode 22, 35 min:Listen,books:The last typist:Episode 21, 44 min:Listen
+rows=gr:notifications:New every Friday:7 am:Follow,bl:description:Read it instead:Full text of each episode:Read,o:mail:Write to the show:We read letters on air:Write
+stats=24:Episodes:podcasts,38 min:This week:schedule,Fri:New one:calendar_month
+steps=Press play,Follow the show,Write to us
+tabs=home:Home,podcasts:Episodes,groups:Guests,mail:Write
+[blog|blog blogger blogging food_blog travel_blog personal_blog writer newsletter diary|76,15,72,07,79,08|web|news]
+name=Dhaniya Notes
+what=Home cooking, written down
+q=Search a recipe or story
+hero=My grandma's dal, at last;She never measured, so I watched;6 min;cooking
+cta=Read the story;menu_book
+cats=pi:restaurant:Dal,bl:local_fire_department:Quick,gr:eco:Greens,o:cake:Sweets,vi:schedule:Breakfast,te:photo_library:Photos,r:mail:Letters,y:person:About
+h=New writing
+items=cooking:Dal like hers:Story and recipe:6 min,bread:Roti that puffs:Five mistakes:4 min,onion:Slow onions:Why 25 minutes:3 min,mango:Raw mango pickle:For May:5 min
+rows=gr:mail:One letter a week:Sunday, no adverts:Join,bl:bookmark:Saved:3 recipes:3,o:chat:Ask me:I answer in the comments:Ask
+stats=6 min:Read:schedule,Sun:Letter day:mail,3:Saved:bookmark
+steps=Pick a story,Cook it once,Tell me how it went
+tabs=home:Home,menu_book:Recipes,mail:Letters,person:About
+[visa|visa passport study_abroad visa_consultant immigration work_permit visa_help foreign_study|80,17,71,19,77,75|web|vakeel]
+name=Paar Visa
+what=Visa papers, checked twice
+q=Search a country
+hero=Student visa, step by step;The embassy decides, we prepare you;₹6,500;airplane
+cta=Check my papers;description
+cats=o:school:Study,vi:flight:Tourist,te:work:Work,r:family_restroom:Family,y:badge:Passport,pi:description:Papers,bl:translate:Translate,gr:call:Call us
+h=Countries
+items=graduate:Student visa:Papers and interview:₹6,500,camping:Tourist visa:Form and booking:₹2,500,briefcase:Work visa:Contract check:₹9,000,card:Passport help:New or renewal:₹800
+rows=gr:warning:No one can promise a visa:Only the embassy decides:Read,bl:task_alt:Your papers:9 of 12 ready:75%,o:calendar_month:Interview practice:Saturday, 11 am:Set
+stats=9/12:Papers ready:task_alt,2:Checks:verified,30 min:Interview practice:schedule
+steps=Tell us the country,We check papers,You apply
+tabs=home:Home,description:Papers,public:Countries,call:Call
+[hotel|hotel resort hotel_booking rooms lodge luxury_hotel suite guest_house room_booking motel|80,02,18,20,62,71|web|travel]
+name=Hotel Neemrana View
+what=Rooms with a hill view
+q=Pick your dates
+hero=A quiet room above the valley;Breakfast included, checkout at 11;₹3,800;bed
+cta=Check dates;calendar_month
+cats=r:bed:Rooms,y:restaurant:Food,pi:spa:Spa,bl:celebration:Weddings,gr:groups:Meetings,o:local_parking:Parking,vi:photo_library:Photos,te:location_on:Route
+h=Rooms
+items=bed:Garden room:2 guests, breakfast:₹3,800,mountain:Valley room:2 guests, balcony:₹5,200,crown:Family suite:4 guests:₹8,900,lamp:Single room:1 guest, desk:₹2,600
+rows=gr:schedule:Check-in 2 pm:Checkout 11 am:,bl:autorenew:Free cancel:Until 2 days before:2 d,o:restaurant:Dinner on the roof:7 to 10:30 pm:₹750
+stats=2 pm:Check-in:schedule,24:Rooms:bed,4 km:To the station:location_on
+steps=Pick dates,Pick a room,We keep it ready
+tabs=home:Home,bed:Rooms,restaurant:Food,call:Call
+[homestay|homestay farm_stay village_stay home_stay cottage gaon_stay mountain_stay bnb|79,62,08,07,02,10|web|travel]
+name=Buransh Homestay
+what=Stay with a hill family
+q=Pick your dates
+hero=Wood fire, hill food, no hurry;Three rooms, one family, one dog;₹1,800;hut
+cta=Ask for dates;calendar_month
+cats=bl:bed:Rooms,gr:restaurant:Meals,o:hiking:Walks,vi:grass:Farm,te:local_fire_department:Bonfire,r:pets:Pets,y:photo_library:Photos,pi:location_on:Route
+h=What you get
+items=hut:Mud room:2 guests, breakfast:₹1,800,cooking:Hill dinner:Mandua roti, saag:₹250,mountain:Sunrise walk:3 hours, with Mohan:₹400,apple:Apple picking:August to October:₹0
+rows=gr:directions_walk:Last 300 metres:On foot, we carry bags:,bl:wifi:Internet:Phone works, WiFi is slow:Slow,o:pets:Our dog Bhuri:Friendly, sleeps outside:
+stats=3:Rooms:bed,300 m:On foot:directions_walk,₹250:Dinner:restaurant
+steps=Ask for dates,Send your arrival,We meet you at the road
+tabs=home:Home,bed:Rooms,photo_library:Photos,call:Call

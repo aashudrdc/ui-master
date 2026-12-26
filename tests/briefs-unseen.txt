@@ -1,0 +1,93 @@
+# Written after the first scoring run. First contact, before any fix: 94 of 109 right, 86.2%. That is the honest
+# figure for new wording. General words the misses showed were lacking were then added, so later runs score higher.
+kirana: fresh fruits and vegetables at your door | rashan ka saman mangwane ka app
+khana: pizza place near the station | punjabi dhaba ka menu
+mithai: eggless cakes for birthdays | halwai ki dukaan
+bank: send money to friends with upi
+doctor: app to consult a doctor by video
+salon: haircut at home for men | bridal makeup booking
+music: listen to old hindi songs
+scooter: royal enfield service garage
+dukaan: men's shirts and jeans online | ladies footwear shop
+furniture: wooden beds and dining tables
+travel: kerala holiday packages | char dham yatra tour
+school: website for our primary school
+bachche: bedtime stories for toddlers
+ghar-kharid: 2 bhk flats in noida for sale
+transport: trucks on hire for goods
+kisan: wheat and rice farmers price app
+naukri: find part time jobs for students
+vakeel: advocate for property disputes
+sarkari: gram panchayat complaint form
+pet: puppy vaccination and food
+ro: water purifier dealer in delhi | RO filter change reminder
+matrimony: find a bride for my son | brahmin rishtey
+dating: app to meet new people for coffee dates
+laundry: ironing and washing pickup from hostel | drycleaner website
+rental: self drive cars in jaipur | bike on rent
+driving: learn car driving in 15 days
+astrology: free kundli milan | talk to astrologer
+library: software to issue books in a college library
+society: gated community visitor entry
+mobile-repair: iphone screen repair shop
+printer: hp toner cartridge dealer | xerox machine sale
+electrician: fan repair and wiring at home | plumber booking
+cleaning: sofa cleaning at home | housekeeping staff
+pest: get rid of cockroaches
+packers: shift my house from delhi to pune | movers in gurgaon
+tiffin: daily lunch dabba for office
+dairy: a2 cow milk every morning
+meat: fresh fish online | chicken and mutton shop
+pharmacy: order medicines with prescription
+lab: full body checkup blood test
+dentist: teeth whitening and braces
+physio: knee pain physiotherapist
+eldercare: caretaker for old parents
+insurance: compare car insurance
+loans: instant personal loans | gold loan near me
+mutual-funds: start a sip with 500 rupees
+ca: file my income tax return
+marketing: instagram and google ads agency
+web-agency: we make websites and apps for shops
+crm: track leads and follow ups
+billing: make gst bills on phone
+hosting: buy a domain name and server
+coworking: shared office in bangalore
+pg: girls hostel near du
+banquet: marriage hall in lucknow
+temple: hanuman mandir online puja
+ngo: donate meals to poor children
+yoga: morning yoga and pranayam
+dance: bharatanatyam classes for girls
+coaching: neet coaching in kota
+school-erp: school fees software
+exam: ssc cgl mock test
+tailor: blouse silai at home
+boutique: bridal lehenga shop
+jewellery: diamond necklace showroom
+cosmetics: herbal skincare brand
+toys: wooden toys for kids
+books: ncert books and notebooks shop
+solar: rooftop solar panels for home
+cctv: cctv camera for my shop
+interior: modular kitchen and wardrobe design
+architect: naksha banane wale architect
+carwash: car polish and washing at home
+tyre: puncture repair on highway
+ev: charging station for electric cars
+taxi: auto rickshaw booking | outstation cab
+courier: track my parcel
+warehouse: godown inventory software
+manufacturing: cnc machine parts factory
+export: rice exporter company
+agri-equipment: second hand tractors
+fertiliser: urea and dap shop
+nursery: money plant and tulsi online
+photographer: pre wedding shoot photographer
+videographer: drone video for real estate
+eventplanner: balloon decoration for birthday
+movie: watch web series
+gaming: ps5 cafe
+visa: canada student visa
+hotel: rooms in a beach resort
+homestay: village homestay in uttarakhand

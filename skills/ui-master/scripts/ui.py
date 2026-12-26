@@ -50,24 +50,82 @@ def accent_vars(t,name):
 def kinds():
     out=[]
     for sec in re.split(r'^\[',rd(J('kinds.txt')),flags=re.M)[1:]:
-        head,*L=sec.strip().splitlines();n,words,th,mode=head.rstrip(']').split('|');d=dict(l.split('=',1) for l in L if '=' in l and not l.startswith('#'))
+        head,*L=sec.strip().splitlines();n,words,th,mode,like=(head.rstrip(']').split('|')+[''])[:5];d=dict(l.split('=',1) for l in L if '=' in l and not l.startswith('#'))
         C=lambda s:[x.replace('\u2236',':').strip() for x in s.split(':')]
         P=lambda s:re.sub(r'(?<!_\d)(?<=\d):(?=\d\d\b)','\u2236',s)
-        k=dict(kind=n,words=words.split(),themes=th.split(','),mode=mode,name=d['name'],what=d['what'],q=d['q'],h=d['h'])
+        k=dict(kind=n,like=like or n,words=words.split(),themes=th.split(','),mode=mode,name=d['name'],what=d['what'],q=d['q'],h=d['h'])
         t,s,p,e=d['hero'].split(';');k['hero']=dict(title=t,sub=s,big=p,obj=e);c,i=d['cta'].split(';');k['cta']=dict(text=c,icon=i)
         k['cats']=[dict(c=x[0],i=x[1],t=x[2]) for x in map(C,d['cats'].split(','))]
         k['items']=[dict(obj=x[0],t=x[1],s=x[2],p=x[3]) for x in map(C,re.split(r',(?=[a-z]+:)',P(d['items'])))]
         k['rows']=[dict(c=x[0],i=x[1],t=x[2],s=x[3],r=x[4] if len(x)>4 else '') for x in map(C,re.split(r',(?=(?:r|o|y|gr|te|bl|vi|pi|nv|ac):)',P(d['rows'])))]
-        k['stats']=[dict(v=x[0],t=x[1],i=x[2]) for x in map(C,re.split(r'(?<!\d),|,(?!\d{3})',P(d['stats'])))]
+        k['stats']=[dict(v=x[0],t=x[1],i=x[2]) for x in map(C,re.split(r'(?<!\d),(?! )|,(?!\d{3}| )',P(d['stats'])))]
         k['steps']=[x.strip() for x in d['steps'].split(',')];k['tabs']=[dict(i=x[0],t=x[1]) for x in map(C,d['tabs'].split(','))];out.append(k)
     return out
-def match(brief):
-    w=re.findall(r'[a-z0-9\u0900-\u097f]+',brief.lower());best=None
-    for n,k in enumerate(kinds()):
-        s=sum((3 if x==k['kind'] else 2) for x in w if x in k['words'] or x==k['kind'])+sum(.6 for x in w if len(x)>4 for y in k['words'] if len(y)>4 and x!=y and(x.startswith(y) or y.startswith(x)))
-        if best is None or s>best[0]:best=(s,-n,k)
-    s,_,k=best
+# Words that say nothing about the business. They only decide app, web or dash, or break a dead heat.
+WEAK=set('site website web app apps application page landing portal service services company shop store dukaan ki ka online offline management manage system software platform digital best new india indian near nearby centre center'.split())
+# Words that name the form a business takes, not the business. A dentist clinic is a dentist first.
+FORM=set('clinic doctor daktar portfolio report reports learn repair ticket tickets booking class classes admin dashboard sale dealer trip travel wedding shaadi website_maker student students children kids home ghar delivery video'.split())
+STOP=set('a an the and or for of to in on at by with from my our your me we i is are like small big all every good some please make want need chahiye banao bana do ke ki ka ko se mein me hai aur ek ya liye wala wali wale waali mera meri apna hum mujhe app per par pe'.split())-{'app'}
+VOW=dict(zip('अआइईउऊऋएऐओऔ',('a','a','i','i','u','u','ri','e','e','o','o')));SGN=dict(zip('ािीुूृेैोौॉॅ',('a','i','i','u','u','ri','e','e','o','o','o','e')))
+CON=dict(zip('कखगघङचछजझञटठडढणतथदधनपफबभमयरलवशषसह','k kh g gh n ch ch j jh n t th d dh n t th d dh n p f b bh m y r l v s s s h'.split()))
+def latin(w):
+    """Devanagari to rough Hinglish, enough to compare with the keywords."""
+    o='';w=w.replace('\u093c','')
+    for i,c in enumerate(w):
+        if c in CON:o+=CON[c]+('' if i+1>=len(w) or w[i+1] in SGN or w[i+1]=='\u094d' else 'a')
+        else:o+=VOW.get(c) or SGN.get(c) or ('n' if c in 'ंँ' else '')
+    return o
+def norm(w):
+    """One spelling for doodh, dudh and doodhh, kapde and kapday."""
+    if re.search('[\u0900-\u097f]',w):w=latin(w)
+    if len(w)>3 and w!='news' and w[-1]=='s' and w[-2]!='s':w=w[:-1]
+    for a,b in(('ph','f'),('aa','a'),('ee','i'),('oo','u'),('ck','k'),('w','v'),('z','j'),('q','k'),('sh','s'),('ay','e')):w=w.replace(a,b)
+    return re.sub(r'(.)\1+',r'\1',w)
+def near(a,b):
+    """True when one letter differs, or one is added or left out."""
+    if abs(len(a)-len(b))>1:return False
+    i=0
+    while i<min(len(a),len(b)) and a[i]==b[i]:i+=1
+    return a[i+1:]==b[i+1:] or a[i:]==b[i+1:] or a[i+1:]==b[i:]
+bone=lambda w:re.sub('[aeiouy]','',w)
+_K=[]
+def index():
+    if not _K:
+        ks=kinds();df={}
+        for k in ks:
+            k['one']={norm(w):w for w in k['words'] if '_' not in w};k['one'][norm(k['kind'])]=k['kind'] if '-' not in k['kind'] else ''
+            k['many']=[[norm(x) for x in w.split('_')] for w in k['words'] if '_' in w]
+            for w in k['one']:df[w]=df.get(w,0)+1
+        _K.extend((ks,df))
+    return _K
+def rank(brief):
+    """Every kind with its score, best first."""
+    ks,df=index();raw=[w for w in re.findall(r'[a-z0-9]+|[\u0900-\u097f]+',brief.lower())];W=[(norm(w),w) for w in raw if w not in STOP]
+    dev={norm(w) for w in raw if re.search('[\u0900-\u097f]',w)};N=[n for n,_ in W];weak={norm(x) for x in WEAK};form={norm(x) for x in FORM};out=[]
+    for i,k in enumerate(ks):
+        s=0;done=set()
+        for p in sorted(k['many'],key=len,reverse=True):
+            q=[x for x in p if x not in STOP];n=len(q)
+            for j in range(len(N)-n+1):
+                if n and N[j:j+n]==q and not done&set(range(j,j+n)):s+=1 if all(x in weak for x in q) else 3*n+.5 if n>1 else 2;done|=set(range(j,j+n))
+        for j,w in enumerate(N):
+            if j in done:continue
+            if w in k['one']:s+=(.4 if w in weak else (3 if norm(k['kind'])==w else 2)/df[w]**.5*(.6 if w in form else 1));continue
+            if w in weak:continue
+            if len(w)>5 and any(len(y)>5 and near(w,y) for y in k['one']):s+=1.3
+            elif len(w)>4 and any(len(y)>4 and(w.startswith(y) or y.startswith(w)) for y in k['one']):s+=.8
+            elif w in dev and len(bone(w))>2 and any(bone(w)==bone(y) and y not in weak for y in k['one']):s+=1.1
+        out.append((round(s,2),-i,k))
+    out.sort(key=lambda x:x[:2],reverse=True);return[(s,k) for s,_,k in out]
+def find(n):
+    for k in kinds():
+        if k['kind']==n:return k
+    sys.exit(f'No kind "{n}". Run: ui.py kinds')
+def match(brief,say=False):
+    R=rank(brief);s,k=R[0];sure=s>=1.2 and s>=R[1][0]*1.12
+    if say and not sure:print('NOT SURE. Best guesses:',', '.join(f"{x['kind']} {n:g}" for n,x in R[:3] if n) or 'none','| choose with --kind')
     if s==0:k=next(x for x in kinds() if x['kind']=='company')
+    if s<.8:s=0                                                # only a filler word fitted: use it, but say so
     return k,s
 # ---------------------------------------------------------------- small pieces
 used=set();OWN={}                                                 # OWN: project pictures from DIR/art
@@ -117,7 +175,7 @@ def b_meters(b):return f'<div class="card" style="display:grid;gap:15px;padding:
 def b_quick(b):return f'<div class="card" style="padding:16px 10px"><div class="g4">{"".join(tl(x["i"],x["t"],x["c"],58) for x in b["data"])}</div></div>'
 def b_offer(b):return f'<div class="card row" style="padding:15px 18px">{O(b["obj"],62)}<span class="g"><b class="t">{esc(b["t"])}</b><small>{esc(b["s"])}</small></span><span class="pr" style="font-size:18px">{esc(b["p"])}</span></div>'
 def b_place(b):return f'<div class="card" style="padding:10px"><div class="well" style="height:118px;position:relative;background:#cfe3c4"><svg viewBox="0 0 340 118" width="100%" height="118" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><path d="M0 84q90-30 170-8t170-22v64H0z" fill="#a9d4ee"/><path d="M-10 40h360M90-10v90M230-10v96" stroke="#fff" stroke-width="13"/><path d="M-10 40h240V-10" stroke="#ffc247" stroke-width="6" fill="none"/></svg><span style="position:absolute;top:12px">{tile("location_on","r",50)}</span></div><div style="padding:11px 8px 4px"><b class="t">{esc(b["t"])}</b><small>{esc(b["s"])}</small></div></div>'
-def pick(b,cols,big=0):return H3(b)+f'<div class="pick {cols}">'+''.join(f'<button class="chip {"on" if n==b.get("on",1) else ""}" data-one aria-pressed="{"true" if n==b.get("on",1) else "false"}" style="{"min-height:84px" if big else ""}">'+(f'<span style="font-size:16px">{esc(x["s"])}</span><span class="n">{esc(x["t"])}</span>' if big else esc(x['t'])+(f'<small>{esc(x["s"])}</small>' if x.get('s') else ''))+'</button>' for n,x in enumerate(b['data']))+'</div>'
+def pick(b,cols,big=0):return H3(b)+f'<div class="pick {cols}">'+''.join(f'<button class="chip {"on" if n==b.get("on",1) else ""}" data-one aria-pressed="{"true" if n==b.get("on",1) else "false"}" style="{"min-height:84px" if big else ""}">'+(f'<span style="font-size:16px">{esc(x["s"])}</span><span class="n">{esc(x["t"])}</span>' if big else (f'<span style="font-size:15px">{esc(x["t"])}</span>' if len(x['t'])>9 else esc(x['t']))+(f'<small>{esc(x["s"])}</small>' if x.get('s') else ''))+'</button>' for n,x in enumerate(b['data']))+'</div>'
 b_days=lambda b:pick(b,'g4',1); b_slots=lambda b:pick(b,'g3'); b_plans=lambda b:pick(b,'g3')
 def b_form(b):return H3(b)+''.join(f'<div><label class="lb" for="f{n}">{esc(x["t"])}</label><span class="fld"><input id="f{n}" placeholder="{esc(x["s"])}"></span></div>' for n,x in enumerate(b['data']))
 def b_table(b):return f'<div class="card" style="padding:16px 18px">{H3(b)}'+''.join(f'<div class="sb" style="padding:11px 0;{"border-top:1.5px solid var(--track)" if n or b.get("h") else ""};font-size:17px"><span>{esc(x["t"])} <span class="mu">{esc(x["s"])}</span></span><b style="white-space:nowrap">{esc(x["p"])}</b></div>' for n,x in enumerate(b['data']))+'</div>'
@@ -222,14 +280,14 @@ def compose(k,mode,r,wild,room=0):
         a=[data(k,b,r) for b in('stats','bars','rows3',*r.sample(['meters','table','steps'],2),'cats8')];a[0]['data']=(k['stats']+[dict(v=k['items'][0]['p'],t=k['items'][0]['t'].split(',')[0],i=k['cats'][1]['i'].strip('@') if k['cats'][1]['i'][0]!='@' else 'sell')])[:4]
         for n,x in enumerate(a[0]['data']):x['c']=('bl','gr','o','vi')[n]
         return a
-    kd=k['kind'];no=set()                                           # wild still has to make sense
+    kd=k['like'];no=set()                                           # wild still has to make sense
     if kd not in('music','news','bachche','school'):no.add('player')
     if kd not in 'salon doctor travel ghar-kharid pet vakeel event gym school'.split():no|={'days','slots'}
     if kd not in 'gym school dashboard bank construction bachche music'.split():no|={'meters','bars'}
     if kd in 'mausam ghar shaadi news ai gym music ticket scooter'.split():no.add('plans')
     if kd not in 'salon doctor vakeel pet ghar-kharid event travel furniture mithai'.split():no.add('place')
     if kd in 'music mausam ghar'.split():no.add('steps')
-    H=[h for h in HT if h!='dial' or re.search(r'[%°]|^[\d,]+$',k['hero']['big'])] if wild else HFIT.get(k['kind'],'banner banner split object ask').split();B=[b for b in BT if re.sub(r'\d','',b) not in no] if wild else BFIT.get(k['kind'],'cats4 cats4 cats8 items2 items2 list2 rows1 rows2 gallery search').split();best=None
+    H=[h for h in HT if h!='dial' or re.search(r'[%°]|^[\d,]+$',k['hero']['big'])] if wild else HFIT.get(kd,'banner banner split object ask').split();B=[b for b in BT if re.sub(r'\d','',b) not in no] if wild else BFIT.get(kd,'cats4 cats4 cats8 items2 items2 list2 rows1 rows2 gallery search').split();best=None
     for _ in range(500):
         h=r.choice(H);left=608+room-HT[h]-(20 if len(k['what'])>25 else 0);p=[];pool=r.sample(sorted(set(B)),len(set(B)))
         for x in pool:
@@ -243,20 +301,20 @@ def compose(k,mode,r,wild,room=0):
         if s<14:break
     return [data(k,x,r) for x in[best[1],*best[2]]]
 def detail(k,r):
-    it=k['items'][0];kind=k['kind'];ob=dict(type='object',title=it['t'],sub=it['s'],big=it['p'],obj=it['obj'],tall=292)
-    if kind in DETAIL['pay']:return dict(title=k['cta']['text'],sub='To Riya Sharma',blocks=[dict(type='rows',data=[dict(i='person',c='vi',t='Riya Sharma',s='State Bank, account 7730')]),dict(type='slots',h='How much to send?',on=2,data=[dict(t=x) for x in('₹100','₹500','₹750')]),dict(type='keypad'),dict(type='cta',text='Send ₹750',icon='send')])
+    it=k['items'][0];kind=k['like'];ob=dict(type='object',title=it['t'],sub=it['s'],big=it['p'],obj=it['obj'],tall=292)
+    if k['kind'] in DETAIL['pay'].split():return dict(title=k['cta']['text'],sub='To Riya Sharma',blocks=[dict(type='rows',data=[dict(i='person',c='vi',t='Riya Sharma',s='State Bank, account 7730')]),dict(type='slots',h='How much to send?',on=2,data=[dict(t=x) for x in('₹100','₹500','₹750')]),dict(type='keypad'),dict(type='cta',text='Send ₹750',icon='send')])
     if kind in DETAIL['book'].split():return dict(title='Pick a time',sub=it['t'],blocks=[dict(type='rows',data=[dict(obj=it['obj'],t=it['t'],s=it['s'],r=it['p'])]),data(k,'days',r),data(k,'slots',r),dict(type='rows',data=k['rows'][:2]),data(k,'cta',r)])
     if k['mode']=='dash' or kind in('ghar','mausam','gym'):return dict(title=k['hero']['title'],sub=k['hero']['sub'],blocks=[dict(data(k,'dial',r),title=k['stats'][0]['t'],big=k['stats'][0]['v']),data(k,'steps',r),data(k,'rows2',r),data(k,'cta',r)])
     return dict(title=it['t'],sub=k['name'],blocks=[ob,data(k,'plans',r),data(k,'rows1',r),data(k,'cta',r)])
 def make_spec(brief,a,n=0,avoid=(),room=0):
-    k,score=match(brief+' '+(a.kind or ''));seed=f'{brief}|{a.seed}|{n}';r=random.Random(int(hashlib.sha256(seed.encode()).hexdigest(),16));low=brief.lower()
+    k,score=(find(a.kind),9) if a.kind else match(brief,n==0 and not room and not avoid);own=k['mode']=='dash';seed=f'{brief}|{a.seed}|{n}';r=random.Random(int(hashlib.sha256(seed.encode()).hexdigest(),16));low=brief.lower()
     pro=a.pro or bool(re.search(r'\b(professional|corporate|formal|office|b2b|serious|company)\b',low))
     for w in('dashboard','admin','panel','crm','erp'):
         if w in low:k=dict(k,mode='dash')
     if re.search(r'\b(website|site|web|landing)\b',low) and k['mode']!='dash':k=dict(k,mode='web')
     elif re.search(r'\b(app|android|ios|mobile)\b',low) and k['mode']!='dash':k=dict(k,mode='app')
     mode=a.mode or k['mode']
-    if mode=='dash' and k['kind'] not in('dashboard','construction','transport'):g=next(x for x in kinds() if x['kind']=='dashboard');k=dict(g,name=k['name'],themes=g['themes'][:3]+k['themes'][:2]) if k['kind']!='company' else g
+    if mode=='dash' and not own:g=next(x for x in kinds() if x['kind']=='dashboard');k=dict(g,name=k['name'],themes=g['themes'][:3]+k['themes'][:2]) if k['kind']!='company' else g
     C=[theme(x) for x in k['themes']]
     if pro:C=[t for t in C if t['no']>'70'];C+=[t for t in TH if t not in C and t['no']>'70']
     C=[t for t in C if t['no'] not in avoid] or [t for t in TH if t['no'] not in avoid and(t['pro'] or not pro)] or TH
