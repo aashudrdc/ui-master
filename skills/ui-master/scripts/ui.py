@@ -5,11 +5,15 @@
   ui.py make "bank app" --theme 66 --accent neela --as web --out DIR
   ui.py ideas "salon app" -n 6       several different designs side by side in one picture
   ui.py build DIR                    rebuild after editing DIR/spec.json
+  ui.py parts --theme 71 --out DIR   one page with every component in every state
+  ui.py add DIR login otp signup results filters cart checkout track profile settings 404
+                                     put ready screens into a design
   ui.py themes | accents | kinds | icons | objects | blocks | count
 """
 import argparse, colorsys, hashlib, html, json, os, random, re, shutil, subprocess, sys, math
-HERE=os.path.dirname(os.path.abspath(__file__)); A=os.path.join(HERE,'..','assets'); J=lambda *p:os.path.join(A,*p)
+HERE=os.path.dirname(os.path.abspath(__file__));sys.path.insert(0,HERE); A=os.path.join(HERE,'..','assets'); J=lambda *p:os.path.join(A,*p)
 rd=lambda p:open(p,encoding='utf-8').read()
+import modes,parts
 TH=json.loads(rd(J('themes.json'))); IC=json.loads(rd(J('icons.json'))); FONTS=json.loads(rd(J('fonts','fonts.json')))
 OBJ=sorted(f[:-5] for f in os.listdir(J('emoji')) if f.endswith('.webp'))
 # accent families: light, main, deep
@@ -148,7 +152,7 @@ def row(d,sz=56):
     r=d.get('r','');end='<button class="sw" role="switch" aria-checked="%s" aria-label="%s"><i></i></button>'%('true' if r=='on' else 'false',esc(d['t'])) if r in('on','off') else f'<span class="pr">{esc(r)}</span>' if r else ''
     ob=f'<span class="well" style="width:{sz+4}px;height:{sz+4}px;flex:none">{O(d["obj"],sz-10)}</span>' if d.get('obj') else tile(d['i'],d.get('c','ac'),sz)
     return f'<div class="card row">{ob}<span class="g"><b class="t">{esc(d["t"])}</b>{f"<small>{esc(d[chr(115)])}</small>" if d.get("s") else ""}</span>{end}</div>'
-H3=lambda b:f'<h3>{esc(b["h"])}</h3>' if b.get('h') else ''
+H3=lambda b:f'<h3 role="heading" aria-level="2">{esc(b["h"])}</h3>' if b.get('h') else ''
 def arc(v,r=126,a0=135,sw=270):
     c=150;p=lambda a:(c+r*math.cos(math.radians(a)),c+r*math.sin(math.radians(a)));A=lambda s:'M%.1f %.1fA%d %d 0 %d 1 %.1f %.1f'%(*p(a0),r,r,1 if s>180 else 0,*p(a0+s));x,y=p(a0+sw*v)
     return f'<svg viewBox="0 0 300 300" width="270" height="270" style="position:absolute" aria-hidden="true"><path d="{A(sw)}" fill="none" stroke="var(--track)" stroke-width="20" stroke-linecap="round"/><path d="{A(max(6,sw*v))}" fill="none" stroke="var(--dial,var(--a2))" stroke-width="16" stroke-linecap="round"/><circle cx="{x:.1f}" cy="{y:.1f}" r="13" fill="#fff" stroke="var(--a3)" stroke-width="4"/></svg>'
@@ -179,7 +183,7 @@ def pick(b,cols,big=0):return H3(b)+f'<div class="pick {cols}">'+''.join(f'<butt
 b_days=lambda b:pick(b,'g4',1); b_slots=lambda b:pick(b,'g3'); b_plans=lambda b:pick(b,'g3')
 def b_form(b):return H3(b)+''.join(f'<div><label class="lb" for="f{n}">{esc(x["t"])}</label><span class="fld"><input id="f{n}" placeholder="{esc(x["s"])}"></span></div>' for n,x in enumerate(b['data']))
 def b_table(b):return f'<div class="card" style="padding:16px 18px">{H3(b)}'+''.join(f'<div class="sb" style="padding:11px 0;{"border-top:1.5px solid var(--track)" if n or b.get("h") else ""};font-size:17px"><span>{esc(x["t"])} <span class="mu">{esc(x["s"])}</span></span><b style="white-space:nowrap">{esc(x["p"])}</b></div>' for n,x in enumerate(b['data']))+'</div>'
-def b_gallery(b):return H3(b)+'<div class="g4" style="gap:10px">'+''.join(f'<a class="tile" href="detail.html" style="gap:7px"><span class="well" style="width:100%;height:82px">{O(x["obj"],62)}</span><b style="font-size:{13 if len(x["t"].split()[0])>10 else 15}px">{esc(x["t"].split()[0])}</b></a>' for x in b['data'])+'</div>'
+def b_gallery(b):return H3(b)+'<div class="g4" style="gap:10px">'+''.join(f'<a class="tile" href="detail.html" style="gap:7px"><span class="well" style="width:100%;height:82px">{O(x["obj"],62)}</span><b style="font-size:{13 if len(x["t"].split()[0])>10 else 15}px">{esc(x["t"].split()[0].rstrip(","))}</b></a>' for x in b['data'])+'</div>'
 def b_player(b):return f'<div class="card" style="padding:14px 16px"><div class="row"><span class="well" style="width:64px;height:64px;flex:none">{O(b["obj"],50)}</span><span class="g"><b class="t">{esc(b["t"])}</b><small>{esc(b["s"])}</small></span><button class="pl" style="width:56px;height:56px;font-size:32px" aria-label="Play">{I("play_arrow")}</button></div></div>'
 def b_keypad(b):return '<div class="g3" style="gap:12px">'+''.join(f'<button class="chip key" aria-label="{k}">{I("backspace") if k=="delete" else k}</button>' for k in[*'123456789','.','0','delete'])+'</div>'
 def b_summary(b):
@@ -196,10 +200,13 @@ def pair(bs,mode):
         run=[]
     return bs
 def width(b,mode):return b.get('width') or ('wide' if b['type'] in(WIDE if mode!='dash' else {'stats','cats','items','cta','gallery'}) else 'half')
+def block(b):
+    f=globals().get('b_'+b['type']) or sys.exit(f'No block "{b["type"]}". Blocks: {", ".join(HEROES+BODY+PARTS)}')
+    return f(b)
+PB,parts_page,screens=parts.setup(globals());globals().update(PB);PARTS=[k[2:] for k in PB]
 def render(b,mode):
-    f=globals().get('b_'+b['type']) or sys.exit(f'No block "{b["type"]}". Blocks: {", ".join(HEROES+BODY)}')
     w=width(b,mode)
-    return f'<section class="b {w}">{f(b)}</section>'
+    return f'<section class="b {w}">{block(b)}</section>'
 # ---------------------------------------------------------------- pages
 def font_css(sp,t):
     f=sp.get('font');b,h=(t['font'],t['head']) if f in(None,'','own') else (f,t['head'] if t['head']!=t['font'] else f)
@@ -215,7 +222,10 @@ def build(d):
     sp=json.loads(rd(os.path.join(d,'spec.json')));t=theme(sp['theme']);u=os.path.join(d,'ui');shutil.rmtree(u,ignore_errors=True);os.makedirs(u);used.clear();OWN.clear();mode=sp['as'];art=os.path.join(d,'art')
     if os.path.isdir(art):OWN.update({os.path.splitext(f)[0]:f for f in sorted(os.listdir(art)) if f.lower().endswith(('.png','.webp','.jpg','.jpeg','.svg'))})
     fc,files,fam=font_css(sp,t)
-    open(u+'/style.css','w',encoding='utf-8').write(rd(J('base.css'))+rd(J('themes',f'{t["no"]}-{t["id"]}.css'))+fc+accent_vars(t,sp.get('accent')))
+    tc=rd(J('themes',f'{t["no"]}-{t["id"]}.css'));md=sp.get('mode');own=modes.native(tc)
+    if md not in(None,'light','dark','auto'):sys.exit('mode must be light, dark or auto')
+    open(u+'/style.css','w',encoding='utf-8').write(rd(J('base.css'))+rd(J('parts.css'))+(':root{--bad:#ffd2cd;--good:#a6f5be;--cs:dark;--lnk:color-mix(in srgb,var(--a1) 60%,#fff)}' if own=='dark' else '')+tc+fc+accent_vars(t,sp.get('accent'))+modes.css(t['no'],tc,md))
+    ha=f' data-mode="{md}"' if md in('light','dark') else '';early=modes.EARLY if md=='auto' else '';flip='<button class="ct" data-toggle-mode aria-label="Dark or light">'+I('dark_mode')+'</button>' if md=='auto' and sp.get('toggle') else ''
     for f in set(files):shutil.copy(J('fonts',f),u)
     for f in fam:
         if os.path.exists(J('fonts',f'LICENSE-{f}.txt')):shutil.copy(J('fonts',f'LICENSE-{f}.txt'),u)
@@ -227,17 +237,19 @@ def build(d):
         home=s['file']=='home.html';nav='<nav class="nav" data-name="%s">'%esc(sp['name'])+''.join(f'<a href="home.html" class="{"on" if n==s.get("tab",0) else ""}"{" aria-current=page" if n==s.get("tab",0) else ""}><span>{I(x["i"])}</span>{esc(x["t"])}</a>' for n,x in enumerate(sp['tabs']))+'</nav>'
         links=''.join(f'<a href="home.html">{esc(x["t"])}</a>' for x in sp['tabs'][1:])
         left=rnd('menu','Menu') if home else rnd('arrow_back','Back','home.html')
+        body=parts_page(t) if sp.get('raw') else chr(10).join(render(b,mode) for b in pair(s["blocks"],mode));top='' if '<h1' in body else ' role="heading" aria-level="1"'
         pg=f'''<!doctype html>
-<html lang="{sp.get("lang","en")}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{esc(s["title"])}: {esc(s["sub"])}</title><link rel="stylesheet" href="ui/style.css"></head>
-<body class="{mode}{" nonav" if s.get("nonav") else ""}"{att}><div class="scene"></div><div class="sc"><header class="top">{left}<div class="g"><h2>{esc(s["title"])}</h2><small>{esc(s["sub"])}</small></div><div class="links">{links}</div>{rnd(s.get("right","notifications"),s.get("rightLabel","Alerts"))}</header>
+<html lang="{sp.get("lang","en")}"{ha}><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{esc(s["title"])}: {esc(s["sub"])}</title>{early}<link rel="stylesheet" href="ui/style.css"></head>
+<body class="{mode}{" nonav" if s.get("nonav") else ""}"{att}><div class="scene"></div><div class="sc"><header class="top">{left}<div class="g"><h2{top}>{esc(s["title"])}</h2><small>{esc(s["sub"])}</small></div><div class="links">{links}</div>{flip}{rnd(s.get("right","notifications"),s.get("rightLabel","Alerts"))}</header>
 <main class="flow">
-{chr(10).join(render(b,mode) for b in pair(s["blocks"],mode))}
+{body}
 </main><footer class="foot"><span>{esc(sp["name"])}</span><span>{esc(sp["what"])}</span></footer></div>{nav}<script src="ui/ui.js"></script></body></html>'''
         open(os.path.join(d,s['file']),'w',encoding='utf-8').write(pg)
     z=sp['kit'];kit=f'<div class="kit"><div class="kr">{"".join(tl(x["i"],x["t"],x["c"],112) for x in z["icons"][:5])}</div><div class="kb"><div>{btn(z["cta"]["text"],z["cta"]["icon"])}<p>Button</p></div><div>{btn(z["cta"]["text"],z["cta"]["icon"],"dn")}<p>When pressed</p></div></div></div>'
     st='body{width:1080px;padding:52px 54px 56px;position:relative}.scene{position:absolute}.hh{display:flex;justify-content:space-between;align-items:end;margin-bottom:36px;text-shadow:var(--ts)}.hh h1{font-size:70px}.hh p{font-size:29px;margin-top:9px}.ph{width:470px;border-radius:62px;background:#0c0d12;padding:13px;box-shadow:0 30px 50px rgb(5 8 25/.36),inset 0 0 0 2px #40434d}.ph img{width:444px;border-radius:50px}.dv{display:flex;justify-content:space-between;align-items:end}.wb{border-radius:22px;overflow:hidden;box-shadow:0 0 0 9px #0c0d12,0 30px 50px rgb(5 8 25/.36);margin:0 9px 40px}.wb img{width:954px}.kit{margin-top:42px;display:grid;gap:26px;border-radius:40px;padding:30px 32px;background:var(--bg);position:relative;box-shadow:0 0 0 1.5px var(--track),0 16px 34px rgb(5 8 25/.16)}.kr{display:flex;justify-content:space-between}.kr .tile{font-size:21px;gap:16px}.kb{display:grid;grid-template-columns:1fr 1fr;gap:34px;text-align:center;font-size:21px}.kb .bt{min-height:88px;font-size:26px;margin-bottom:16px;border-radius:calc(var(--br)*1.33)}.kb .bk{width:62px;height:62px;font-size:35px}'
     web=mode!='app';sh=[f'<div class="ph"><img src="shots/{s["file"][:-5]}-phone.png" alt=""></div>' for s in sp['screens']]
-    open(os.path.join(d,'board.html'),'w',encoding='utf-8').write(f'<!doctype html><meta charset="utf-8"><link rel="stylesheet" href="ui/style.css"><style>{st}{f'body{{width:{54*2+len(sh)*510-40}px}}.dv{{gap:40px}}' if len(sh)>2 else ''}</style><body{att}><div class="scene"></div><div class="hh"><div><h1>{esc(sp["name"])}</h1><p>{esc(sp["what"])}</p></div></div>{"<div class=wb><img src=shots/home-desktop.png></div>" if web else ""}<div class="dv">{"".join(sh)}</div>{kit}</body>')
+    wide='body{width:%dpx}.dv{gap:40px}'%(108+len(sh)*510-40) if len(sh)>2 else ''
+    open(os.path.join(d,'board.html'),'w',encoding='utf-8').write(f'<!doctype html><html{ha}><meta charset="utf-8"><link rel="stylesheet" href="ui/style.css"><style>{st}{wide}</style><body{att}><div class="scene"></div><div class="hh"><div><h1>{esc(sp["name"])}</h1><p>{esc(sp["what"])}</p></div></div>{"<div class=wb><img src=shots/home-desktop.png></div>" if web else ""}<div class="dv">{"".join(sh)}</div>{kit}</body>')
     for n in used:shutil.copy(os.path.join(art,OWN[n]) if n in OWN else J('emoji',n+'.webp'),u)
     return sp
 # ---------------------------------------------------------------- choosing
@@ -259,7 +271,7 @@ def data(k,ty,r):
     elif ty=='place':b.update(t='Civil Lines, Jaipur',s='800 m away, open now')
     elif ty=='days':b.update(h='Which day?',data=[dict(s=a,t=c) for a,c in(('Tue','22'),('Wed','23'),('Thu','24'),('Fri','25'))])
     elif ty=='slots':b.update(h='What time?',on=2,data=[dict(t=x) for x in('10:30','12:00','2:30','4:00','5:15','7:00')])
-    elif ty=='plans':b.update(h='What do you need?',data=[dict(t=t.rstrip(','),s=p) for t,p in list({x['t'].split()[0]:x['p'] for x in k['items']}.items())[:3]])
+    elif ty=='plans':b.update(h='What do you need?' if '₹' in ''.join(x['p'] for x in k['items']) else 'More like this',data=[dict(t=t.rstrip(','),s=p) for t,p in list({x['t'].split()[0]:x['p'] for x in k['items']}.items())[:3]])
     elif ty=='bars':b.update(h='This week',big=k['stats'][0]['v'],data=[dict(t=t,v=v) for t,v in zip(('Mo','Tu','We','Th','Fr','Sa','Su'),(42,58,35,71,64,88,52))])
     elif ty=='meters':b.update(h='Goals this month',data=[dict(t=x['t'],c=x['c'],v=v) for x,v in zip(k['cats'],(82,64,37))])
     elif ty in('switches',):b['data']=[dict(x,r='on' if n<2 else 'off') for n,x in enumerate(k['rows'])]
@@ -323,7 +335,7 @@ def make_spec(brief,a,n=0,avoid=(),room=0):
     acc=a.accent or('own' if first or r.random()<.45 else r.choice(list(ACC)));fnt=a.font or('own' if first or t['head']!=t['font'] or r.random()<.6 else r.choice(CALM if t['pro'] else SOFT+CALM[:5]))
     k=dict(k,name=a.name or k['name'],mode=mode)
     dt=detail(k,r);S=[dict(file='home.html',title=k['name'],sub=k['what'],blocks=compose(k,mode,r,a.wild,room)),dict(file='detail.html',nonav=True,right='share',rightLabel='Share',**dt)]
-    return dict(brief=brief,matched=k['kind'] if score else None,name=k['name'],what=k['what'],theme=t['no'],themeName=t['name'],accent=acc,font=fnt,shape='own' if first or r.random()<.7 else r.choice(SHAPES),corner='own' if first or r.random()<.75 else r.choice(CORNERS),density='own',nav='float' if first else r.choice(['float','float','float','dock','flat']),**{'as':mode},tabs=k['tabs'],kit=dict(icons=k['cats'],cta=k['cta']),screens=S)
+    return dict(brief=brief,**(dict(mode=a.look,toggle=a.toggle) if a.look else {}),matched=k['kind'] if score else None,name=k['name'],what=k['what'],theme=t['no'],themeName=t['name'],accent=acc,font=fnt,shape='own' if first or r.random()<.7 else r.choice(SHAPES),corner='own' if first or r.random()<.75 else r.choice(CORNERS),density='own',nav='float' if first else r.choice(['float','float','float','dock','flat']),**{'as':mode},tabs=k['tabs'],kit=dict(icons=k['cats'],cta=k['cta']),screens=S)
 def shoot(d):
     r=subprocess.run(['node',os.path.join(HERE,'shoot.js'),d]);return r.returncode==0
 def fit(jobs):
@@ -345,20 +357,30 @@ def write(d,sp):
     os.makedirs(d,exist_ok=True);json.dump(sp,open(os.path.join(d,'spec.json'),'w',encoding='utf-8'),indent=1,ensure_ascii=False);build(d)
 def nperm(n,k):return math.prod(range(n-k+1,n+1))
 def main():
-    p=argparse.ArgumentParser(description=__doc__,formatter_class=argparse.RawDescriptionHelpFormatter);p.add_argument('cmd');p.add_argument('brief',nargs='?',default='');p.add_argument('--out');p.add_argument('--theme');p.add_argument('--accent');p.add_argument('--font');p.add_argument('--as',dest='mode',choices=['app','web','dash']);p.add_argument('--name');p.add_argument('--kind');p.add_argument('--seed',default='1');p.add_argument('--pro',action='store_true');p.add_argument('--wild',action='store_true');p.add_argument('-n',type=int,default=6);p.add_argument('--no-shots',action='store_true');a=p.parse_args()
+    p=argparse.ArgumentParser(description=__doc__,formatter_class=argparse.RawDescriptionHelpFormatter);p.add_argument('cmd');p.add_argument('brief',nargs='?',default='');p.add_argument('more',nargs='*');p.add_argument('--out');p.add_argument('--look',choices=['light','dark','auto']);p.add_argument('--toggle',action='store_true');p.add_argument('--theme');p.add_argument('--accent');p.add_argument('--font');p.add_argument('--as',dest='mode',choices=['app','web','dash']);p.add_argument('--name');p.add_argument('--kind');p.add_argument('--seed',default='1');p.add_argument('--pro',action='store_true');p.add_argument('--wild',action='store_true');p.add_argument('-n',type=int,default=6);p.add_argument('--no-shots',action='store_true');a=p.parse_args()
     if a.cmd=='themes':
         for t in TH:print(t['no'],t['name'].ljust(18),('pro ' if t['pro'] else '    ')+t['mode'].ljust(6),t['about'],'|',' '.join(t['fit']))
     elif a.cmd=='accents':print('\n'.join(f'{k}: #{v.split()[1]}' for k,v in ACC.items()))
     elif a.cmd=='kinds':print('\n'.join(f"{k['kind']}: {' '.join(k['words'])}" for k in kinds()))
     elif a.cmd=='icons':print(' '.join(IC))
     elif a.cmd=='objects':print(' '.join(OBJ))
-    elif a.cmd=='blocks':print('top of screen:',*HEROES);print('below:',*BODY)
+    elif a.cmd=='blocks':print('top of screen:',*HEROES);print('below:',*BODY);print('parts:',*PARTS)
     elif a.cmd=='count':
         parts=dict(themes=len(TH),accents=len(ACC)+1,fonts=len(SWAP)+1,icon_shapes=len(SHAPES)+1,corners=len(CORNERS),spacing=len(DENS),bars=len(NAVS),tops=len(HEROES),orders_of_5_blocks=nperm(len(BODY),5));t=math.prod(parts.values());print(parts);print(f'{t:,} different combinations (about {t/1e12:.0f} trillion), before counting {len(kinds())} kinds of business')
     elif a.cmd=='make':
         d=a.out or os.path.join('ui-design',re.sub(r'\W+','-',a.brief.lower()).strip('-')[:40] or 'design');sp=make_spec(a.brief,a);write(d,sp);j=dict(dir=d,spec=sp,again=lambda m:make_spec(a.brief,a,room=m));a.no_shots or fit([j]);sp=j['spec']
         print(f"kind {sp['matched'] or 'NOT RECOGNISED: rewrite all words in spec.json'} | theme {sp['theme']} {sp['themeName']} | {sp['as']} | {d}/spec.json")
         if not a.no_shots:sys.exit(0 if shoot(d) else 1)
+    elif a.cmd=='parts':
+        d=a.out or 'ui-parts';t=theme(a.theme or '71');b=find(a.kind or 'kirana');sp=dict(name='Parts',what=t['name'],theme=t['no'],accent=a.accent or 'own',mode=a.look,toggle=a.toggle,tabs=b['tabs'],kit=dict(icons=b['cats'],cta=b['cta']),screens=[dict(file='home.html',title='Every part',sub=t['name'],nonav=True,blocks=[])],raw=1)
+        sp['as']='web';write(d,sp);print(d+'/home.html')
+    elif a.cmd=='add':
+        f=os.path.join(a.brief,'spec.json');sp=json.loads(rd(f));k=find(sp.get('matched') or 'company');have=screens(dict(k,name=sp['name'],tabs=sp['tabs']));L=a.more or list(have)
+        for n in L:
+            if n not in have:sys.exit(f'No screen "{n}". There are: {" ".join(have)}')
+            sp['screens']=[s for s in sp['screens'] if s['file']!=n+'.html']+[have[n]]
+        write(a.brief,sp);print('added',*L,'| sample words are in spec.json, make them real')
+        if not a.no_shots:sys.exit(0 if shoot(a.brief) else 1)
     elif a.cmd=='build':
         build(a.brief)
         if not a.no_shots:sys.exit(0 if shoot(a.brief) else 1)
