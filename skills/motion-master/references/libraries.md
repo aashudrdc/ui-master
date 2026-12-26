@@ -39,7 +39,7 @@ All plugins are free, also commercially. No token, no `.npmrc`.
 - Pixel ratio at most 1.75, shadow map 1024, instancing above about 50 equal objects, one shadow light.
 - `ColorManagement` is on: picture textures need `colorSpace = SRGBColorSpace`; own shaders end with `#include <colorspace_fragment>`.
 - Dispose geometry, material, texture and renderer when leaving. Browsers allow about 16 contexts.
-- Models: `.glb`, compressed with `npx @gltf-transform/cli optimize in.glb out.glb --texture-compress webp`, aim under 1.5 MB. The engine's `model` scene does not include Draco or Meshopt decoders: add `--compress false`.
+- Models: `.glb`, compressed with `npx @gltf-transform/cli optimize in.glb out.glb --texture-compress webp`, aim under 1.5 MB. The engine reads Meshopt and Draco packing, not KTX2 textures. `motion.py model FILE.glb` measures a file and prints the right command.
 
 ## WebGL shaders
 - `assets/shader.js` holds the frame: size, pointer, pictures, pausing. Add an effect to `FS` as one `main()`.

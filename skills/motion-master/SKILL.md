@@ -1,6 +1,6 @@
 ---
 name: motion-master
-description: Asks what kind of animation is wanted (simple, premium or master, which feel, where), then plans, builds, repairs and checks it across the whole website at once, with over 7,000 ready combinations - 3D heroes, scroll stories, mouse and touch reactions, kinetic text, characters, liquid and WebGL, particles, page transitions, animated buttons, 34 kinds of sliders and carousels - with a tested engine (GSAP, Three.js, WebGL, Swiper, Lottie, CSS) plus Rive, Spline and Motion (Framer Motion) for React. Films it frame by frame to judge it. Use whenever someone wants a site or app to move, feel alive, premium, 3D, interactive or cinematic, mentions GSAP, ScrollTrigger, Three.js, Spline, Lottie, Rive, Framer Motion, parallax, hover, slider, carousel, Swiper, before/after, particles or loader, or says "animation lagao", "animation dalo", "3D website banao", "next level banao", "website me jaan dalo", "slider lagao", even without the word animation. Not for games.
+description: Asks what kind of animation is wanted (simple, premium or master, which feel, where), then plans, builds, repairs and checks it across the whole website at once, with over 7,000 ready combinations - 3D heroes, scroll stories, mouse and touch reactions, kinetic text, characters, liquid and WebGL, particles, page transitions, animated buttons, 34 kinds of sliders and carousels - with a tested engine (GSAP, Three.js, WebGL, Swiper, Lottie, CSS) plus Rive, Spline and Motion (Framer Motion) for React. Films it frame by frame to judge it. Use whenever someone wants a site or app to move, feel alive, premium, 3D, interactive or cinematic, mentions GSAP, ScrollTrigger, Three.js, Spline, Lottie, Rive, Framer Motion, parallax, hover, slider, carousel, Swiper, before/after, particles or loader, or says "animation lagao", "animation dalo", "3D website banao", "next level banao", "website me jaan dalo", "slider lagao", "product 3D mein dikhao", "360 ghumana hai", even without the word animation. Not for games.
 ---
 
 # Motion Master
@@ -66,7 +66,7 @@ It also takes `http://localhost:3000`. Open every sheet it names. Fix what is we
 
 In the person's language: what moves on each page and why, how to open it, how to change one thing ("say: change the heading animation"), what is not tested.
 
-An existing site: also read `references/improve.md`. Something the engine lacks: `references/libraries.md`. A new site from nothing: `motion.py new EMPTY_FOLDER` gives a complete animated one to rework. Everything available: `motion.py list`, `motion.py count`.
+3D: `references/3d.md` says which scene, and when none. A product to turn, recolour or see in the room: `references/shop.md`. No model yet: `references/get-a-model.md`. An existing site: also read `references/improve.md`. Something the engine lacks: `references/libraries.md`. A new site from nothing: `motion.py new EMPTY_FOLDER` gives a complete animated one to rework. Everything available: `motion.py list`, `motion.py count`.
 
 ## Using the engine
 

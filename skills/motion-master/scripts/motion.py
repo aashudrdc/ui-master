@@ -8,8 +8,10 @@
   motion.py count                   how many animations there are, family by family
   motion.py catalog PROJECT         page to browse and pick from all the thousands of combinations
   motion.py sliders PROJECT         all sliders live, to let the owner choose; also sample pictures
+  motion.py model FILE.glb          size, triangles, textures, animations, part names, and how to shrink it
+  motion.py products PROJECT        a page with three products to turn, zoom and recolour
   motion.py gallery PROJECT         the live gallery of everything, to let the owner choose by touching"""
-import json, os, re, shutil, subprocess, sys
+import json, os, re, shutil, struct, subprocess, sys
 
 B = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..')
 A = os.path.join(B, 'assets')
@@ -64,7 +66,8 @@ D3 = {
     'dots': 'thousands of dots: data-3d-shapes="text:NAME|globe|heart|ring|wave|helix"',
     'ring': 'picture cards on a wheel: <img> children',
     'holo': 'iridescent knot, dark ground',
-    'model': 'your own .glb: data-3d-src',
+    'model': 'your own .glb: data-3d-src. An animation inside it: data-3d-play="Open" data-3d-play-by="scroll|tap|loop"',
+    'product': 'shop viewer: turn, zoom, keyboard, points to tap, colours, see it in the room. references/shop.md',
 }
 GL = {
     'fluid': 'flowing colour behind a hero or footer',
@@ -111,6 +114,10 @@ def add(dst, names=()):
     core = [] if only_sl else ['mix.js', 'motion.js']
     files += core + ['LICENCES.md'] + ['motion.css'] * (not only_sl)
     files += ['slider.js', 'slider.css', 'vendor/swiper-bundle.min.js', 'vendor/swiper-bundle.min.css'] if sl else []
+    if d3 and (not names or 'product' in names):
+        files.append('product.js')
+    if d3 and (not names or {'product', 'model'} & set(names)):
+        files += ['vendor/meshopt.min.js', 'vendor/draco-loader.min.js', 'vendor/draco/draco_wasm_wrapper.js', 'vendor/draco/draco_decoder.wasm']
     files += ['stage.js'] * d3 + ['shader.js'] * gl + ['lottie/icons.js'] * lo
     for f in files:
         os.makedirs(os.path.dirname(os.path.join(m, f)), exist_ok=True)
@@ -133,6 +140,74 @@ def template(name, dst):
     if name == 'sliders':
         shutil.copytree(os.path.join(B, 'templates', 'sliders', 'img'), os.path.join(dst, 'img'), dirs_exist_ok=True)
     print('ready', f)
+
+
+def picture(b):
+    """Width and height of a PNG, JPEG or WebP, from its first bytes."""
+    if b[:8] == b'\x89PNG\r\n\x1a\n':
+        return struct.unpack('>II', b[16:24])
+    if b[:4] == b'RIFF' and b[8:12] == b'WEBP':
+        if b[12:16] == b'VP8X':
+            return 1 + int.from_bytes(b[24:27], 'little'), 1 + int.from_bytes(b[27:30], 'little')
+        if b[12:16] == b'VP8L':
+            n = int.from_bytes(b[21:25], 'little')
+            return (n & 0x3fff) + 1, (n >> 14 & 0x3fff) + 1
+        return struct.unpack('<HH', b[26:30])
+    i = 2
+    while b[:2] == b'\xff\xd8' and i + 9 < len(b):
+        if b[i + 1] in (0xc0, 0xc1, 0xc2):
+            h, w = struct.unpack('>HH', b[i + 5:i + 9])
+            return w, h
+        i += 2 + struct.unpack('>H', b[i + 2:i + 4])[0]
+    return 0, 0
+
+
+def model(path):
+    raw = open(path, 'rb').read()
+    if raw[:4] != b'glTF' or len(raw) < 20:
+        sys.exit('Not a .glb file. Save it as "glTF Binary (.glb)" from the 3D program.')
+    n = struct.unpack('<I', raw[12:16])[0]
+    j = json.loads(raw[20:20 + n])
+    data = raw[28 + n:]
+    acc, used = j.get('accessors', []), j.get('extensionsUsed', [])
+    tri = calls = 0
+    meshes = [[acc[p['indices']]['count'] if 'indices' in p else acc[p['attributes']['POSITION']]['count'] for p in m['primitives'] if p.get('mode', 4) == 4] for m in j.get('meshes', [])]
+    for d in j.get('nodes', []):
+        if 'mesh' in d:
+            tri += sum(meshes[d['mesh']]) // 3
+            calls += len(meshes[d['mesh']])
+    pics = []
+    for im in j.get('images', []):
+        v = j['bufferViews'][im['bufferView']] if 'bufferView' in im else None
+        b = data[v.get('byteOffset', 0):v.get('byteOffset', 0) + v['byteLength']] if v else b''
+        pics.append((im.get('name') or im.get('uri') or 'picture', *picture(b), len(b)))
+    mb = len(raw) / 1048576
+    print(f'{os.path.basename(path)}: {mb:.2f} MB, {tri:,} triangles, {calls} draw calls')
+    print('packing:', ', '.join(x for x in used if 'draco' in x or 'meshopt' in x or 'basisu' in x) or 'none')
+    for p in pics:
+        print(f'texture {p[0]}: {p[1]} x {p[2]}, {p[3] / 1024:.0f} KB')
+    for a in j.get('animations', []):
+        t = max([acc[s['input']].get('max', [0])[0] for s in a['samplers']] or [0])
+        print(f'animation "{a.get("name", "no name")}": {t:.1f} s')
+    print('parts:', ', '.join(d['name'] for d in j.get('nodes', []) if d.get('name')) or 'no names. Name them in the 3D program to recolour or point at them')
+    bad = []
+    if mb > 1.5:
+        bad.append(f'{mb:.1f} MB, aim under 1.5')
+    if tri > 150000:
+        bad.append(f'{tri:,} triangles, aim under 150,000')
+    if calls > 100:
+        bad.append(f'{calls} draw calls, aim under 100: join parts with the same material')
+    if any(max(p[1], p[2]) > 1024 for p in pics):
+        bad.append('a texture over 1024 pixels')
+    if 'KHR_texture_basisu' in used:
+        bad.append('KTX2 textures, which this engine cannot read: use WebP')
+    for b in bad:
+        print('TOO HEAVY FOR A PHONE:' if 'KTX2' not in b else 'CANNOT READ:', b)
+    if bad:
+        out = re.sub(r'\.glb$', '', path) + '-small.glb'
+        print('Shrink it:\n  npx @gltf-transform/cli optimize "%s" "%s" --compress meshopt --texture-compress webp --texture-size 1024%s' % (path, out, ' --simplify-ratio %.2f' % max(.05, 150000 / tri) if tri > 150000 else ''))
+    else:
+        print('Fine for a phone.')
 
 
 def wire(root, pages):
@@ -177,7 +252,9 @@ elif a[:1] == ['add'] and len(a) > 1:
     print('...before </body>:')
     for j in js:
         print(f'<script src="motion/{j}"></script>')
-elif a[:1] in (['new'], ['gallery'], ['catalog'], ['sliders']) and len(a) > 1:
+elif a[:1] == ['model'] and len(a) > 1:
+    model(a[1])
+elif a[:1] in (['new'], ['gallery'], ['products'], ['catalog'], ['sliders']) and len(a) > 1:
     template({'new': 'all2all'}.get(a[0], a[0]), a[1])
 elif a[:1] == ['wire'] and len(a) > 2:
     wire(a[1], a[2:])
