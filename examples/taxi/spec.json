@@ -1,0 +1,188 @@
+{
+ "brief": "taxi booking app",
+ "matched": "taxi",
+ "name": "Chalo Cab",
+ "what": "Taxi and auto in the city",
+ "theme": "16",
+ "themeName": "Comic",
+ "accent": "own",
+ "font": "own",
+ "shape": "own",
+ "corner": "own",
+ "density": "own",
+ "nav": "float",
+ "as": "app",
+ "tabs": [
+  {
+   "i": "home",
+   "t": "Home"
+  },
+  {
+   "i": "schedule",
+   "t": "Trips"
+  },
+  {
+   "i": "payments",
+   "t": "Pay"
+  },
+  {
+   "i": "person",
+   "t": "Me"
+  }
+ ],
+ "kit": {
+  "icons": [
+   {
+    "c": "r",
+    "i": "directions_car",
+    "t": "Mini"
+   },
+   {
+    "c": "y",
+    "i": "moped",
+    "t": "Bike"
+   },
+   {
+    "c": "pi",
+    "i": "directions_bus",
+    "t": "Auto"
+   },
+   {
+    "c": "bl",
+    "i": "family_restroom",
+    "t": "6 seats"
+   },
+   {
+    "c": "gr",
+    "i": "flight",
+    "t": "Airport"
+   },
+   {
+    "c": "o",
+    "i": "schedule",
+    "t": "Later"
+   },
+   {
+    "c": "vi",
+    "i": "luggage",
+    "t": "Outstation"
+   },
+   {
+    "c": "te",
+    "i": "warning",
+    "t": "Safety"
+   }
+  ],
+  "cta": {
+   "text": "Book a ride",
+   "icon": "directions_car"
+  }
+ },
+ "screens": [
+  {
+   "file": "home.html",
+   "title": "Chalo Cab",
+   "sub": "Taxi and auto in the city",
+   "blocks": [
+    {
+     "type": "object",
+     "title": "Auto in 4 minutes",
+     "sub": "Fare fixed before you sit",
+     "big": "₹86",
+     "obj": "car",
+     "q": "Where are you going?"
+    },
+    {
+     "type": "cats",
+     "data": [
+      {
+       "c": "r",
+       "i": "directions_car",
+       "t": "Mini"
+      },
+      {
+       "c": "y",
+       "i": "moped",
+       "t": "Bike"
+      },
+      {
+       "c": "pi",
+       "i": "directions_bus",
+       "t": "Auto"
+      },
+      {
+       "c": "bl",
+       "i": "family_restroom",
+       "t": "6 seats"
+      }
+     ]
+    },
+    {
+     "type": "rows",
+     "data": [
+      {
+       "c": "gr",
+       "i": "badge",
+       "t": "Ramesh is coming",
+       "s": "White Dzire, check the number",
+       "r": "4 min"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "file": "detail.html",
+   "nonav": true,
+   "right": "share",
+   "rightLabel": "Share",
+   "title": "Bike",
+   "sub": "Chalo Cab",
+   "blocks": [
+    {
+     "type": "object",
+     "title": "Bike",
+     "sub": "3 minutes away",
+     "big": "₹48",
+     "obj": "scooter",
+     "tall": 292
+    },
+    {
+     "type": "plans",
+     "h": "What do you need?",
+     "data": [
+      {
+       "t": "Bike",
+       "s": "₹48"
+      },
+      {
+       "t": "Auto",
+       "s": "₹86"
+      },
+      {
+       "t": "Mini",
+       "s": "₹142"
+      }
+     ]
+    },
+    {
+     "type": "rows",
+     "data": [
+      {
+       "c": "gr",
+       "i": "badge",
+       "t": "Ramesh is coming",
+       "s": "White Dzire, check the number",
+       "r": "4 min"
+      }
+     ]
+    },
+    {
+     "type": "cta",
+     "text": "Book a ride",
+     "icon": "directions_car"
+    }
+   ]
+  }
+ ]
+}

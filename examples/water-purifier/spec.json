@@ -1,0 +1,270 @@
+{
+ "brief": "water purifier RO company website",
+ "matched": "ro",
+ "name": "Neer RO",
+ "what": "Water purifiers and service",
+ "theme": "74",
+ "themeName": "Clinic",
+ "accent": "own",
+ "font": "own",
+ "shape": "own",
+ "corner": "own",
+ "density": "own",
+ "nav": "float",
+ "as": "web",
+ "tabs": [
+  {
+   "i": "home",
+   "t": "Home"
+  },
+  {
+   "i": "water_drop",
+   "t": "Purifiers"
+  },
+  {
+   "i": "build",
+   "t": "Service"
+  },
+  {
+   "i": "person",
+   "t": "Me"
+  }
+ ],
+ "kit": {
+  "icons": [
+   {
+    "c": "bl",
+    "i": "water_drop",
+    "t": "Purifiers"
+   },
+   {
+    "c": "gr",
+    "i": "build",
+    "t": "Service"
+   },
+   {
+    "c": "o",
+    "i": "filter_list",
+    "t": "Filters"
+   },
+   {
+    "c": "vi",
+    "i": "verified",
+    "t": "AMC"
+   },
+   {
+    "c": "te",
+    "i": "plumbing",
+    "t": "Fitting"
+   },
+   {
+    "c": "r",
+    "i": "storefront",
+    "t": "Office RO"
+   },
+   {
+    "c": "y",
+    "i": "science",
+    "t": "TDS test"
+   },
+   {
+    "c": "pi",
+    "i": "call",
+    "t": "Call us"
+   }
+  ],
+  "cta": {
+   "text": "Book a visit",
+   "icon": "plumbing"
+  }
+ },
+ "screens": [
+  {
+   "file": "home.html",
+   "title": "Neer RO",
+   "sub": "Water purifiers and service",
+   "blocks": [
+    {
+     "type": "banner",
+     "title": "Clean water, checked at home",
+     "sub": "Free TDS test before you buy",
+     "big": "from ₹7,499",
+     "obj": "shower",
+     "q": "Search a purifier, filter or part",
+     "cta": {
+      "text": "Book a visit",
+      "icon": "plumbing"
+     }
+    },
+    {
+     "type": "items",
+     "h": "Purifiers and parts",
+     "data": [
+      {
+       "obj": "shower",
+       "t": "RO purifier",
+       "s": "8 litre tank",
+       "p": "₹7,499"
+      },
+      {
+       "obj": "bucket",
+       "t": "Under-sink RO",
+       "s": "10 litre tank",
+       "p": "₹11,900"
+      },
+      {
+       "obj": "testtube",
+       "t": "Filter set",
+       "s": "Sediment and carbon",
+       "p": "₹899"
+      },
+      {
+       "obj": "toolbox",
+       "t": "Yearly service",
+       "s": "3 visits",
+       "p": "₹1,999"
+      }
+     ]
+    },
+    {
+     "type": "cats",
+     "data": [
+      {
+       "c": "bl",
+       "i": "water_drop",
+       "t": "Purifiers"
+      },
+      {
+       "c": "gr",
+       "i": "build",
+       "t": "Service"
+      },
+      {
+       "c": "o",
+       "i": "filter_list",
+       "t": "Filters"
+      },
+      {
+       "c": "vi",
+       "i": "verified",
+       "t": "AMC"
+      },
+      {
+       "c": "te",
+       "i": "plumbing",
+       "t": "Fitting"
+      },
+      {
+       "c": "r",
+       "i": "storefront",
+       "t": "Office RO"
+      },
+      {
+       "c": "y",
+       "i": "science",
+       "t": "TDS test"
+      },
+      {
+       "c": "pi",
+       "i": "call",
+       "t": "Call us"
+      }
+     ]
+    },
+    {
+     "type": "steps",
+     "h": "How it works",
+     "data": [
+      "Test the water",
+      "Pick a purifier",
+      "We fit it"
+     ]
+    },
+    {
+     "type": "rows",
+     "data": [
+      {
+       "c": "gr",
+       "i": "build",
+       "t": "Repair visit",
+       "s": "Usually the same day",
+       "r": "₹249"
+      },
+      {
+       "c": "bl",
+       "i": "autorenew",
+       "t": "Filter due",
+       "s": "Change every 6 months",
+       "r": ""
+      },
+      {
+       "c": "o",
+       "i": "science",
+       "t": "Water report",
+       "s": "TDS before and after",
+       "r": "Free"
+      }
+     ]
+    },
+    {
+     "type": "cta",
+     "text": "Book a visit",
+     "icon": "plumbing"
+    }
+   ]
+  },
+  {
+   "file": "detail.html",
+   "nonav": true,
+   "right": "share",
+   "rightLabel": "Share",
+   "title": "RO purifier",
+   "sub": "Neer RO",
+   "blocks": [
+    {
+     "type": "object",
+     "title": "RO purifier",
+     "sub": "8 litre tank",
+     "big": "₹7,499",
+     "obj": "shower",
+     "tall": 292
+    },
+    {
+     "type": "plans",
+     "h": "What do you need?",
+     "data": [
+      {
+       "t": "RO",
+       "s": "₹7,499"
+      },
+      {
+       "t": "Under-sink",
+       "s": "₹11,900"
+      },
+      {
+       "t": "Filter",
+       "s": "₹899"
+      }
+     ]
+    },
+    {
+     "type": "rows",
+     "data": [
+      {
+       "c": "gr",
+       "i": "build",
+       "t": "Repair visit",
+       "s": "Usually the same day",
+       "r": "₹249"
+      }
+     ]
+    },
+    {
+     "type": "cta",
+     "text": "Book a visit",
+     "icon": "plumbing"
+    }
+   ]
+  }
+ ]
+}

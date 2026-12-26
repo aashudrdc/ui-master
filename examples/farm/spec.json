@@ -1,0 +1,219 @@
+{
+ "brief": "mandi bhav app for farmers",
+ "matched": "kisan",
+ "name": "My Farm",
+ "what": "Crops, market rates and weather",
+ "theme": "79",
+ "themeName": "Khet",
+ "accent": "own",
+ "font": "own",
+ "shape": "own",
+ "corner": "own",
+ "density": "own",
+ "nav": "float",
+ "as": "app",
+ "tabs": [
+  {
+   "i": "home",
+   "t": "Home"
+  },
+  {
+   "i": "storefront",
+   "t": "Market"
+  },
+  {
+   "i": "partly_cloudy_day",
+   "t": "Weather"
+  },
+  {
+   "i": "person",
+   "t": "Me"
+  }
+ ],
+ "kit": {
+  "icons": [
+   {
+    "c": "y",
+    "i": "grass",
+    "t": "Crops"
+   },
+   {
+    "c": "gr",
+    "i": "eco",
+    "t": "Seeds"
+   },
+   {
+    "c": "bl",
+    "i": "water_drop",
+    "t": "Water"
+   },
+   {
+    "c": "o",
+    "i": "agriculture",
+    "t": "Tractor"
+   },
+   {
+    "c": "r",
+    "i": "pest_control",
+    "t": "Pests"
+   },
+   {
+    "c": "te",
+    "i": "partly_cloudy_day",
+    "t": "Weather"
+   },
+   {
+    "c": "vi",
+    "i": "account_balance",
+    "t": "Schemes"
+   },
+   {
+    "c": "nv",
+    "i": "call",
+    "t": "Advice"
+   }
+  ],
+  "cta": {
+   "text": "Sell a crop",
+   "icon": "storefront"
+  }
+ },
+ "screens": [
+  {
+   "file": "home.html",
+   "title": "My Farm",
+   "sub": "Crops, market rates and weather",
+   "blocks": [
+    {
+     "type": "stat",
+     "title": "Wheat price",
+     "sub": "Karnal market, today",
+     "big": "₹2,425",
+     "obj": "wheat",
+     "q": "Search a crop or market"
+    },
+    {
+     "type": "cats",
+     "data": [
+      {
+       "c": "y",
+       "i": "grass",
+       "t": "Crops"
+      },
+      {
+       "c": "gr",
+       "i": "eco",
+       "t": "Seeds"
+      },
+      {
+       "c": "bl",
+       "i": "water_drop",
+       "t": "Water"
+      },
+      {
+       "c": "o",
+       "i": "agriculture",
+       "t": "Tractor"
+      },
+      {
+       "c": "r",
+       "i": "pest_control",
+       "t": "Pests"
+      },
+      {
+       "c": "te",
+       "i": "partly_cloudy_day",
+       "t": "Weather"
+      },
+      {
+       "c": "vi",
+       "i": "account_balance",
+       "t": "Schemes"
+      },
+      {
+       "c": "nv",
+       "i": "call",
+       "t": "Advice"
+      }
+     ]
+    },
+    {
+     "type": "stats",
+     "data": [
+      {
+       "v": "₹2,425",
+       "t": "Wheat",
+       "i": "trending_up",
+       "c": "bl"
+      },
+      {
+       "v": "3 acres",
+       "t": "Farm",
+       "i": "landscape",
+       "c": "o"
+      },
+      {
+       "v": "2 days",
+       "t": "Rain",
+       "i": "water_drop",
+       "c": "gr"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "file": "detail.html",
+   "nonav": true,
+   "right": "share",
+   "rightLabel": "Share",
+   "title": "Wheat",
+   "sub": "My Farm",
+   "blocks": [
+    {
+     "type": "object",
+     "title": "Wheat",
+     "sub": "1 quintal",
+     "big": "₹2,425",
+     "obj": "wheat",
+     "tall": 292
+    },
+    {
+     "type": "plans",
+     "h": "What do you need?",
+     "data": [
+      {
+       "t": "Wheat",
+       "s": "₹2,425"
+      },
+      {
+       "t": "Rice",
+       "s": "₹2,300"
+      },
+      {
+       "t": "Potatoes",
+       "s": "₹1,180"
+      }
+     ]
+    },
+    {
+     "type": "rows",
+     "data": [
+      {
+       "c": "bl",
+       "i": "partly_cloudy_day",
+       "t": "Rain in two days",
+       "s": "Do not water today",
+       "r": ""
+      }
+     ]
+    },
+    {
+     "type": "cta",
+     "text": "Sell a crop",
+     "icon": "storefront"
+    }
+   ]
+  }
+ ]
+}

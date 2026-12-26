@@ -1,0 +1,249 @@
+{
+ "brief": "salon app",
+ "matched": "salon",
+ "name": "Roop Salon",
+ "what": "Hair, facial and mehndi",
+ "theme": "67",
+ "themeName": "Gulabi Porcelain",
+ "accent": "own",
+ "font": "own",
+ "shape": "own",
+ "corner": "own",
+ "density": "own",
+ "nav": "float",
+ "as": "app",
+ "tabs": [
+  {
+   "i": "home",
+   "t": "Home"
+  },
+  {
+   "i": "calendar_month",
+   "t": "Bookings"
+  },
+  {
+   "i": "sell",
+   "t": "Offers"
+  },
+  {
+   "i": "person",
+   "t": "Me"
+  }
+ ],
+ "kit": {
+  "icons": [
+   {
+    "c": "pi",
+    "i": "content_cut",
+    "t": "Haircut"
+   },
+   {
+    "c": "gr",
+    "i": "spa",
+    "t": "Facial"
+   },
+   {
+    "c": "o",
+    "i": "face_3",
+    "t": "Makeup"
+   },
+   {
+    "c": "r",
+    "i": "back_hand",
+    "t": "Mehndi"
+   },
+   {
+    "c": "vi",
+    "i": "brush",
+    "t": "Nails"
+   },
+   {
+    "c": "te",
+    "i": "self_improvement",
+    "t": "Massage"
+   },
+   {
+    "c": "bl",
+    "i": "dry",
+    "t": "Hair spa"
+   },
+   {
+    "c": "y",
+    "i": "sell",
+    "t": "Offers"
+   }
+  ],
+  "cta": {
+   "text": "Book a time",
+   "icon": "calendar_month"
+  }
+ },
+ "screens": [
+  {
+   "file": "home.html",
+   "title": "Roop Salon",
+   "sub": "Hair, facial and mehndi",
+   "blocks": [
+    {
+     "type": "split",
+     "title": "Bridal package",
+     "sub": "Makeup, hair and mehndi",
+     "big": "₹8,999",
+     "obj": "bride",
+     "q": "Search facial, makeup"
+    },
+    {
+     "type": "cats",
+     "data": [
+      {
+       "c": "pi",
+       "i": "content_cut",
+       "t": "Haircut"
+      },
+      {
+       "c": "gr",
+       "i": "spa",
+       "t": "Facial"
+      },
+      {
+       "c": "o",
+       "i": "face_3",
+       "t": "Makeup"
+      },
+      {
+       "c": "r",
+       "i": "back_hand",
+       "t": "Mehndi"
+      }
+     ]
+    },
+    {
+     "type": "days",
+     "h": "Which day?",
+     "data": [
+      {
+       "s": "Tue",
+       "t": "22"
+      },
+      {
+       "s": "Wed",
+       "t": "23"
+      },
+      {
+       "s": "Thu",
+       "t": "24"
+      },
+      {
+       "s": "Fri",
+       "t": "25"
+      }
+     ]
+    },
+    {
+     "type": "rows",
+     "data": [
+      {
+       "c": "r",
+       "i": "location_on",
+       "t": "Roop Salon, 800 m",
+       "s": "Open until 9",
+       "r": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "file": "detail.html",
+   "nonav": true,
+   "right": "share",
+   "rightLabel": "Share",
+   "title": "Pick a time",
+   "sub": "Party makeup",
+   "blocks": [
+    {
+     "type": "rows",
+     "data": [
+      {
+       "obj": "lipstick",
+       "t": "Party makeup",
+       "s": "1 hour",
+       "r": "₹1,499"
+      }
+     ]
+    },
+    {
+     "type": "days",
+     "h": "Which day?",
+     "data": [
+      {
+       "s": "Tue",
+       "t": "22"
+      },
+      {
+       "s": "Wed",
+       "t": "23"
+      },
+      {
+       "s": "Thu",
+       "t": "24"
+      },
+      {
+       "s": "Fri",
+       "t": "25"
+      }
+     ]
+    },
+    {
+     "type": "slots",
+     "h": "What time?",
+     "on": 2,
+     "data": [
+      {
+       "t": "10:30"
+      },
+      {
+       "t": "12:00"
+      },
+      {
+       "t": "2:30"
+      },
+      {
+       "t": "4:00"
+      },
+      {
+       "t": "5:15"
+      },
+      {
+       "t": "7:00"
+      }
+     ]
+    },
+    {
+     "type": "rows",
+     "data": [
+      {
+       "c": "r",
+       "i": "location_on",
+       "t": "Roop Salon, 800 m",
+       "s": "Open until 9",
+       "r": ""
+      },
+      {
+       "c": "pi",
+       "i": "content_cut",
+       "t": "Haircut",
+       "s": "Wed, 4:45 pm",
+       "r": "₹450"
+      }
+     ]
+    },
+    {
+     "type": "cta",
+     "text": "Book a time",
+     "icon": "calendar_month"
+    }
+   ]
+  }
+ ]
+}

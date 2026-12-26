@@ -1,0 +1,208 @@
+{
+ "brief": "society apartment app",
+ "mode": "dark",
+ "toggle": false,
+ "matched": "society",
+ "name": "Hamari Society",
+ "what": "Gate, dues and notices",
+ "theme": "71",
+ "themeName": "Office Saaf",
+ "accent": "own",
+ "font": "own",
+ "shape": "own",
+ "corner": "own",
+ "density": "own",
+ "nav": "float",
+ "as": "app",
+ "tabs": [
+  {
+   "i": "home",
+   "t": "Home"
+  },
+  {
+   "i": "badge",
+   "t": "Gate"
+  },
+  {
+   "i": "payments",
+   "t": "Dues"
+  },
+  {
+   "i": "person",
+   "t": "Me"
+  }
+ ],
+ "kit": {
+  "icons": [
+   {
+    "c": "bl",
+    "i": "badge",
+    "t": "Visitors"
+   },
+   {
+    "c": "gr",
+    "i": "payments",
+    "t": "Dues"
+   },
+   {
+    "c": "o",
+    "i": "campaign",
+    "t": "Notices"
+   },
+   {
+    "c": "vi",
+    "i": "plumbing",
+    "t": "Repairs"
+   },
+   {
+    "c": "te",
+    "i": "local_parking",
+    "t": "Parking"
+   },
+   {
+    "c": "r",
+    "i": "groups",
+    "t": "Meetings"
+   },
+   {
+    "c": "y",
+    "i": "fitness_center",
+    "t": "Club"
+   },
+   {
+    "c": "pi",
+    "i": "call",
+    "t": "Guard"
+   }
+  ],
+  "cta": {
+   "text": "Pay maintenance",
+   "icon": "payments"
+  }
+ },
+ "screens": [
+  {
+   "file": "home.html",
+   "title": "Hamari Society",
+   "sub": "Gate, dues and notices",
+   "blocks": [
+    {
+     "type": "dial",
+     "title": "Maintenance for December",
+     "sub": "Due on 31 December",
+     "big": "₹2,850",
+     "obj": "houses",
+     "q": "Search a flat or notice"
+    },
+    {
+     "type": "cats",
+     "data": [
+      {
+       "c": "bl",
+       "i": "badge",
+       "t": "Visitors"
+      },
+      {
+       "c": "gr",
+       "i": "payments",
+       "t": "Dues"
+      },
+      {
+       "c": "o",
+       "i": "campaign",
+       "t": "Notices"
+      },
+      {
+       "c": "vi",
+       "i": "plumbing",
+       "t": "Repairs"
+      },
+      {
+       "c": "te",
+       "i": "local_parking",
+       "t": "Parking"
+      },
+      {
+       "c": "r",
+       "i": "groups",
+       "t": "Meetings"
+      },
+      {
+       "c": "y",
+       "i": "fitness_center",
+       "t": "Club"
+      },
+      {
+       "c": "pi",
+       "i": "call",
+       "t": "Guard"
+      }
+     ]
+    },
+    {
+     "type": "rows",
+     "data": [
+      {
+       "c": "gr",
+       "i": "badge",
+       "t": "Visitor at the gate",
+       "s": "Courier for B-302",
+       "r": "Allow"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "file": "detail.html",
+   "nonav": true,
+   "right": "share",
+   "rightLabel": "Share",
+   "title": "Maintenance for December",
+   "sub": "Due on 31 December",
+   "blocks": [
+    {
+     "type": "dial",
+     "title": "Due now",
+     "sub": "Due on 31 December",
+     "big": "₹2,850",
+     "obj": "houses",
+     "q": "Search a flat or notice"
+    },
+    {
+     "type": "steps",
+     "h": "How it works",
+     "data": [
+      "Add your flat",
+      "Allow visitors",
+      "Pay in the app"
+     ]
+    },
+    {
+     "type": "rows",
+     "data": [
+      {
+       "c": "gr",
+       "i": "badge",
+       "t": "Visitor at the gate",
+       "s": "Courier for B-302",
+       "r": "Allow"
+      },
+      {
+       "c": "bl",
+       "i": "campaign",
+       "t": "Notice",
+       "s": "Lift service on Saturday",
+       "r": "New"
+      }
+     ]
+    },
+    {
+     "type": "cta",
+     "text": "Pay maintenance",
+     "icon": "payments"
+    }
+   ]
+  }
+ ]
+}

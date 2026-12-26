@@ -1,0 +1,218 @@
+{
+ "brief": "kirana app",
+ "matched": "kirana",
+ "name": "Fresh Grocery",
+ "what": "Vegetables, milk and groceries at home",
+ "theme": "64",
+ "themeName": "Jelly",
+ "accent": "own",
+ "font": "own",
+ "shape": "own",
+ "corner": "own",
+ "density": "own",
+ "nav": "float",
+ "as": "app",
+ "tabs": [
+  {
+   "i": "home",
+   "t": "Home"
+  },
+  {
+   "i": "grid_view",
+   "t": "Products"
+  },
+  {
+   "i": "shopping_cart",
+   "t": "Basket"
+  },
+  {
+   "i": "person",
+   "t": "Me"
+  }
+ ],
+ "kit": {
+  "icons": [
+   {
+    "c": "gr",
+    "i": "@broccoli",
+    "t": "Veggies"
+   },
+   {
+    "c": "r",
+    "i": "@apple",
+    "t": "Fruit"
+   },
+   {
+    "c": "bl",
+    "i": "@milk",
+    "t": "Milk"
+   },
+   {
+    "c": "o",
+    "i": "@bread",
+    "t": "Bread"
+   },
+   {
+    "c": "y",
+    "i": "@egg",
+    "t": "Eggs"
+   },
+   {
+    "c": "pi",
+    "i": "@juice",
+    "t": "Juice"
+   },
+   {
+    "c": "vi",
+    "i": "@cookie",
+    "t": "Snacks"
+   },
+   {
+    "c": "te",
+    "i": "@soap",
+    "t": "Soap"
+   }
+  ],
+  "cta": {
+   "text": "Order now",
+   "icon": "shopping_cart"
+  }
+ },
+ "screens": [
+  {
+   "file": "home.html",
+   "title": "Fresh Grocery",
+   "sub": "Vegetables, milk and groceries at home",
+   "blocks": [
+    {
+     "type": "ask",
+     "title": "Fresh vegetables at home",
+     "sub": "Delivery from 7 am",
+     "big": "from ₹28",
+     "obj": "basket",
+     "q": "Search potatoes, milk, flour"
+    },
+    {
+     "type": "cats",
+     "data": [
+      {
+       "c": "gr",
+       "i": "@broccoli",
+       "t": "Veggies"
+      },
+      {
+       "c": "r",
+       "i": "@apple",
+       "t": "Fruit"
+      },
+      {
+       "c": "bl",
+       "i": "@milk",
+       "t": "Milk"
+      },
+      {
+       "c": "o",
+       "i": "@bread",
+       "t": "Bread"
+      }
+     ]
+    },
+    {
+     "type": "gallery",
+     "h": "On offer today",
+     "data": [
+      {
+       "obj": "tomato",
+       "t": "Tomatoes",
+       "s": "1 kilo",
+       "p": "₹28"
+      },
+      {
+       "obj": "carrot",
+       "t": "Carrots",
+       "s": "500 gram",
+       "p": "₹22"
+      },
+      {
+       "obj": "milk",
+       "t": "Milk",
+       "s": "1 litre",
+       "p": "₹66"
+      },
+      {
+       "obj": "banana",
+       "t": "Bananas",
+       "s": "1 dozen",
+       "p": "₹60"
+      }
+     ]
+    },
+    {
+     "type": "rows",
+     "data": [
+      {
+       "c": "o",
+       "i": "moped",
+       "t": "At your door in 10 min",
+       "s": "Flat 302, Sector 21",
+       "r": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "file": "detail.html",
+   "nonav": true,
+   "right": "share",
+   "rightLabel": "Share",
+   "title": "Tomatoes",
+   "sub": "Fresh Grocery",
+   "blocks": [
+    {
+     "type": "object",
+     "title": "Tomatoes",
+     "sub": "1 kilo",
+     "big": "₹28",
+     "obj": "tomato",
+     "tall": 292
+    },
+    {
+     "type": "plans",
+     "h": "What do you need?",
+     "data": [
+      {
+       "t": "Tomatoes",
+       "s": "₹28"
+      },
+      {
+       "t": "Carrots",
+       "s": "₹22"
+      },
+      {
+       "t": "Milk",
+       "s": "₹66"
+      }
+     ]
+    },
+    {
+     "type": "rows",
+     "data": [
+      {
+       "c": "o",
+       "i": "moped",
+       "t": "At your door in 10 min",
+       "s": "Flat 302, Sector 21",
+       "r": ""
+      }
+     ]
+    },
+    {
+     "type": "cta",
+     "text": "Order now",
+     "icon": "shopping_cart"
+    }
+   ]
+  }
+ ]
+}

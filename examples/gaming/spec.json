@@ -1,0 +1,309 @@
+{
+ "brief": "gaming cafe website",
+ "matched": "gaming",
+ "name": "Dera Gaming",
+ "what": "PC and console by the hour",
+ "theme": "63",
+ "themeName": "Raat Roshni",
+ "accent": "own",
+ "font": "own",
+ "shape": "own",
+ "corner": "own",
+ "density": "own",
+ "nav": "float",
+ "as": "web",
+ "tabs": [
+  {
+   "i": "home",
+   "t": "Home"
+  },
+  {
+   "i": "event_seat",
+   "t": "Seats"
+  },
+  {
+   "i": "star",
+   "t": "Contests"
+  },
+  {
+   "i": "person",
+   "t": "Me"
+  }
+ ],
+ "kit": {
+  "icons": [
+   {
+    "c": "gr",
+    "i": "computer",
+    "t": "PC"
+   },
+   {
+    "c": "o",
+    "i": "tv",
+    "t": "Console"
+   },
+   {
+    "c": "vi",
+    "i": "groups",
+    "t": "Team"
+   },
+   {
+    "c": "te",
+    "i": "star",
+    "t": "Contests"
+   },
+   {
+    "c": "r",
+    "i": "schedule",
+    "t": "Night pass"
+   },
+   {
+    "c": "y",
+    "i": "restaurant",
+    "t": "Snacks"
+   },
+   {
+    "c": "pi",
+    "i": "sell",
+    "t": "Offers"
+   },
+   {
+    "c": "bl",
+    "i": "call",
+    "t": "Call us"
+   }
+  ],
+  "cta": {
+   "text": "Book seats",
+   "icon": "event_seat"
+  }
+ },
+ "screens": [
+  {
+   "file": "home.html",
+   "title": "Dera Gaming",
+   "sub": "PC and console by the hour",
+   "blocks": [
+    {
+     "type": "banner",
+     "title": "Five friends, one row",
+     "sub": "Fast PCs, cold drinks, no lag",
+     "big": "₹80",
+     "obj": "target",
+     "q": "Search a game or seat",
+     "cta": {
+      "text": "Book seats",
+      "icon": "event_seat"
+     }
+    },
+    {
+     "type": "cats",
+     "data": [
+      {
+       "c": "gr",
+       "i": "computer",
+       "t": "PC"
+      },
+      {
+       "c": "o",
+       "i": "tv",
+       "t": "Console"
+      },
+      {
+       "c": "vi",
+       "i": "groups",
+       "t": "Team"
+      },
+      {
+       "c": "te",
+       "i": "star",
+       "t": "Contests"
+      },
+      {
+       "c": "r",
+       "i": "schedule",
+       "t": "Night pass"
+      },
+      {
+       "c": "y",
+       "i": "restaurant",
+       "t": "Snacks"
+      },
+      {
+       "c": "pi",
+       "i": "sell",
+       "t": "Offers"
+      },
+      {
+       "c": "bl",
+       "i": "call",
+       "t": "Call us"
+      }
+     ]
+    },
+    {
+     "type": "items",
+     "h": "Play",
+     "data": [
+      {
+       "obj": "laptop",
+       "t": "PC seat",
+       "s": "One hour",
+       "p": "₹80"
+      },
+      {
+       "obj": "tv",
+       "t": "Console",
+       "s": "Two pads, one hour",
+       "p": "₹150"
+      },
+      {
+       "obj": "moon",
+       "t": "Night pass",
+       "s": "10 pm to 6 am",
+       "p": "₹499"
+      },
+      {
+       "obj": "trophy",
+       "t": "Saturday contest",
+       "s": "Team of five",
+       "p": "₹500"
+      }
+     ]
+    },
+    {
+     "type": "steps",
+     "h": "How it works",
+     "data": [
+      "Pick seats",
+      "Pay online",
+      "Sit and play"
+     ]
+    },
+    {
+     "type": "rows",
+     "data": [
+      {
+       "c": "gr",
+       "i": "event_seat",
+       "t": "Seats free now",
+       "s": "Row B, all together",
+       "r": "5"
+      },
+      {
+       "c": "bl",
+       "i": "star",
+       "t": "Saturday contest",
+       "s": "9 of 16 teams joined",
+       "r": "Join"
+      },
+      {
+       "c": "o",
+       "i": "badge",
+       "t": "Under 18?",
+       "s": "Until 8 pm, with a parent's yes",
+       "r": ""
+      }
+     ]
+    },
+    {
+     "type": "cta",
+     "text": "Book seats",
+     "icon": "event_seat"
+    }
+   ]
+  },
+  {
+   "file": "detail.html",
+   "nonav": true,
+   "right": "share",
+   "rightLabel": "Share",
+   "title": "Pick a time",
+   "sub": "PC seat",
+   "blocks": [
+    {
+     "type": "rows",
+     "data": [
+      {
+       "obj": "laptop",
+       "t": "PC seat",
+       "s": "One hour",
+       "r": "₹80"
+      }
+     ]
+    },
+    {
+     "type": "days",
+     "h": "Which day?",
+     "data": [
+      {
+       "s": "Tue",
+       "t": "22"
+      },
+      {
+       "s": "Wed",
+       "t": "23"
+      },
+      {
+       "s": "Thu",
+       "t": "24"
+      },
+      {
+       "s": "Fri",
+       "t": "25"
+      }
+     ]
+    },
+    {
+     "type": "slots",
+     "h": "What time?",
+     "on": 2,
+     "data": [
+      {
+       "t": "10:30"
+      },
+      {
+       "t": "12:00"
+      },
+      {
+       "t": "2:30"
+      },
+      {
+       "t": "4:00"
+      },
+      {
+       "t": "5:15"
+      },
+      {
+       "t": "7:00"
+      }
+     ]
+    },
+    {
+     "type": "rows",
+     "data": [
+      {
+       "c": "gr",
+       "i": "event_seat",
+       "t": "Seats free now",
+       "s": "Row B, all together",
+       "r": "5"
+      },
+      {
+       "c": "bl",
+       "i": "star",
+       "t": "Saturday contest",
+       "s": "9 of 16 teams joined",
+       "r": "Join"
+      }
+     ]
+    },
+    {
+     "type": "cta",
+     "text": "Book seats",
+     "icon": "event_seat"
+    }
+   ]
+  }
+ ]
+}

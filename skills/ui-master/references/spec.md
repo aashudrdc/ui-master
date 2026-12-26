@@ -8,6 +8,7 @@
 | `lang` | `en` (the default), `hi`, `hi-Latn` and so on. Hindi script has its own font built in |
 | `theme` | Number or id |
 | `accent` | `own`, a name from `ui.py accents`, or a hex colour |
+| `mode` | nothing (the theme's own), `light`, `dark`, or `auto`, which follows the device. `toggle: true` adds a switch to `auto` |
 | `font` | `own` or a family from `assets/fonts/fonts.json` |
 | `shape` `corner` `density` `nav` | icon shape `own squircle round soft leaf drop`; `own sharp soft round`; `own tight airy`; `float dock flat mini` |
 | `as` | `app`, `web`, `dash` |
@@ -38,6 +39,8 @@ Then:
 - `cta`: `text icon`
 
 **Something is not in the object list** (paneer, a tractor part, the shop's own products): put `paneer.png` or `.webp` or `.svg`, see-through background, in `DIR/art/` and write `"obj": "paneer"` or `"i": "@paneer"`. Real product photos first; otherwise draw a soft 3D-looking one in the same light.
+
+Parts: `fields` (`data` of `{t, s, kind, hint, error, auto, mode}`, kind `text area select date password`), `checks`, `radios`, `stepper`, `upload`, `otp`, `date`, `combo`, `menu`, `tabs`, `accordion`, `pager`, `crumbs`, `grid` (sortable table: `head`, `num`, `data` rows), `person`, `badges`, `toast`, `dialog` (`open t s yes no`, `sheet: true` for a bottom sheet, `blocks` inside), `track`, `skeleton`, `state` (`kind` of `empty error success offline`), `offline`, `mode`, `two`. Charts: `charts.md`.
 
 Any block takes `width`: `half`, `wide` or `third` on desktop.
 

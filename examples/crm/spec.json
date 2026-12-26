@@ -1,0 +1,308 @@
+{
+ "brief": "sales crm",
+ "mode": "dark",
+ "toggle": false,
+ "matched": "crm",
+ "name": "Leadline",
+ "what": "Every lead and follow-up",
+ "theme": "71",
+ "themeName": "Office Saaf",
+ "accent": "own",
+ "font": "own",
+ "shape": "own",
+ "corner": "own",
+ "density": "own",
+ "nav": "float",
+ "as": "dash",
+ "tabs": [
+  {
+   "i": "home",
+   "t": "Home"
+  },
+  {
+   "i": "groups",
+   "t": "Leads"
+  },
+  {
+   "i": "call",
+   "t": "Calls"
+  },
+  {
+   "i": "bar_chart",
+   "t": "Reports"
+  }
+ ],
+ "kit": {
+  "icons": [
+   {
+    "c": "bl",
+    "i": "person_add",
+    "t": "New"
+   },
+   {
+    "c": "gr",
+    "i": "call",
+    "t": "Calls"
+   },
+   {
+    "c": "o",
+    "i": "schedule",
+    "t": "Follow-up"
+   },
+   {
+    "c": "vi",
+    "i": "handshake",
+    "t": "Won"
+   },
+   {
+    "c": "te",
+    "i": "close",
+    "t": "Lost"
+   },
+   {
+    "c": "r",
+    "i": "groups",
+    "t": "Team"
+   },
+   {
+    "c": "y",
+    "i": "bar_chart",
+    "t": "Reports"
+   },
+   {
+    "c": "pi",
+    "i": "settings",
+    "t": "Settings"
+   }
+  ],
+  "cta": {
+   "text": "Add a lead",
+   "icon": "person_add"
+  }
+ },
+ "screens": [
+  {
+   "file": "home.html",
+   "title": "Leadline",
+   "sub": "Every lead and follow-up",
+   "blocks": [
+    {
+     "type": "stats",
+     "data": [
+      {
+       "v": "14",
+       "t": "Calls today",
+       "i": "call",
+       "c": "bl"
+      },
+      {
+       "v": "31",
+       "t": "Open leads",
+       "i": "groups",
+       "c": "gr"
+      },
+      {
+       "v": "₹3.8L",
+       "t": "Open value",
+       "i": "trending_up",
+       "c": "o"
+      },
+      {
+       "v": "₹64,000",
+       "t": "Sunrise School",
+       "i": "call",
+       "c": "vi"
+      }
+     ]
+    },
+    {
+     "type": "bars",
+     "h": "This week",
+     "big": "14",
+     "data": [
+      {
+       "t": "Mo",
+       "v": 42
+      },
+      {
+       "t": "Tu",
+       "v": 58
+      },
+      {
+       "t": "We",
+       "v": 35
+      },
+      {
+       "t": "Th",
+       "v": 71
+      },
+      {
+       "t": "Fr",
+       "v": 64
+      },
+      {
+       "t": "Sa",
+       "v": 88
+      },
+      {
+       "t": "Su",
+       "v": 52
+      }
+     ]
+    },
+    {
+     "type": "rows",
+     "data": [
+      {
+       "c": "gr",
+       "i": "call",
+       "t": "Call Mr Khanna",
+       "s": "Said after 4 pm",
+       "r": "4:00"
+      },
+      {
+       "c": "bl",
+       "i": "schedule",
+       "t": "Price sent, no reply",
+       "s": "Asha Stores, 3 days",
+       "r": "Remind"
+      },
+      {
+       "c": "o",
+       "i": "handshake",
+       "t": "Won",
+       "s": "Nirmal Traders",
+       "r": "₹42,000"
+      }
+     ]
+    },
+    {
+     "type": "meters",
+     "h": "Goals this month",
+     "data": [
+      {
+       "t": "New",
+       "c": "bl",
+       "v": 82
+      },
+      {
+       "t": "Calls",
+       "c": "gr",
+       "v": 64
+      },
+      {
+       "t": "Follow-up",
+       "c": "o",
+       "v": 37
+      }
+     ]
+    },
+    {
+     "type": "steps",
+     "h": "How it works",
+     "data": [
+      "Add the lead",
+      "Call on time",
+      "Mark won or lost"
+     ]
+    },
+    {
+     "type": "cats",
+     "data": [
+      {
+       "c": "bl",
+       "i": "person_add",
+       "t": "New"
+      },
+      {
+       "c": "gr",
+       "i": "call",
+       "t": "Calls"
+      },
+      {
+       "c": "o",
+       "i": "schedule",
+       "t": "Follow-up"
+      },
+      {
+       "c": "vi",
+       "i": "handshake",
+       "t": "Won"
+      },
+      {
+       "c": "te",
+       "i": "close",
+       "t": "Lost"
+      },
+      {
+       "c": "r",
+       "i": "groups",
+       "t": "Team"
+      },
+      {
+       "c": "y",
+       "i": "bar_chart",
+       "t": "Reports"
+      },
+      {
+       "c": "pi",
+       "i": "settings",
+       "t": "Settings"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "file": "detail.html",
+   "nonav": true,
+   "right": "share",
+   "rightLabel": "Share",
+   "title": "Calls to make today",
+   "sub": "3 are waiting since yesterday",
+   "blocks": [
+    {
+     "type": "dial",
+     "title": "Calls today",
+     "sub": "3 are waiting since yesterday",
+     "big": "14",
+     "obj": "phone",
+     "q": "Search a lead or phone number"
+    },
+    {
+     "type": "steps",
+     "h": "How it works",
+     "data": [
+      "Add the lead",
+      "Call on time",
+      "Mark won or lost"
+     ]
+    },
+    {
+     "type": "rows",
+     "data": [
+      {
+       "c": "gr",
+       "i": "call",
+       "t": "Call Mr Khanna",
+       "s": "Said after 4 pm",
+       "r": "4:00"
+      },
+      {
+       "c": "bl",
+       "i": "schedule",
+       "t": "Price sent, no reply",
+       "s": "Asha Stores, 3 days",
+       "r": "Remind"
+      }
+     ]
+    },
+    {
+     "type": "cta",
+     "text": "Add a lead",
+     "icon": "person_add"
+    }
+   ]
+  }
+ ]
+}

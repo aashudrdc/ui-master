@@ -1,0 +1,291 @@
+{
+ "brief": "coaching institute website",
+ "matched": "coaching",
+ "name": "Lakshya Classes",
+ "what": "JEE, NEET and boards",
+ "theme": "15",
+ "themeName": "Slate and Chalk",
+ "accent": "own",
+ "font": "own",
+ "shape": "own",
+ "corner": "own",
+ "density": "own",
+ "nav": "float",
+ "as": "web",
+ "tabs": [
+  {
+   "i": "home",
+   "t": "Home"
+  },
+  {
+   "i": "menu_book",
+   "t": "Courses"
+  },
+  {
+   "i": "assignment",
+   "t": "Tests"
+  },
+  {
+   "i": "call",
+   "t": "Call"
+  }
+ ],
+ "kit": {
+  "icons": [
+   {
+    "c": "pi",
+    "i": "science",
+    "t": "NEET"
+   },
+   {
+    "c": "bl",
+    "i": "calculate",
+    "t": "JEE"
+   },
+   {
+    "c": "gr",
+    "i": "school",
+    "t": "Class 10"
+   },
+   {
+    "c": "o",
+    "i": "menu_book",
+    "t": "Class 12"
+   },
+   {
+    "c": "vi",
+    "i": "assignment",
+    "t": "Tests"
+   },
+   {
+    "c": "te",
+    "i": "groups",
+    "t": "Doubts"
+   },
+   {
+    "c": "r",
+    "i": "home",
+    "t": "Hostel"
+   },
+   {
+    "c": "y",
+    "i": "call",
+    "t": "Call us"
+   }
+  ],
+  "cta": {
+   "text": "Book a demo class",
+   "icon": "calendar_month"
+  }
+ },
+ "screens": [
+  {
+   "file": "home.html",
+   "title": "Lakshya Classes",
+   "sub": "JEE, NEET and boards",
+   "blocks": [
+    {
+     "type": "banner",
+     "title": "New batch from 5 January",
+     "sub": "40 students, doubts every evening",
+     "big": "₹4,500",
+     "obj": "graduate",
+     "q": "Search a course or teacher",
+     "cta": {
+      "text": "Book a demo class",
+      "icon": "calendar_month"
+     }
+    },
+    {
+     "type": "cats",
+     "data": [
+      {
+       "c": "pi",
+       "i": "science",
+       "t": "NEET"
+      },
+      {
+       "c": "bl",
+       "i": "calculate",
+       "t": "JEE"
+      },
+      {
+       "c": "gr",
+       "i": "school",
+       "t": "Class 10"
+      },
+      {
+       "c": "o",
+       "i": "menu_book",
+       "t": "Class 12"
+      },
+      {
+       "c": "vi",
+       "i": "assignment",
+       "t": "Tests"
+      },
+      {
+       "c": "te",
+       "i": "groups",
+       "t": "Doubts"
+      },
+      {
+       "c": "r",
+       "i": "home",
+       "t": "Hostel"
+      },
+      {
+       "c": "y",
+       "i": "call",
+       "t": "Call us"
+      }
+     ]
+    },
+    {
+     "type": "items",
+     "h": "Courses",
+     "data": [
+      {
+       "obj": "testtube",
+       "t": "NEET",
+       "s": "11th and 12th",
+       "p": "₹6,500"
+      },
+      {
+       "obj": "abacus",
+       "t": "JEE",
+       "s": "11th and 12th",
+       "p": "₹6,500"
+      },
+      {
+       "obj": "books",
+       "t": "Class 10",
+       "s": "Maths and science",
+       "p": "₹3,000"
+      },
+      {
+       "obj": "laptop",
+       "t": "Test series",
+       "s": "24 papers",
+       "p": "₹2,400"
+      }
+     ]
+    },
+    {
+     "type": "rows",
+     "data": [
+      {
+       "c": "gr",
+       "i": "calendar_month",
+       "t": "Demo class",
+       "s": "Saturday, 10 am",
+       "r": "Free"
+      },
+      {
+       "c": "bl",
+       "i": "assignment",
+       "t": "Sunday test",
+       "s": "Physics, chapter 4 to 6",
+       "r": "9 am"
+      },
+      {
+       "c": "o",
+       "i": "groups",
+       "t": "Doubt hour",
+       "s": "Every day, 6 to 7 pm",
+       "r": "Open"
+      }
+     ]
+    },
+    {
+     "type": "table",
+     "h": "Courses",
+     "data": [
+      {
+       "obj": "testtube",
+       "t": "NEET",
+       "s": "11th and 12th",
+       "p": "₹6,500"
+      },
+      {
+       "obj": "abacus",
+       "t": "JEE",
+       "s": "11th and 12th",
+       "p": "₹6,500"
+      },
+      {
+       "obj": "books",
+       "t": "Class 10",
+       "s": "Maths and science",
+       "p": "₹3,000"
+      },
+      {
+       "obj": "laptop",
+       "t": "Test series",
+       "s": "24 papers",
+       "p": "₹2,400"
+      }
+     ]
+    },
+    {
+     "type": "cta",
+     "text": "Book a demo class",
+     "icon": "calendar_month"
+    }
+   ]
+  },
+  {
+   "file": "detail.html",
+   "nonav": true,
+   "right": "share",
+   "rightLabel": "Share",
+   "title": "NEET",
+   "sub": "Lakshya Classes",
+   "blocks": [
+    {
+     "type": "object",
+     "title": "NEET",
+     "sub": "11th and 12th",
+     "big": "₹6,500",
+     "obj": "testtube",
+     "tall": 292
+    },
+    {
+     "type": "plans",
+     "h": "What do you need?",
+     "data": [
+      {
+       "t": "NEET",
+       "s": "₹6,500"
+      },
+      {
+       "t": "JEE",
+       "s": "₹6,500"
+      },
+      {
+       "t": "Class",
+       "s": "₹3,000"
+      }
+     ]
+    },
+    {
+     "type": "rows",
+     "data": [
+      {
+       "c": "gr",
+       "i": "calendar_month",
+       "t": "Demo class",
+       "s": "Saturday, 10 am",
+       "r": "Free"
+      }
+     ]
+    },
+    {
+     "type": "cta",
+     "text": "Book a demo class",
+     "icon": "calendar_month"
+    }
+   ]
+  }
+ ]
+}

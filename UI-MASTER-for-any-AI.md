@@ -91,14 +91,14 @@ Colours, main tone: red `#e8392f`, orange `#f58020`, yellow `#f2ad0c`, green `#2
 | 18 | Shaahi Shaadi | Deep green and shining gold | marcellus / rozha-one | #ffeeb8 #dcab48 #7d5510 #352102 | wedding, jewellery, hotel, sweets |
 | 19 | Palat Board | A station flip board in black and yellow | figtree / oswald | #ffd952 #f2b705 #8c6500 #1c1500 | bus, flight, cricket, stocks |
 | 20 | Rangeen Kaanch | A temple's stained-glass window with a gold edge | philosopher | #ffe9ae #f0a531 #8f5404 #2b1703 | meditation, temple, museum, art, event |
-| 61 | Makkhan Clay | Soft clay like butter, with a pink button | baloo-2 | #ff8fb2 #e23a76 #a0104a #ffffff | sweets, cake, bakery, gift |
+| 61 | Makkhan Clay | Soft clay like butter, with a pink button | baloo-2 | #ff8fb2 #d72c69 #a0104a #ffffff | sweets, cake, bakery, gift |
 | 62 | Barf Glass | Liquid glass over snowy mountains | figtree | #d9fff4 #4fd9b4 #07604f #04302c | weather, trek, travel, hotel |
 | 63 | Raat Roshni | Light glowing from below in the dark | onest | #ffd08d #ff8a35 #973a00 #351300 | smarthome, gaming, electricity, device |
 | 64 | Jelly | Shiny buttons like jelly | rubik | #5fd77c #0f8437 #05501d #ffffff | groceries, vegetables, delivery, juice |
 | 65 | Steel Dabba | Brushed steel with a shining ring | hanken-grotesk | #ffdf82 #f6a21c #8f4d00 #2f1800 | tiffin, utensils, hardware, factory |
 | 66 | Titanium | Deep blue with a titanium frame | manrope | #8dffd0 #1fce8b #04492d #002414 | bank, payment, security, wallet, crypto |
 | 67 | Gulabi Porcelain | White porcelain with a rose gold edge | quicksand | #e8799a #b52f5b #6d0a30 #ffffff | salon, makeup, skin, boutique |
-| 68 | Chrome Scooter | Enamel paint and chrome rings | red-hat-display | #ff9c6b #d8430f #7a1d00 #ffffff | scooter, car, service, garage |
+| 68 | Chrome Scooter | Enamel paint and chrome rings | red-hat-display | #ff9c6b #cd3f0e #7a1d00 #ffffff | scooter, car, service, garage |
 | 69 | Paani Music | White glass over colourful light | plus-jakarta-sans | #ffffff #ffe2ec #a31259 #7c0f4c | music, video, party, podcast |
 | 70 | Keycap | Like keyboard keys that press down | lexend | #66adff #1b69da #07397f #ffffff | doctor, hospital, form, app |
 | 71 | Office Saaf | Company website: white, clean blue, light but clear depth | geist | #5b8cff #1f55e0 #0e2f8c #ffffff | company, saas, software, hr |

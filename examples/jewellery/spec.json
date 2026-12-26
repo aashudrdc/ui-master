@@ -1,0 +1,270 @@
+{
+ "brief": "jewellery shop website",
+ "matched": "jewellery",
+ "name": "Sona Chandi House",
+ "what": "Gold, silver and diamonds",
+ "theme": "18",
+ "themeName": "Shaahi Shaadi",
+ "accent": "own",
+ "font": "own",
+ "shape": "own",
+ "corner": "own",
+ "density": "own",
+ "nav": "float",
+ "as": "web",
+ "tabs": [
+  {
+   "i": "home",
+   "t": "Home"
+  },
+  {
+   "i": "search",
+   "t": "Search"
+  },
+  {
+   "i": "percent",
+   "t": "Gold rate"
+  },
+  {
+   "i": "call",
+   "t": "Visit"
+  }
+ ],
+ "kit": {
+  "icons": [
+   {
+    "c": "y",
+    "i": "star",
+    "t": "Rings"
+   },
+   {
+    "c": "pi",
+    "i": "favorite",
+    "t": "Necklace"
+   },
+   {
+    "c": "bl",
+    "i": "visibility",
+    "t": "Earrings"
+   },
+   {
+    "c": "gr",
+    "i": "autorenew",
+    "t": "Bangles"
+   },
+   {
+    "c": "o",
+    "i": "verified",
+    "t": "Silver"
+   },
+   {
+    "c": "vi",
+    "i": "percent",
+    "t": "Gold rate"
+   },
+   {
+    "c": "te",
+    "i": "build",
+    "t": "Repair"
+   },
+   {
+    "c": "r",
+    "i": "call",
+    "t": "Visit"
+   }
+  ],
+  "cta": {
+   "text": "See rings",
+   "icon": "search"
+  }
+ },
+ "screens": [
+  {
+   "file": "home.html",
+   "title": "Sona Chandi House",
+   "sub": "Gold, silver and diamonds",
+   "blocks": [
+    {
+     "type": "banner",
+     "title": "Rings with the weight written",
+     "sub": "Gold rate, making and stone, all separate",
+     "big": "from ₹14,200",
+     "obj": "ring",
+     "q": "Search ring, chain, bangle",
+     "cta": {
+      "text": "See rings",
+      "icon": "search"
+     }
+    },
+    {
+     "type": "items",
+     "h": "In the shop",
+     "data": [
+      {
+       "obj": "ring",
+       "t": "Gold ring",
+       "s": "3.1 gram, 22 carat",
+       "p": "₹24,800"
+      },
+      {
+       "obj": "bangle",
+       "t": "Bangles",
+       "s": "Pair, 18 gram",
+       "p": "₹1,42,000"
+      },
+      {
+       "obj": "crown",
+       "t": "Silver payal",
+       "s": "42 gram",
+       "p": "₹4,900"
+      },
+      {
+       "obj": "rings",
+       "t": "Couple rings",
+       "s": "14 carat",
+       "p": "₹31,500"
+      }
+     ]
+    },
+    {
+     "type": "cats",
+     "data": [
+      {
+       "c": "y",
+       "i": "star",
+       "t": "Rings"
+      },
+      {
+       "c": "pi",
+       "i": "favorite",
+       "t": "Necklace"
+      },
+      {
+       "c": "bl",
+       "i": "visibility",
+       "t": "Earrings"
+      },
+      {
+       "c": "gr",
+       "i": "autorenew",
+       "t": "Bangles"
+      },
+      {
+       "c": "o",
+       "i": "verified",
+       "t": "Silver"
+      },
+      {
+       "c": "vi",
+       "i": "percent",
+       "t": "Gold rate"
+      },
+      {
+       "c": "te",
+       "i": "build",
+       "t": "Repair"
+      },
+      {
+       "c": "r",
+       "i": "call",
+       "t": "Visit"
+      }
+     ]
+    },
+    {
+     "type": "steps",
+     "h": "How it works",
+     "data": [
+      "Pick a piece",
+      "See the full price",
+      "Try it at the shop"
+     ]
+    },
+    {
+     "type": "rows",
+     "data": [
+      {
+       "c": "gr",
+       "i": "verified",
+       "t": "BIS hallmark",
+       "s": "On every gold piece",
+       "r": ""
+      },
+      {
+       "c": "bl",
+       "i": "percent",
+       "t": "Making charge",
+       "s": "Shown on the tag",
+       "r": "8%"
+      },
+      {
+       "c": "o",
+       "i": "autorenew",
+       "t": "Old gold",
+       "s": "Weighed in front of you",
+       "r": "Exchange"
+      }
+     ]
+    },
+    {
+     "type": "cta",
+     "text": "See rings",
+     "icon": "search"
+    }
+   ]
+  },
+  {
+   "file": "detail.html",
+   "nonav": true,
+   "right": "share",
+   "rightLabel": "Share",
+   "title": "Gold ring",
+   "sub": "Sona Chandi House",
+   "blocks": [
+    {
+     "type": "object",
+     "title": "Gold ring",
+     "sub": "3.1 gram, 22 carat",
+     "big": "₹24,800",
+     "obj": "ring",
+     "tall": 292
+    },
+    {
+     "type": "plans",
+     "h": "What do you need?",
+     "data": [
+      {
+       "t": "Gold",
+       "s": "₹24,800"
+      },
+      {
+       "t": "Bangles",
+       "s": "₹1,42,000"
+      },
+      {
+       "t": "Silver",
+       "s": "₹4,900"
+      }
+     ]
+    },
+    {
+     "type": "rows",
+     "data": [
+      {
+       "c": "gr",
+       "i": "verified",
+       "t": "BIS hallmark",
+       "s": "On every gold piece",
+       "r": ""
+      }
+     ]
+    },
+    {
+     "type": "cta",
+     "text": "See rings",
+     "icon": "search"
+    }
+   ]
+  }
+ ]
+}

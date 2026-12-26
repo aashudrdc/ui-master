@@ -1,0 +1,330 @@
+{
+ "brief": "hotel website",
+ "matched": "hotel",
+ "name": "Hillside Hotel",
+ "what": "Rooms with a hill view",
+ "theme": "80",
+ "themeName": "Sheesha Office",
+ "accent": "own",
+ "font": "own",
+ "shape": "own",
+ "corner": "own",
+ "density": "own",
+ "nav": "float",
+ "as": "web",
+ "tabs": [
+  {
+   "i": "home",
+   "t": "Home"
+  },
+  {
+   "i": "bed",
+   "t": "Rooms"
+  },
+  {
+   "i": "restaurant",
+   "t": "Food"
+  },
+  {
+   "i": "call",
+   "t": "Call"
+  }
+ ],
+ "kit": {
+  "icons": [
+   {
+    "c": "r",
+    "i": "bed",
+    "t": "Rooms"
+   },
+   {
+    "c": "y",
+    "i": "restaurant",
+    "t": "Food"
+   },
+   {
+    "c": "pi",
+    "i": "spa",
+    "t": "Spa"
+   },
+   {
+    "c": "bl",
+    "i": "celebration",
+    "t": "Weddings"
+   },
+   {
+    "c": "gr",
+    "i": "groups",
+    "t": "Meetings"
+   },
+   {
+    "c": "o",
+    "i": "local_parking",
+    "t": "Parking"
+   },
+   {
+    "c": "vi",
+    "i": "photo_library",
+    "t": "Photos"
+   },
+   {
+    "c": "te",
+    "i": "location_on",
+    "t": "Route"
+   }
+  ],
+  "cta": {
+   "text": "Check dates",
+   "icon": "calendar_month"
+  }
+ },
+ "screens": [
+  {
+   "file": "home.html",
+   "title": "Hillside Hotel",
+   "sub": "Rooms with a hill view",
+   "blocks": [
+    {
+     "type": "banner",
+     "title": "A quiet room above the valley",
+     "sub": "Breakfast included, checkout at 11",
+     "big": "₹3,800",
+     "obj": "bed",
+     "q": "Pick your dates",
+     "cta": {
+      "text": "Check dates",
+      "icon": "calendar_month"
+     }
+    },
+    {
+     "type": "items",
+     "h": "Rooms",
+     "data": [
+      {
+       "obj": "bed",
+       "t": "Garden room",
+       "s": "2 guests, breakfast",
+       "p": "₹3,800"
+      },
+      {
+       "obj": "mountain",
+       "t": "Valley room",
+       "s": "2 guests, balcony",
+       "p": "₹5,200"
+      },
+      {
+       "obj": "crown",
+       "t": "Family suite",
+       "s": "4 guests",
+       "p": "₹8,900"
+      },
+      {
+       "obj": "lamp",
+       "t": "Single room",
+       "s": "1 guest, desk",
+       "p": "₹2,600"
+      }
+     ]
+    },
+    {
+     "type": "cats",
+     "data": [
+      {
+       "c": "r",
+       "i": "bed",
+       "t": "Rooms"
+      },
+      {
+       "c": "y",
+       "i": "restaurant",
+       "t": "Food"
+      },
+      {
+       "c": "pi",
+       "i": "spa",
+       "t": "Spa"
+      },
+      {
+       "c": "bl",
+       "i": "celebration",
+       "t": "Weddings"
+      },
+      {
+       "c": "gr",
+       "i": "groups",
+       "t": "Meetings"
+      },
+      {
+       "c": "o",
+       "i": "local_parking",
+       "t": "Parking"
+      },
+      {
+       "c": "vi",
+       "i": "photo_library",
+       "t": "Photos"
+      },
+      {
+       "c": "te",
+       "i": "location_on",
+       "t": "Route"
+      }
+     ]
+    },
+    {
+     "type": "rows",
+     "data": [
+      {
+       "c": "gr",
+       "i": "schedule",
+       "t": "Check-in 2 pm",
+       "s": "Checkout 11 am",
+       "r": ""
+      },
+      {
+       "c": "bl",
+       "i": "autorenew",
+       "t": "Free cancel",
+       "s": "Until 2 days before",
+       "r": "2 d"
+      },
+      {
+       "c": "o",
+       "i": "restaurant",
+       "t": "Dinner on the roof",
+       "s": "7 to 10:30 pm",
+       "r": "₹750"
+      }
+     ]
+    },
+    {
+     "type": "table",
+     "h": "Rooms",
+     "data": [
+      {
+       "obj": "bed",
+       "t": "Garden room",
+       "s": "2 guests, breakfast",
+       "p": "₹3,800"
+      },
+      {
+       "obj": "mountain",
+       "t": "Valley room",
+       "s": "2 guests, balcony",
+       "p": "₹5,200"
+      },
+      {
+       "obj": "crown",
+       "t": "Family suite",
+       "s": "4 guests",
+       "p": "₹8,900"
+      },
+      {
+       "obj": "lamp",
+       "t": "Single room",
+       "s": "1 guest, desk",
+       "p": "₹2,600"
+      }
+     ]
+    },
+    {
+     "type": "cta",
+     "text": "Check dates",
+     "icon": "calendar_month"
+    }
+   ]
+  },
+  {
+   "file": "detail.html",
+   "nonav": true,
+   "right": "share",
+   "rightLabel": "Share",
+   "title": "Pick a time",
+   "sub": "Garden room",
+   "blocks": [
+    {
+     "type": "rows",
+     "data": [
+      {
+       "obj": "bed",
+       "t": "Garden room",
+       "s": "2 guests, breakfast",
+       "r": "₹3,800"
+      }
+     ]
+    },
+    {
+     "type": "days",
+     "h": "Which day?",
+     "data": [
+      {
+       "s": "Tue",
+       "t": "22"
+      },
+      {
+       "s": "Wed",
+       "t": "23"
+      },
+      {
+       "s": "Thu",
+       "t": "24"
+      },
+      {
+       "s": "Fri",
+       "t": "25"
+      }
+     ]
+    },
+    {
+     "type": "slots",
+     "h": "What time?",
+     "on": 2,
+     "data": [
+      {
+       "t": "10:30"
+      },
+      {
+       "t": "12:00"
+      },
+      {
+       "t": "2:30"
+      },
+      {
+       "t": "4:00"
+      },
+      {
+       "t": "5:15"
+      },
+      {
+       "t": "7:00"
+      }
+     ]
+    },
+    {
+     "type": "rows",
+     "data": [
+      {
+       "c": "gr",
+       "i": "schedule",
+       "t": "Check-in 2 pm",
+       "s": "Checkout 11 am",
+       "r": ""
+      },
+      {
+       "c": "bl",
+       "i": "autorenew",
+       "t": "Free cancel",
+       "s": "Until 2 days before",
+       "r": "2 d"
+      }
+     ]
+    },
+    {
+     "type": "cta",
+     "text": "Check dates",
+     "icon": "calendar_month"
+    }
+   ]
+  }
+ ]
+}

@@ -1,1 +1,8 @@
-{"name": "ui-master", "version": "2.2.1", "description": "UI Master and Motion Master: agents and skills that design, build and improve any app or website. 40 ready themes, and a master animation agent that asks what you want, then animates the whole site from over 7,000 combinations plus 34 kinds of sliders and 3D, scroll, character and liquid scenes.", "author": {"name": "UI Master"}}
+{
+  "name": "ui-master",
+  "version": "3.0.0",
+  "description": "Design, animation and 3D for any app or website. Knows 114 kinds of business, 40 themes in light and dark, every common part in every state, a measuring audit, over 7,000 animation combinations, a 3D product viewer, and a way to run many agents on one job.",
+  "author": {
+    "name": "UI Master"
+  }
+}

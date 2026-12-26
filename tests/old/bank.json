@@ -1,0 +1,203 @@
+{
+ "brief": "bank app",
+ "matched": "bank",
+ "name": "My Bank",
+ "what": "Send money, pay bills",
+ "theme": "66",
+ "themeName": "Titanium",
+ "accent": "own",
+ "font": "own",
+ "shape": "own",
+ "corner": "own",
+ "density": "own",
+ "nav": "float",
+ "as": "app",
+ "tabs": [
+  {
+   "i": "home",
+   "t": "Home"
+  },
+  {
+   "i": "receipt_long",
+   "t": "History"
+  },
+  {
+   "i": "credit_card",
+   "t": "Cards"
+  },
+  {
+   "i": "person",
+   "t": "Me"
+  }
+ ],
+ "kit": {
+  "icons": [
+   {
+    "c": "bl",
+    "i": "send",
+    "t": "Send"
+   },
+   {
+    "c": "gr",
+    "i": "qr_code_scanner",
+    "t": "Scan"
+   },
+   {
+    "c": "y",
+    "i": "bolt",
+    "t": "Electricity"
+   },
+   {
+    "c": "pi",
+    "i": "sim_card",
+    "t": "Recharge"
+   },
+   {
+    "c": "vi",
+    "i": "credit_card",
+    "t": "Cards"
+   },
+   {
+    "c": "o",
+    "i": "savings",
+    "t": "Savings"
+   },
+   {
+    "c": "te",
+    "i": "receipt_long",
+    "t": "History"
+   },
+   {
+    "c": "r",
+    "i": "lock",
+    "t": "Security"
+   }
+  ],
+  "cta": {
+   "text": "Send money",
+   "icon": "send"
+  }
+ },
+ "screens": [
+  {
+   "file": "home.html",
+   "title": "My Bank",
+   "sub": "Send money, pay bills",
+   "blocks": [
+    {
+     "type": "banner",
+     "title": "Money in account",
+     "sub": "Savings, account 4821",
+     "big": "₹48,260",
+     "obj": "purse",
+     "q": "Search a name or number"
+    },
+    {
+     "type": "cats",
+     "data": [
+      {
+       "c": "bl",
+       "i": "send",
+       "t": "Send"
+      },
+      {
+       "c": "gr",
+       "i": "qr_code_scanner",
+       "t": "Scan"
+      },
+      {
+       "c": "y",
+       "i": "bolt",
+       "t": "Electricity"
+      },
+      {
+       "c": "pi",
+       "i": "sim_card",
+       "t": "Recharge"
+      }
+     ]
+    },
+    {
+     "type": "bars",
+     "h": "This week",
+     "big": "₹12k",
+     "data": [
+      {
+       "t": "Mo",
+       "v": 42
+      },
+      {
+       "t": "Tu",
+       "v": 58
+      },
+      {
+       "t": "We",
+       "v": 35
+      },
+      {
+       "t": "Th",
+       "v": 71
+      },
+      {
+       "t": "Fr",
+       "v": 64
+      },
+      {
+       "t": "Sa",
+       "v": 88
+      },
+      {
+       "t": "Su",
+       "v": 52
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "file": "detail.html",
+   "nonav": true,
+   "right": "share",
+   "rightLabel": "Share",
+   "title": "Send money",
+   "sub": "To Riya Sharma",
+   "blocks": [
+    {
+     "type": "rows",
+     "data": [
+      {
+       "i": "person",
+       "c": "vi",
+       "t": "Riya Sharma",
+       "s": "State Bank, account 7730"
+      }
+     ]
+    },
+    {
+     "type": "slots",
+     "h": "How much to send?",
+     "on": 2,
+     "data": [
+      {
+       "t": "₹100"
+      },
+      {
+       "t": "₹500"
+      },
+      {
+       "t": "₹750"
+      }
+     ]
+    },
+    {
+     "type": "keypad"
+    },
+    {
+     "type": "cta",
+     "text": "Send ₹750",
+     "icon": "send"
+    }
+   ]
+  }
+ ]
+}

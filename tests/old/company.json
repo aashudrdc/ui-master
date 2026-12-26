@@ -1,0 +1,270 @@
+{
+ "brief": "company website",
+ "matched": "company",
+ "name": "Setu Software",
+ "what": "Shop and factory accounts in one place",
+ "theme": "71",
+ "themeName": "Office Saaf",
+ "accent": "own",
+ "font": "own",
+ "shape": "own",
+ "corner": "own",
+ "density": "own",
+ "nav": "float",
+ "as": "web",
+ "tabs": [
+  {
+   "i": "home",
+   "t": "Home"
+  },
+  {
+   "i": "grid_view",
+   "t": "Features"
+  },
+  {
+   "i": "sell",
+   "t": "Pricing"
+  },
+  {
+   "i": "call",
+   "t": "Contact"
+  }
+ ],
+ "kit": {
+  "icons": [
+   {
+    "c": "bl",
+    "i": "receipt_long",
+    "t": "Bills"
+   },
+   {
+    "c": "gr",
+    "i": "inventory_2",
+    "t": "Stock"
+   },
+   {
+    "c": "o",
+    "i": "groups",
+    "t": "Staff"
+   },
+   {
+    "c": "vi",
+    "i": "bar_chart",
+    "t": "Reports"
+   },
+   {
+    "c": "r",
+    "i": "payments",
+    "t": "Credit"
+   },
+   {
+    "c": "te",
+    "i": "storefront",
+    "t": "Shop"
+   },
+   {
+    "c": "y",
+    "i": "sync",
+    "t": "Backup"
+   },
+   {
+    "c": "pi",
+    "i": "support_agent",
+    "t": "Help"
+   }
+  ],
+  "cta": {
+   "text": "Start free",
+   "icon": "arrow_forward"
+  }
+ },
+ "screens": [
+  {
+   "file": "home.html",
+   "title": "Setu Software",
+   "sub": "Shop and factory accounts in one place",
+   "blocks": [
+    {
+     "type": "banner",
+     "title": "Bills, stock and staff in one place",
+     "sub": "14 days free, no card needed",
+     "big": "₹499",
+     "obj": "chart",
+     "q": "Search a task or answer",
+     "cta": {
+      "text": "Start free",
+      "icon": "arrow_forward"
+     }
+    },
+    {
+     "type": "cats",
+     "data": [
+      {
+       "c": "bl",
+       "i": "receipt_long",
+       "t": "Bills"
+      },
+      {
+       "c": "gr",
+       "i": "inventory_2",
+       "t": "Stock"
+      },
+      {
+       "c": "o",
+       "i": "groups",
+       "t": "Staff"
+      },
+      {
+       "c": "vi",
+       "i": "bar_chart",
+       "t": "Reports"
+      },
+      {
+       "c": "r",
+       "i": "payments",
+       "t": "Credit"
+      },
+      {
+       "c": "te",
+       "i": "storefront",
+       "t": "Shop"
+      },
+      {
+       "c": "y",
+       "i": "sync",
+       "t": "Backup"
+      },
+      {
+       "c": "pi",
+       "i": "support_agent",
+       "t": "Help"
+      }
+     ]
+    },
+    {
+     "type": "items",
+     "h": "What you get",
+     "data": [
+      {
+       "obj": "receipt",
+       "t": "Make bills",
+       "s": "With GST",
+       "p": "10 seconds"
+      },
+      {
+       "obj": "package",
+       "t": "See stock",
+       "s": "Before it runs out",
+       "p": "Alert"
+      },
+      {
+       "obj": "calendar",
+       "t": "Attendance",
+       "s": "By phone",
+       "p": "Daily"
+      },
+      {
+       "obj": "chart",
+       "t": "Reports",
+       "s": "Every evening",
+       "p": "On WhatsApp"
+      }
+     ]
+    },
+    {
+     "type": "steps",
+     "h": "How it works",
+     "data": [
+      "Join by phone",
+      "Add items",
+      "Make first bill"
+     ]
+    },
+    {
+     "type": "rows",
+     "data": [
+      {
+       "c": "bl",
+       "i": "sync",
+       "t": "Bring your old data",
+       "s": "Straight from Excel",
+       "r": ""
+      },
+      {
+       "c": "gr",
+       "i": "lock",
+       "t": "Data is safe",
+       "s": "Daily backup",
+       "r": ""
+      },
+      {
+       "c": "o",
+       "i": "support_agent",
+       "t": "Help by phone",
+       "s": "Hindi and English",
+       "r": ""
+      }
+     ]
+    },
+    {
+     "type": "cta",
+     "text": "Start free",
+     "icon": "arrow_forward"
+    }
+   ]
+  },
+  {
+   "file": "detail.html",
+   "nonav": true,
+   "right": "share",
+   "rightLabel": "Share",
+   "title": "Make bills",
+   "sub": "Setu Software",
+   "blocks": [
+    {
+     "type": "object",
+     "title": "Make bills",
+     "sub": "With GST",
+     "big": "10 seconds",
+     "obj": "receipt",
+     "tall": 292
+    },
+    {
+     "type": "plans",
+     "h": "What do you need?",
+     "data": [
+      {
+       "t": "Make",
+       "s": "10 seconds"
+      },
+      {
+       "t": "See",
+       "s": "Alert"
+      },
+      {
+       "t": "Attendance",
+       "s": "Daily"
+      }
+     ]
+    },
+    {
+     "type": "rows",
+     "data": [
+      {
+       "c": "bl",
+       "i": "sync",
+       "t": "Bring your old data",
+       "s": "Straight from Excel",
+       "r": ""
+      }
+     ]
+    },
+    {
+     "type": "cta",
+     "text": "Start free",
+     "icon": "arrow_forward"
+    }
+   ]
+  }
+ ]
+}

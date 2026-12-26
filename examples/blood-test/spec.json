@@ -1,0 +1,225 @@
+{
+ "brief": "blood test at home app",
+ "matched": "lab",
+ "name": "Jaanch Lab",
+ "what": "Blood tests at home",
+ "theme": "70",
+ "themeName": "Keycap",
+ "accent": "own",
+ "font": "own",
+ "shape": "own",
+ "corner": "own",
+ "density": "own",
+ "nav": "float",
+ "as": "app",
+ "tabs": [
+  {
+   "i": "home",
+   "t": "Home"
+  },
+  {
+   "i": "science",
+   "t": "Tests"
+  },
+  {
+   "i": "description",
+   "t": "Reports"
+  },
+  {
+   "i": "person",
+   "t": "Me"
+  }
+ ],
+ "kit": {
+  "icons": [
+   {
+    "c": "pi",
+    "i": "science",
+    "t": "Blood"
+   },
+   {
+    "c": "bl",
+    "i": "water_drop",
+    "t": "Sugar"
+   },
+   {
+    "c": "gr",
+    "i": "cardiology",
+    "t": "Heart"
+   },
+   {
+    "c": "o",
+    "i": "monitor_weight",
+    "t": "Thyroid"
+   },
+   {
+    "c": "vi",
+    "i": "child_care",
+    "t": "Child"
+   },
+   {
+    "c": "te",
+    "i": "elderly",
+    "t": "Senior"
+   },
+   {
+    "c": "r",
+    "i": "description",
+    "t": "Reports"
+   },
+   {
+    "c": "y",
+    "i": "call",
+    "t": "Ask"
+   }
+  ],
+  "cta": {
+   "text": "Book a test",
+   "icon": "calendar_month"
+  }
+ },
+ "screens": [
+  {
+   "file": "home.html",
+   "title": "Jaanch Lab",
+   "sub": "Blood tests at home",
+   "blocks": [
+    {
+     "type": "split",
+     "title": "Blood test without the queue",
+     "sub": "Sample from home, report on phone",
+     "big": "from ₹199",
+     "obj": "testtube",
+     "q": "Search a test or package"
+    },
+    {
+     "type": "stats",
+     "data": [
+      {
+       "v": "8 h",
+       "t": "Fasting, sugar",
+       "i": "schedule",
+       "c": "bl"
+      },
+      {
+       "v": "8 pm",
+       "t": "Report by",
+       "i": "description",
+       "c": "o"
+      },
+      {
+       "v": "₹0",
+       "t": "Home visit",
+       "i": "home",
+       "c": "gr"
+      }
+     ]
+    },
+    {
+     "type": "rows",
+     "data": [
+      {
+       "c": "gr",
+       "i": "schedule",
+       "t": "Before you come",
+       "s": "Some tests need fasting",
+       "r": "Read"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "file": "detail.html",
+   "nonav": true,
+   "right": "share",
+   "rightLabel": "Share",
+   "title": "Pick a time",
+   "sub": "Blood count",
+   "blocks": [
+    {
+     "type": "rows",
+     "data": [
+      {
+       "obj": "testtube",
+       "t": "Blood count",
+       "s": "No fasting",
+       "r": "₹249"
+      }
+     ]
+    },
+    {
+     "type": "days",
+     "h": "Which day?",
+     "data": [
+      {
+       "s": "Tue",
+       "t": "22"
+      },
+      {
+       "s": "Wed",
+       "t": "23"
+      },
+      {
+       "s": "Thu",
+       "t": "24"
+      },
+      {
+       "s": "Fri",
+       "t": "25"
+      }
+     ]
+    },
+    {
+     "type": "slots",
+     "h": "What time?",
+     "on": 2,
+     "data": [
+      {
+       "t": "10:30"
+      },
+      {
+       "t": "12:00"
+      },
+      {
+       "t": "2:30"
+      },
+      {
+       "t": "4:00"
+      },
+      {
+       "t": "5:15"
+      },
+      {
+       "t": "7:00"
+      }
+     ]
+    },
+    {
+     "type": "rows",
+     "data": [
+      {
+       "c": "gr",
+       "i": "schedule",
+       "t": "Before you come",
+       "s": "Some tests need fasting",
+       "r": "Read"
+      },
+      {
+       "c": "bl",
+       "i": "description",
+       "t": "Report ready",
+       "s": "By 8 pm the same day",
+       "r": "PDF"
+      }
+     ]
+    },
+    {
+     "type": "cta",
+     "text": "Book a test",
+     "icon": "calendar_month"
+    }
+   ]
+  }
+ ]
+}

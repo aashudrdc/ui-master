@@ -36,5 +36,5 @@ h1,h2,h3,.big{font-family:var(--fh),"Deva",sans-serif;font-weight:var(--hw);lett
 .app{background:var(--bg)}.app .sc{max-width:480px;margin:0 auto}.app .nav{left:50%;right:auto;width:450px;transform:translateX(-50%)}}
 @media(max-width:350px){.tile{font-size:14px;letter-spacing:-.01em}.g4{column-gap:6px}}
 /* long names, long Hindi words and large prices wrap inside their box */
-.t,.tile b,h1,h2,h3,.card small,.chip{overflow-wrap:break-word;min-width:0;max-width:100%}.items .card,.row,.sb,.sb>span{min-width:0}.row>.pr{white-space:normal;max-width:48%;text-align:right;overflow-wrap:break-word}.card .pr{white-space:normal;overflow-wrap:break-word;min-width:0}.card .sb>.pr{max-width:58%;text-align:right}.big{overflow-wrap:break-word;max-width:100%}
+.t,h1,h2,h3,.card small,.chip{overflow-wrap:break-word;min-width:0;max-width:100%}.items .card,.row,.sb,.sb>span{min-width:0}.row>.pr{white-space:normal;max-width:48%;text-align:right;overflow-wrap:break-word}.card .pr{white-space:normal;overflow-wrap:break-word;min-width:0}.card .sb>.pr{max-width:58%;text-align:right}.big{overflow-wrap:break-word;max-width:100%}
 .card .sb>.t{flex:1 1 0}.card .sb>.pr{white-space:normal;max-width:58%;min-width:0;text-align:right;overflow-wrap:anywhere}
