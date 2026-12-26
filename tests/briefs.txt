@@ -1,0 +1,115 @@
+# kind: brief | brief | ...   Written before the matcher was tuned. Do not add a sentence from here as a keyword.
+kirana: kirana app | online grocery delivery | sabzi aur doodh ghar tak | किराना दुकान का ऐप | supermarket website
+khana: restaurant website | biryani order app | cafe menu | रेस्टोरेंट की वेबसाइट | dhaba for highway travellers
+mithai: cake shop | birthday cake delivery | bakery website | chocolate gift boxes
+bank: bank app | upi payment app | paisa bhejne wala app | digital wallet
+doctor: doctor appointment app | clinic website | डॉक्टर से मिलने का समय | skin specialist consultation
+salon: beauty parlour booking | barber shop | salon app | mehndi and makeup artist
+mausam: weather app | aaj ka mausam | barish alert
+ghar: smart home app | control lights and ac from phone | iot devices
+music: music streaming app | gaana sunne ka app | songs player
+scooter: bike service centre | car mechanic app | gaadi repair garage
+dukaan: online clothes store | shoe shop website | ecommerce app | kapde ki dukaan
+furniture: furniture website | sofa and bed showroom | home decor store
+handicraft: handicraft store | banarasi saree by weavers | diwali diye from artisans
+shaadi: wedding invitation website | shaadi card | vivah nimantran
+travel: tour operator website | manali trip packages | himalaya trek booking | tours and travels company
+ticket: train ticket booking | bus ticket app | concert tickets
+school: school website | online course platform | स्कूल की वेबसाइट | learn english app
+bachche: kids story app | bachon ki kahani | rhymes for children
+gym: gym app | fitness tracker | step counter and calories
+ghar-kharid: property website | flats for rent | makaan kharidna bechna | real estate portal
+construction: construction site management | civil contractor project tracking | building work progress dashboard
+transport: truck fleet management | transport company website | goods carrier booking
+kisan: mandi bhav app | kisan app | किसान के लिए ऐप | crop advice for farmers
+company: company website | corporate site for our group | business consulting firm
+dashboard: admin dashboard | sales analytics panel | employee attendance hr system
+ai: ai chatbot | chat assistant like gpt | voice bot for support
+news: news app | taaza khabar | hindi samachar portal
+naukri: job portal | naukri dhundne ka app | hiring and recruitment site | नौकरी ऐप
+vakeel: lawyer website | law firm | vakeel se baat | वकील की वेबसाइट
+sarkari: sarkari yojana portal | gram panchayat website | government form filling app
+portfolio: designer portfolio | personal portfolio website | freelance illustrator
+event: food festival website | tech conference | mela tickets and programme
+pet: pet care app | dog grooming | pet shop online | vet clinic for cats
+ro: water purifier RO company | ro service app | aquaguard repair and amc | पानी का फिल्टर
+matrimony: matrimony site | rishta app | biodata and bride groom search | rishtey matrimonial portal
+dating: dating app | meet singles nearby | dating website for professionals
+laundry: laundry service | dry cleaning pickup | dhobi app | kapde dhone ki service
+rental: car rental | rent a bike in goa | self drive cars | scooty on rent
+driving: driving school | gaadi chalana sikhe | driving licence classes
+astrology: astrology kundli app | jyotish se baat | daily horoscope | राशिफल ऐप
+library: library management | pustakalaya website | library book issue system
+society: society apartment management | housing society app | visitor gate entry for apartments | rwa maintenance dues
+mobile-repair: mobile repair shop | phone screen replacement | laptop and mobile repairing
+printer: printer and toner shop | office supplies store | cartridge refill | photocopy machine dealer
+electrician: electrician booking | plumber near me | nal theek karne wala | bijli mistri app
+cleaning: home cleaning service | bathroom deep cleaning | maid booking app | ghar ki safai
+pest: pest control company | termite treatment | cockroach and deemak control
+packers: packers and movers | house shifting service | ghar ka saamaan shift karna
+tiffin: tiffin service monthly | dabba subscription | ghar jaisa khana tiffin
+cloud-kitchen: cloud kitchen | ghost kitchen brand | multi brand delivery kitchen
+namkeen: namkeen shop | bhujia and papad brand | snacks and namkeen manufacturer
+dairy: dairy milk delivery | paneer and ghee brand | gaay ka doodh subscription | डेयरी ऐप
+meat: fresh meat delivery | fish and chicken shop | machli ki dukaan | mutton home delivery
+pharmacy: medicine delivery | medical store app | dawai ghar par | online pharmacy
+lab: pathology lab | blood test at home | diagnostic centre reports
+dentist: dentist clinic | dental implants website | daant ka doctor
+physio: physiotherapy clinic | back pain exercise therapy | physiotherapist home visit
+eldercare: old age home | elderly care at home | nurse for grandparents | budhape ki dekhbhal
+hospital: multi speciality hospital | hospital website | aspatal | hospital opd and beds
+insurance: insurance company | health policy comparison | bima app | term life insurance
+loans: personal loan app | gold loan | business loan apply | karz lene ka app
+mutual-funds: mutual fund app | sip investment | stock market investing app
+ca: chartered accountant website | gst and itr filing | ca firm | income tax return service
+marketing: digital marketing agency | seo and google ads agency | social media marketing company
+web-agency: web development agency | website banane wali company | app development studio
+crm: crm software | lead management | sales crm for small teams
+billing: billing software | gst invoice app | bill banane ka software | invoicing tool
+cybersecurity: cyber security company | vapt and firewall services | data protection for business
+hosting: web hosting | domain and server provider | vps cloud hosting
+coworking: coworking space | shared office desks | meeting room on hire
+pg: pg for girls | hostel booking | paying guest near college | लड़कों का हॉस्टल
+banquet: banquet hall | marriage lawn booking | party hall
+temple: temple website | mandir donation app | live aarti and puja booking | मंदिर का ऐप
+ngo: ngo website | charity donation site | help poor children trust
+trainer: personal trainer | gym trainer at home | fitness coach website
+yoga: yoga classes | meditation app | yog guru | pranayam and dhyan
+dance: dance class | kathak academy | zumba and hip hop studio
+musicclass: music class | guitar lessons | sangeet vidyalaya | learn tabla online
+coaching: coaching institute | iit jee neet coaching | tuition centre | कोचिंग सेंटर
+school-erp: school erp | school management system | student fees and attendance software
+exam: exam preparation app | mock tests for ssc | upsc question bank
+tailor: tailoring shop | darzi app | blouse stitching at home
+boutique: designer boutique | lehenga collection | ladies suit boutique
+jewellery: jewellery shop | gold and diamond rings | sunar ki dukaan | ज्वेलरी शोरूम
+cosmetics: cosmetics store | lipstick and skincare brand | makeup products online
+toys: toy shop | khilone ki dukaan | educational toys online
+books: book shop | stationery store | kitab aur copy ki dukaan | second hand books
+hardware: hardware store | tools and paint shop | nut bolt and fittings
+building-material: building material supplier | cement and sariya dealer | bricks and sand | tiles and marble
+solar: solar panel company | rooftop solar installation | solar energy calculator
+cctv: cctv camera installation | security camera dealer | surveillance systems
+interior: interior design studio | modular kitchen designer | home interiors
+architect: architect portfolio | architecture firm | house map and naksha design
+carwash: car wash | car detailing and ceramic coating | doorstep gaadi dhulai
+tyre: tyre shop | tyre puncture and wheel alignment | टायर की दुकान
+ev: ev charging station finder | electric vehicle charger | ev charging app
+taxi: taxi booking | cab app like uber | airport taxi | auto rickshaw ride
+courier: courier service | parcel tracking | send parcel same day
+warehouse: warehouse management | godown stock system | cold storage and inventory
+manufacturing: manufacturing company | factory production tracking | industrial machine parts maker
+export: export company | import export business | spice exporter to dubai
+agri-equipment: tractor and agriculture equipment | farm machinery on rent | harvester dealer
+fertiliser: fertiliser shop | khaad beej ki dukaan | pesticide and seeds store
+nursery: plant nursery | paudhe ki dukaan | indoor plants online
+photographer: wedding photographer | photography studio | baby photoshoot
+videographer: videographer | video editing studio | drone shoot and films
+eventplanner: event planner | event management company | birthday party decoration
+movie: movie app | ott web series platform | cinema show times
+gaming: gaming cafe | esports tournament | ps5 play zone
+podcast: podcast website | podcast show | audio show with guests
+blog: personal blog | food blog | travel blogger website
+visa: visa consultant | study abroad visa | passport and visa help
+hotel: hotel booking | hotel website | luxury resort | होटल की वेबसाइट
+homestay: homestay in the hills | farm stay website | village homestay
