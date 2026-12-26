@@ -8,12 +8,13 @@
   ui.py parts --theme 71 --out DIR   one page with every component in every state
   ui.py add DIR login otp signup results filters cart checkout track profile settings 404
                                      put ready screens into a design
+  ui.py tokens DIR                   CSS variables, design token JSON, Tailwind theme and DESIGN.md
   ui.py themes | accents | kinds | icons | objects | blocks | count
 """
 import argparse, colorsys, hashlib, html, json, os, random, re, shutil, subprocess, sys, math
 HERE=os.path.dirname(os.path.abspath(__file__));sys.path.insert(0,HERE); A=os.path.join(HERE,'..','assets'); J=lambda *p:os.path.join(A,*p)
 rd=lambda p:open(p,encoding='utf-8').read()
-import modes,parts
+import modes,parts,tokens
 TH=json.loads(rd(J('themes.json'))); IC=json.loads(rd(J('icons.json'))); FONTS=json.loads(rd(J('fonts','fonts.json')))
 OBJ=sorted(f[:-5] for f in os.listdir(J('emoji')) if f.endswith('.webp'))
 # accent families: light, main, deep
@@ -223,7 +224,7 @@ def build(d):
     if os.path.isdir(art):OWN.update({os.path.splitext(f)[0]:f for f in sorted(os.listdir(art)) if f.lower().endswith(('.png','.webp','.jpg','.jpeg','.svg'))})
     fc,files,fam=font_css(sp,t)
     tc=rd(J('themes',f'{t["no"]}-{t["id"]}.css'));md=sp.get('mode');own=modes.native(tc)
-    if md not in(None,'light','dark','auto'):sys.exit('mode must be light, dark or auto')
+    if md not in(None,'light','dark','auto','both'):sys.exit('mode must be light, dark or auto')
     open(u+'/style.css','w',encoding='utf-8').write(rd(J('base.css'))+rd(J('parts.css'))+(':root{--bad:#ffd2cd;--good:#a6f5be;--cs:dark;--lnk:color-mix(in srgb,var(--a1) 60%,#fff)}' if own=='dark' else '')+tc+fc+accent_vars(t,sp.get('accent'))+modes.css(t['no'],tc,md))
     ha=f' data-mode="{md}"' if md in('light','dark') else '';early=modes.EARLY if md=='auto' else '';flip='<button class="ct" data-toggle-mode aria-label="Dark or light">'+I('dark_mode')+'</button>' if md=='auto' and sp.get('toggle') else ''
     for f in set(files):shutil.copy(J('fonts',f),u)
@@ -355,6 +356,19 @@ def fit(jobs):
         if not j.get('ok') and j['dir'] in best:j['spec']=best[j['dir']][1];write(j['dir'],j['spec'])
 def write(d,sp):
     os.makedirs(d,exist_ok=True);json.dump(sp,open(os.path.join(d,'spec.json'),'w',encoding='utf-8'),indent=1,ensure_ascii=False);build(d)
+def compare(d,L):
+    """One offline page to look at the ideas side by side and pick one."""
+    web=L[0]['as']!='app';cards=''.join(f'<article tabindex="0" id="i{n+1}"><div class="f"><iframe src="idea-{n+1}/home.html" title="Design {n+1}" loading="lazy" tabindex="-1"></iframe></div><p><b>{n+1}</b><span>{esc(s["themeName"])}</span><button data-full="{n+1}">Full size</button><button class="go" data-pick="{n+1}">Select</button></p></article>' for n,s in enumerate(L))
+    open(os.path.join(d,'compare.html'),'w',encoding='utf-8').write('''<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Choose a design</title><style>
+*{box-sizing:border-box}body{margin:0;font:600 17px/1.35 system-ui,sans-serif;color:#15181f;background:#d9dde5}header{position:sticky;top:0;z-index:2;display:flex;flex-wrap:wrap;gap:10px;align-items:center;padding:12px 18px;background:#fff;box-shadow:0 4px 14px #0002}h1{font-size:21px;margin:0 auto 0 0}button{font:inherit;min-height:46px;padding:0 16px;border:0;border-radius:13px;cursor:pointer;color:#15181f;background:linear-gradient(#fff,#e9edf4);box-shadow:0 0 0 1px #aeb7c6,0 3px 0 1px #aeb7c6}button:active{transform:translateY(2px)}button[aria-pressed=true],.go{background:#1f55e0;color:#fff;box-shadow:0 0 0 1px #0e2f8c,0 3px 0 1px #0e2f8c}:focus-visible{outline:3px solid #0e2f8c;outline-offset:4px}main{display:flex;gap:26px;padding:26px 18px;overflow-x:auto;scroll-snap-type:x proximity}article{flex:none;scroll-snap-align:center;border-radius:24px}.f{width:calc(390px*var(--s));height:calc(844px*var(--s));overflow:hidden;border-radius:calc(44px*var(--s));box-shadow:0 0 0 8px #0d0e13,0 18px 30px #0005;background:#fff;--s:.72}iframe{border:0;width:390px;height:844px;transform:scale(var(--s));transform-origin:0 0}.desk .f{width:calc(1440px*var(--s));height:calc(900px*var(--s));border-radius:14px;--s:.5}.desk iframe{width:1440px;height:900px}p{display:flex;flex-wrap:wrap;width:min-content;min-width:100%;gap:10px;align-items:center;margin:20px 4px 4px}p b{font-size:27px}p span{margin-right:auto}dialog{border:0;padding:0;width:100vw;height:100dvh;max-width:none;max-height:none}dialog iframe{width:100%;height:100%;transform:none!important}dialog button{position:fixed;right:18px;top:12px}#say{min-height:24px;width:100%;margin:0}</style>
+<header><h1>Choose a design</h1><button data-v="phone">Phone</button><button data-v="desk">Desktop</button><button data-m="light">Light</button><button data-m="dark">Dark</button><p id="say" role="status">Left and right arrows move. Enter opens it at full size.</p></header><main>'''+cards+'''</main><dialog aria-label="Full size"><iframe title="Full size"></iframe><button autofocus>Close</button></dialog><script>
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)],say=$('#say'),dl=$('dialog');let mode='';
+const view=v=>{document.body.classList.toggle('desk',v==='desk');$$('[data-v]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.v===v))},tell=f=>mode&&f.contentWindow?.postMessage({uiMode:mode},'*'),full=n=>{const f=$('dialog iframe');f.src='idea-'+n+'/home.html';dl.showModal()};
+$$('iframe').forEach(f=>f.onload=()=>tell(f));$$('[data-v]').forEach(b=>b.onclick=()=>view(b.dataset.v));$$('[data-m]').forEach(b=>b.onclick=()=>{mode=b.dataset.m;$$('[data-m]').forEach(x=>x.setAttribute('aria-pressed',x===b));$$('iframe').forEach(tell)});
+$$('[data-full]').forEach(b=>b.onclick=()=>full(b.dataset.full));$('dialog button').onclick=()=>dl.close();
+$$('[data-pick]').forEach(b=>b.onclick=async()=>{const t='I choose design '+b.dataset.pick;try{await navigator.clipboard.writeText(t);say.textContent='Copied: "'+t+'". Paste it in the chat.'}catch{say.textContent='Write this in the chat: '+t}});
+onkeydown=e=>{if(dl.open)return;const A=$$('article'),i=A.findIndex(a=>a.contains(document.activeElement)),k={ArrowRight:1,ArrowLeft:-1}[e.key];if(k){e.preventDefault();const a=A[Math.max(0,Math.min(A.length-1,i+k))];a.focus();a.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth',inline:'center',block:'nearest'})}else if(e.key==='Enter'&&document.activeElement.matches('article'))full(i+1)};view("'''+('desk' if web else 'phone')+'''")</script></html>''')
+    print('COMPARE',os.path.join(d,'compare.html'))
 def nperm(n,k):return math.prod(range(n-k+1,n+1))
 def main():
     p=argparse.ArgumentParser(description=__doc__,formatter_class=argparse.RawDescriptionHelpFormatter);p.add_argument('cmd');p.add_argument('brief',nargs='?',default='');p.add_argument('more',nargs='*');p.add_argument('--out');p.add_argument('--look',choices=['light','dark','auto']);p.add_argument('--toggle',action='store_true');p.add_argument('--theme');p.add_argument('--accent');p.add_argument('--font');p.add_argument('--as',dest='mode',choices=['app','web','dash']);p.add_argument('--name');p.add_argument('--kind');p.add_argument('--seed',default='1');p.add_argument('--pro',action='store_true');p.add_argument('--wild',action='store_true');p.add_argument('-n',type=int,default=6);p.add_argument('--no-shots',action='store_true');a=p.parse_args()
@@ -381,14 +395,16 @@ def main():
             sp['screens']=[s for s in sp['screens'] if s['file']!=n+'.html']+[have[n]]
         write(a.brief,sp);print('added',*L,'| sample words are in spec.json, make them real')
         if not a.no_shots:sys.exit(0 if shoot(a.brief) else 1)
+    elif a.cmd=='tokens':sp=build(a.brief);print(tokens.write(a.brief,sp,theme(sp['theme'])))
     elif a.cmd=='build':
         build(a.brief)
         if not a.no_shots:sys.exit(0 if shoot(a.brief) else 1)
     elif a.cmd=='ideas':
         d=a.out or 'ui-ideas';os.makedirs(d,exist_ok=True);L=[];jobs=[];seen=set()
         for n in range(a.n):
-            av=() if a.theme else tuple(seen) if a.wild or n>=6 else ();sp=make_spec(a.brief,a,n,av);seen.add(sp['theme']);e=os.path.join(d,f'idea-{n+1}');write(e,sp);jobs.append(dict(dir=e,spec=sp,again=lambda m,n=n,av=av:make_spec(a.brief,a,n,av,m)));L.append(sp);print(n+1,sp['theme'],sp['themeName'],sp['accent'],sp['font'])
-        a.no_shots or fit(jobs)
+            av=() if a.theme else tuple(seen) if a.wild or n>=6 else ();sp=make_spec(a.brief,a,n,av);seen.add(sp['theme']);e=os.path.join(d,f'idea-{n+1}');write(e,sp);jobs.append(dict(dir=e,spec=sp,again=lambda m,n=n,av=av:make_spec(a.brief,a,n,av,m)));sp.setdefault('mode','both');write(e,sp);L.append(sp);print(n+1,sp['theme'],sp['themeName'],sp['accent'],sp['font'])
+        a.no_shots or fit([dict(j,again=lambda m,f=j['again']:dict(f(m),mode=j['spec'].get('mode'))) for j in jobs])
+        compare(d,L)
         json.dump([dict(n=i+1,name=s['themeName']) for i,s in enumerate(L)],open(d+'/ideas.json','w'))
         if not a.no_shots:sys.exit(subprocess.run(['node',os.path.join(HERE,'shoot.js'),d,'--ideas']).returncode)
     else:p.print_help()

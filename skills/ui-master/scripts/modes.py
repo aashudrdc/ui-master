@@ -31,6 +31,7 @@ def css(no,theme,mode):
     if not mode:return ''
     v,fix,other=partner(no,theme);one=lambda p:f'{p}{{color-scheme:{other};{v}}}'+fix.replace('@',p)
     if mode==other:return one(f':root[data-mode={other}]')
+    if mode=='both':return one(f':root[data-mode={other}]')      # both are there, the page decides
     if mode!='auto':return ''
     mine='light' if other=='dark' else 'dark'
     return one(f':root[data-mode={other}]')+f'@media(prefers-color-scheme:{other}){{'+one(f':root:not([data-mode={mine}])')+'}'
